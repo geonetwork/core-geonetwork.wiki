@@ -59,10 +59,24 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td>Landry Breuil</td>
 		<td>In Progress</td>
 	</tr>
+        <tr>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Proposal-Save-Your-Search">Save your search</a></td>
+		<td>2015-08-27</td>
+		<td></td>
+		<td>Arnaud De Groof, Francois Prunayre</td>
+		<td>In Progress</td>
+	</tr>
+	<tr>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Proposal-User-Preferences">User Preferences</a></td>
+		<td>2015-08-27</td>
+		<td></td>
+		<td>Arnaud De Groof, Francois Prunayre</td>
+		<td>In Progress</td>
+	</tr>
 </table>
 
-<a name="a3.0.4release"/>
-## 3.0.4 release
+<a name="a4.0.0release"/>
+## 4.0.0 release
 
 
 <table>
@@ -76,26 +90,34 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 	<tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/WFS-Filters-based-on-WFS-indexing-with-SOLR">WFS Filters based on WFS indexing with SOLR</a></td>
 		<td>2015-08-03</td>
-		<td>future</td>
+		<td>4.0.0</td>
 		<td>Florent Gravin</td>
-		<td>In Discussion</td>
+		<td>On going</td>
+	</tr>
+    </tr>
+</table>
+
+<a name="a3.2.0release"/>
+## 3.2.0 release
+
+
+<table>
+	<tr>
+		<th>Proposal</th>
+		<th>Date</th>
+		<th>Target version</th>
+		<th>Author(s)</th>
+		<th>Status</th>
+	</tr>
+	<tr>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/pull/1385">Metadata resources</a></td>
+		<td>2016-01-14</td>
+		<td>3.2.0</td>
+		<td>Francois Prunayre</td>
+		<td>CFV</td>
 	</tr>
 	<tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Proposal-Edit-A-Set-Of-Records">Edit a set of records</a></td>
-		<td>2015-08-27</td>
-		<td></td>
-		<td>Arnaud De Groof, Francois Prunayre</td>
-		<td>In Progress</td>
-	</tr>
-	<tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Proposal-Save-Your-Search">Save your search</a></td>
-		<td>2015-08-27</td>
-		<td></td>
-		<td>Arnaud De Groof, Francois Prunayre</td>
-		<td>In Progress</td>
-	</tr>
-	<tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Proposal-User-Preferences">User Preferences</a></td>
 		<td>2015-08-27</td>
 		<td></td>
 		<td>Arnaud De Groof, Francois Prunayre</td>
