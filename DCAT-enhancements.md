@@ -86,7 +86,6 @@ This allows to deal with memory issues for large results.
 # Voting History
  * Vote Proposed: 14/09/2015
   * +1 Francois, Emanuele, Jose
-  *
 
 # Participants
  * Jose García
