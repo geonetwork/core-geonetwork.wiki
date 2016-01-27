@@ -149,7 +149,7 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td>2015-06-30</td>
 		<td>3.0.4</td>
 		<td>Jose García, Paul van Genuchten</td>
-		<td>Motion passed</td>
+		<td>Motion passed - Done</td>
 	</tr>
 </table> 
 <a name="a3.0.3release"/>
