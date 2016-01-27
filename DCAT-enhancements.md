@@ -4,7 +4,7 @@
       <td>Contacts</td><td>Jose García, Paul van Genuchten</td>
   </tr>
   <tr>
-      <td>Status</td><td>On going</td>
+      <td>Status</td><td>Done</td>
       <td>Release</td><td>3.0.4</td>
   </tr>
   <tr>
@@ -84,8 +84,8 @@ This allows to deal with memory issues for large results.
 * Module: services
 
 # Voting History
- * Vote Proposed: TBA
-  *
+ * Vote Proposed: 14/09/2015
+  * +1 Francois, Emanuele, Jose
   *
 
 # Participants
