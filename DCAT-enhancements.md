@@ -5,14 +5,14 @@
   </tr>
   <tr>
       <td>Status</td><td>On going</td>
-      <td>Release</td><td>3.0.3</td>
+      <td>Release</td><td>3.0.4</td>
   </tr>
   <tr>
       <td>Resources</td><td></td>
       <td>Ticket #</td><td></td>
   </tr>
   <tr>
-      <td>Source code</td><td colspan="3"><a href="https://github.com/geonetwork/core-geonetwork/pull/1095">PR #1095</a></td>
+      <td>Source code</td><td colspan="3"><a href="https://github.com/geonetwork/core-geonetwork/pull/1407">PR #1407</a></td>
   </tr>
   <tr>
       <td>Funding</td><td colspan="3">Swedish Environmental Protection Agency</td>
@@ -41,11 +41,11 @@ New xsl files in the `present/csw` folder for the iso19139 schema have been adde
 
 These xsl files use the existing metadata-rdf.xsl 
 
-A new outputSchema `dcat` has been added to return the metadata records in this format. An example request:
+A new outputSchema `http://www.w3.org/ns/dcat#` has been added to return the metadata records in this format. An example request:
 
     <?xml version="1.0"?>
     <csw:GetRecords xmlns:csw="http://www.opengis.net/cat/csw/2.0.2" service="CSW" version="2.0.2"
-        resultType="results" outputSchema="dcat">
+        resultType="results" outputSchema="http://www.w3.org/ns/dcat#">
         <csw:Query typeNames="gmd:MD_Metadata">
             <csw:ElementSetName>full</csw:ElementSetName>
             <csw:Constraint version="1.1.0">
