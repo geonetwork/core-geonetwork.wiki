@@ -8,7 +8,7 @@
       <td>Release</td><td>Future</td>
   </tr>
   <tr>
-      <td>Resources</td><td>Partially available</td>
+      <td>Resources</td><td>Available</td>
       <td>Ticket #</td><td></td>
   </tr>
   <tr>
@@ -21,14 +21,25 @@
 
 # Overview
 
-The current visualization application only allows to query object 
-on a location using WMS GetFeatureInfo request. In order to provide 
-more advanced filtering, WFS datasource can be used. Once a metadata 
-record reference the dataset in a WFS, the service will be used to 
-analyze the data and then provide filtering to the end-user.
+Index the data to improve search and data visualization.
+
+All datasets described in metadata records and accessible through a download services (ie WFS) can be analyzed to improve search and data visualisation.
+
+This proposal add:
+* Workers to analyze WFS datasets
+* Enhance the mapviewer to easily browse datasets
+* Monitoring interface to trigger analysis
+
+
+![Table view with facet filters](https://cloud.githubusercontent.com/assets/1701393/12477530/5e94f3e6-c030-11e5-88b2-433ea597cef4.png)
 
 
 # Proposal
+
+The current mapviewer only allows to query object  on a location using WMS GetFeatureInfo request. 
+In order to provide more advanced filtering, WFS datasource can be used. 
+Once a metadata record reference the dataset in a WFS, the service will be used to 
+analyze the data and then provide filtering to the end-user.
 
 
 ## Get features, index and analyze
@@ -61,14 +72,19 @@ of attribute tables and data types (text, dates, numbers). While indexing
 based on the DescribeFeatureType information (column names and types),
 proper schema fields will be used.
 
-The geometry will also be indexed in SOLR (even if it's not planned to use it at first 
-for rendering). Later usages may use it for heatmap facets or spatial filters.
+Multivalued fields could also be indexed. Configuration also allows user to tokenize field containing list of values (eg. list of parameters).
 
+The geometry will also be indexed in SOLR. Dataview could be limited to current map extent.
 
+Heatmap facets will provides an overview of feature localization.
+
+![Sample heatmap](http://www.jack-reed.com/assets/geonames_geojson_grid.jpg)
 
 
 
 Retrieving all features may be a relatively long process and will be designed like a harvester.
+The main application can trigger harvesting task by sending messages (JMS).
+The harvester are based on Camel routing engine and can be installed on a separate server.
 
 
 ## Manual and/or automatic scan task
@@ -90,10 +106,9 @@ After indexing, feature filtering will be available on the map.
 Filters will be created based on a facetted search like approaches. Once the filter
 selected by the user:
 * a list of selected filters are displayed
-* a table will display selected features (retrieved from SOLR and/or WFS ?)
+* a table will display selected features (retrieved from SOLR)
 * map visualization
  * WMS rendering: a server component will generate an SLD file which will be propagated to all getMap requests to only display filtered features
- * Vector feature rendering: Another approach (not planned on the first work) due to styling limitation and (probably) slower performances
 
 
 Note: One desired feature of SLD generation is to base the style on SLD style 
@@ -104,28 +119,12 @@ When we generate a style we want to download the style from the WMS and modify
 it by adding user filter to each rule.
 
 
-### Creating styling for selected filters (SLD Generation)
-
-* We need to retrieve active SLD content.
-* create SLD rules for filters
-* merge custom rules in active SLD
-
-
-Some code has already been implemented for [geOrchestra](http://www.georchestra.org/) project. 
-This code generates SLD from styling rules definition.
-https://github.com/georchestra/georchestra/tree/14.12/mapfishapp/src/main/java/org/georchestra/mapfishapp/ws/classif
-
-Accurate SLD Generation can only be done if the WMS supports the optional 
-GetStyles request. If the request is not supported then the first version 
-will simply generate a simple style for the geometry type.  
-
-
-The rough algorithm will be as follows:
+The algorithm is as follows:
 
 * The user will submit the desired filters
 * The server will check capabilities of the various WMS versions of the WMS Server to try and find a version that supports GetStyles. (GetStyles is introduced at version 1.1.0)
 * If GetStyles is not supported:
- * Geometry type will be retrieved from SOLR or DescribeFeatureType (TBD)
+ * Geometry type will be retrieved from SOLR
  * A Base SLD will be chose based on the Geometry type
 * If GetStyles is supported
  * GetStyles will be used to download the SLD from the WMS Server
@@ -134,7 +133,12 @@ The rough algorithm will be as follows:
  * If a rule does not have a filter then the filter will be set on the rule
  * If a rule has a filter then the user filter will be ANDed with the rule filter
 
+## Tests
 
+This work has been tested with:
+* MapServer
+* QGISServer
+* GeoServer
 
 
 
@@ -153,6 +157,9 @@ The rough algorithm will be as follows:
 
 * Vote Proposed: 
 
+# Future work
+
+* Feature will be associated with metadata record. When Solr will be used as the backend for metadata, this will allows combined search between data and metadata for better search results.
 
 # Participants
 
@@ -160,3 +167,4 @@ The rough algorithm will be as follows:
 * Florent Gravin
 * Jesse Eichar
 * Francois Prunayre
+* Julien Acroute
