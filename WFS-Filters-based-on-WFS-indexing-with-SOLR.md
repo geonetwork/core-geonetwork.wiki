@@ -31,8 +31,6 @@ This proposal add:
 * Monitoring interface to trigger analysis
 
 
-[![Heatmap overview - click to see video](http://img.youtube.com/vi/VFiQEi0U-yc/0.jpg)](https://youtu.be/VFiQEi0U-yc "Heatmap overview")
-
 
 ![Table view with facet filters](https://cloud.githubusercontent.com/assets/1701393/12477530/5e94f3e6-c030-11e5-88b2-433ea597cef4.png)
 
@@ -81,7 +79,8 @@ The geometry will also be indexed in SOLR. Dataview could be limited to current 
 
 Heatmap facets will provides an overview of feature localization.
 
-![Sample heatmap](http://www.jack-reed.com/assets/geonames_geojson_grid.jpg)
+
+[![Heatmap overview - click to see video](http://img.youtube.com/vi/VFiQEi0U-yc/0.jpg)](https://youtu.be/VFiQEi0U-yc "Heatmap overview")
 
 
 
@@ -143,7 +142,9 @@ This work has been tested with:
 * QGISServer
 * GeoServer
 
+## Contribution to libraries
 
+* GeoTools / Add GetStyles operation https://github.com/geotools/geotools/pull/1055
 
 ## Related work
 
