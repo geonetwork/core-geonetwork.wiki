@@ -31,6 +31,9 @@ This proposal add:
 * Monitoring interface to trigger analysis
 
 
+[![Heatmap overview - click to see video](http://img.youtube.com/vi/VFiQEi0U-yc/0.jpg)](https://youtu.be/VFiQEi0U-yc "Heatmap overview")
+
+
 ![Table view with facet filters](https://cloud.githubusercontent.com/assets/1701393/12477530/5e94f3e6-c030-11e5-88b2-433ea597cef4.png)
 
 
@@ -160,6 +163,12 @@ This work has been tested with:
 # Future work
 
 * Feature will be associated with metadata record. When Solr will be used as the backend for metadata, this will allows combined search between data and metadata for better search results.
+
+# Past discussion and similar works
+
+* https://sourceforge.net/p/geonetwork/mailman/message/23623911/
+* https://trac.osgeo.org/geonetwork/ticket/588
+
 
 # Participants
 
