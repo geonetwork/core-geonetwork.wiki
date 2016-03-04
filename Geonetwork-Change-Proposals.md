@@ -128,7 +128,7 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td>2015-08-27</td>
 		<td></td>
 		<td>Arnaud De Groof, Francois Prunayre</td>
-		<td>In Progress</td>
+		<td>CFV</td>
 	</tr>
 	<tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Metadata-Draft">Metadata draft workflow</a></td>
