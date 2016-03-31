@@ -110,11 +110,18 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<th>Status</th>
 	</tr>
 	<tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/pull/1464">EstJS removal</a></td>
-		<td>2016-02-25</td>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/pull/1514">Documentation for schema and doc in webapp</a></td>
+		<td>2016-03-31</td>
 		<td>3.2.0</td>
 		<td>Francois Prunayre</td>
 		<td>CFV</td>
+	</tr>
+	<tr>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/pull/1464">ExtJS removal</a></td>
+		<td>2016-02-25</td>
+		<td>3.2.0</td>
+		<td>Francois Prunayre</td>
+		<td>Motion passed</td>
 	</tr>
 	<tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/pull/1385">Metadata resources</a></td>
