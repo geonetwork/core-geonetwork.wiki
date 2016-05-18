@@ -7,6 +7,7 @@ Monday:
 ## Work items:
 
 * API (Francois)
+* CLA - Contributor Licence Agreement ? 
 * Get e2eTests working
 * Review findbugs/checkstyle issues
 * Secure AngularJS routes inside admin application
