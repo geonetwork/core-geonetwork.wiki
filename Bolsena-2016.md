@@ -8,7 +8,7 @@ Monday:
  * [Draft](https://github.com/geonetwork/core-geonetwork/pull/1527) (Maria)
 * Discussion
  * CLA - Contributor Licence Agreement ? 
- * .editorConfig, Checkstyle, Findbugs (All)
+ * Apply and use .editorConfig, Checkstyle, Findbugs (All)
 
 ## Work items:
 
