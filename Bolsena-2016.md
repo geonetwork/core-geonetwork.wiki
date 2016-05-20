@@ -3,11 +3,16 @@
 Monday:
 * Solr migration presentation (Francois)
 * API proposal presentation (Francois & Paul)
+* Proposal ready for vote
+ * [Solr WFS indexing](https://github.com/geonetwork/core-geonetwork/wiki/WFS-Filters-based-on-WFS-indexing-with-SOLR) (Francois)
+ * [Draft](https://github.com/geonetwork/core-geonetwork/pull/1527) (Maria)
+* Discussion
+ * CLA - Contributor Licence Agreement ? 
+ * .editorConfig, Checkstyle, Findbugs (All)
 
 ## Work items:
 
 * API (Francois)
-* CLA - Contributor Licence Agreement ? 
 * Get e2eTests working
 * Review findbugs/checkstyle issues
 * Secure AngularJS routes inside admin application
