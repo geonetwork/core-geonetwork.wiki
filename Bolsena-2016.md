@@ -1,7 +1,7 @@
 ## Presentations & discussions
 
 Monday:
-* Proposal ready for vote
+* Proposal ready for vote/merge
  * [Solr WFS indexing](https://github.com/geonetwork/core-geonetwork/wiki/WFS-Filters-based-on-WFS-indexing-with-SOLR) (Francois)
  * [Draft](https://github.com/geonetwork/core-geonetwork/pull/1527) (Maria)
 * On going work
