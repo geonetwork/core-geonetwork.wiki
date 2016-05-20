@@ -8,6 +8,7 @@ Monday:
  * Solr migration presentation (Francois)
  * API proposal presentation (Francois & Paul)
 * Discussion
+ * Roadmap (All)
  * CLA - Contributor Licence Agreement ? 
  * Apply and use .editorConfig, Checkstyle, Findbugs (All)
 
