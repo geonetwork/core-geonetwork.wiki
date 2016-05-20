@@ -1,11 +1,12 @@
 ## Presentations & discussions
 
 Monday:
-* Solr migration presentation (Francois)
-* API proposal presentation (Francois & Paul)
 * Proposal ready for vote
  * [Solr WFS indexing](https://github.com/geonetwork/core-geonetwork/wiki/WFS-Filters-based-on-WFS-indexing-with-SOLR) (Francois)
  * [Draft](https://github.com/geonetwork/core-geonetwork/pull/1527) (Maria)
+* On going work
+ * Solr migration presentation (Francois)
+ * API proposal presentation (Francois & Paul)
 * Discussion
  * CLA - Contributor Licence Agreement ? 
  * Apply and use .editorConfig, Checkstyle, Findbugs (All)
