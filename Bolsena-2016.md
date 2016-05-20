@@ -3,7 +3,7 @@
 Monday:
 * Proposal ready for vote/merge
  * [Solr WFS indexing](https://github.com/geonetwork/core-geonetwork/wiki/WFS-Filters-based-on-WFS-indexing-with-SOLR) (Francois)
- * [Draft](https://github.com/geonetwork/core-geonetwork/pull/1527) (Maria)
+ * [Draft](https://github.com/geonetwork/core-geonetwork/pull/1527) (Maria & Jose)
 * On going work
  * Solr migration presentation (Francois)
  * API proposal presentation (Francois & Paul)
@@ -15,9 +15,12 @@ Monday:
 ## Work items:
 
 * API (Francois)
-* Get e2eTests working
-* Review findbugs/checkstyle issues
 * Secure AngularJS routes inside admin application
 * Is this the best way to extend translations? https://github.com/geonetwork/core-geonetwork/pull/1533
-* Clean up Pull Requests (Accept or reject. There is no try)
-* Clean up Issues (are they really issues? priorize)
+* Github
+ * Clean up Pull Requests (Accept or reject. There is no try)
+ * Clean up Issues (are they really issues? priorize)
+* Build & test
+ * Get e2eTests working
+ * Review findbugs/checkstyle issues
+ * Compile JS at build time (https://github.com/geonetwork/core-geonetwork/tree/3.0.3-staticcache)
