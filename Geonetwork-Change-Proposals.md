@@ -94,6 +94,13 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td>Florent Gravin</td>
 		<td>On going</td>
 	</tr>
+	<tr>
+		<td><a href="https://docs.google.com/document/d/1pj6D-hTPFtBDo3drcBF0tUqOVGnzu68VaAgHaMjWTZM/edit?usp=sharing">API</a></td>
+		<td>2016-05-23</td>
+		<td>4.0.0</td>
+		<td>Francois Prunayre & Paul Van Genuchten</td>
+		<td>CFV</td>
+	</tr>
     </tr>
 </table>
 
@@ -110,18 +117,25 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<th>Status</th>
 	</tr>
 	<tr>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Metadata-Draft">Metadata draft workflow</a></td>
+		<td>2015-12-02</td>
+		<td>3.0.3</td>
+		<td>Jose García, María Arias de Reyna</td>
+		<td>Ready for vote</td>
+	</tr>
+	<tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/pull/1514">Documentation for schema and doc in webapp</a></td>
 		<td>2016-03-31</td>
 		<td>3.2.0</td>
 		<td>Francois Prunayre</td>
-		<td>CFV</td>
+		<td>Motion passed - Done</td>
 	</tr>
 	<tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/pull/1464">ExtJS removal</a></td>
 		<td>2016-02-25</td>
 		<td>3.2.0</td>
 		<td>Francois Prunayre</td>
-		<td>Motion passed</td>
+		<td>Motion passed - Done</td>
 	</tr>
 	<tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/pull/1385">Metadata resources</a></td>
@@ -136,13 +150,6 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td></td>
 		<td>Arnaud De Groof, Francois Prunayre</td>
 		<td>CFV</td>
-	</tr>
-	<tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Metadata-Draft">Metadata draft workflow</a></td>
-		<td>2015-12-02</td>
-		<td>3.0.3</td>
-		<td>Jose García, María Arias de Reyna</td>
-		<td>Ready for vote</td>
 	</tr>
 </table>
 
