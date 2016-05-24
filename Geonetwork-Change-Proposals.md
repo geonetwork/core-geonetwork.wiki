@@ -88,13 +88,6 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<th>Status</th>
 	</tr>
 	<tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/WFS-Filters-based-on-WFS-indexing-with-SOLR">WFS Filters based on WFS indexing with SOLR</a></td>
-		<td>2015-08-03</td>
-		<td>4.0.0</td>
-		<td>Florent Gravin</td>
-		<td>On going</td>
-	</tr>
-	<tr>
 		<td><a href="https://docs.google.com/document/d/1pj6D-hTPFtBDo3drcBF0tUqOVGnzu68VaAgHaMjWTZM/edit?usp=sharing">API</a></td>
 		<td>2016-05-23</td>
 		<td>4.0.0</td>
@@ -115,6 +108,14 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<th>Target version</th>
 		<th>Author(s)</th>
 		<th>Status</th>
+	</tr>
+
+	<tr>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/WFS-Filters-based-on-WFS-indexing-with-SOLR">WFS Filters based on WFS indexing with SOLR</a></td>
+		<td>2015-08-03</td>
+		<td>4.0.0</td>
+		<td>Florent Gravin</td>
+		<td>On going</td>
 	</tr>
 	<tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Metadata-Draft">Metadata draft workflow</a></td>
@@ -149,7 +150,7 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td>2015-08-27</td>
 		<td></td>
 		<td>Arnaud De Groof, Francois Prunayre</td>
-		<td>CFV</td>
+		<td>Motion passed - Done</td>
 	</tr>
 </table>
 
