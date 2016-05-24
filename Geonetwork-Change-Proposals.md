@@ -88,11 +88,18 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<th>Status</th>
 	</tr>
 	<tr>
+		<td><a href="">Solr migration</a></td>
+		<td>2016-05-23</td>
+		<td>4.0.0</td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
 		<td><a href="https://docs.google.com/document/d/1pj6D-hTPFtBDo3drcBF0tUqOVGnzu68VaAgHaMjWTZM/edit?usp=sharing">API</a></td>
 		<td>2016-05-23</td>
 		<td>4.0.0</td>
 		<td>Francois Prunayre & Paul Van Genuchten</td>
-		<td>CFV</td>
+		<td>On going</td>
 	</tr>
     </tr>
 </table>
