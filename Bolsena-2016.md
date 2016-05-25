@@ -12,6 +12,7 @@ Monday:
  * API proposal presentation (Francois & Paul)
  * [Search engines](https://github.com/geonetwork/core-geonetwork/wiki/Search-engines) (Paul)
  * [SOS support](https://github.com/geonetwork/core-geonetwork/wiki/SOS-support) (Joana/Pim)
+ * GeoCat Live (Joana)
 * Discussion
  * Roadmap 3.0.x ([stats](https://sourceforge.net/projects/geonetwork/files/GeoNetwork_opensource/stats/timeline?dates=2006-01-21+to+2016-05-20)), 3.2 ?, 4.0 ? (All)
  * CLA - Contributor Licence Agreement ? 
