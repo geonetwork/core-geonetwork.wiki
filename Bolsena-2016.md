@@ -11,7 +11,6 @@ Monday:
  * Solr migration presentation (Francois)
  * API proposal presentation (Francois & Paul)
  * [Search engines](https://github.com/geonetwork/core-geonetwork/wiki/Search-engines) (Paul)
- * [SOS support](https://github.com/geonetwork/core-geonetwork/wiki/SOS-support) (Joana/Pim)
  * GeoCat Live (Joana)
 * Discussion
  * Roadmap 3.0.x ([stats](https://sourceforge.net/projects/geonetwork/files/GeoNetwork_opensource/stats/timeline?dates=2006-01-21+to+2016-05-20)), 3.2 ?, 4.0 ? (All)
@@ -40,3 +39,4 @@ Monday:
  * improve main layout with some inspiration from https://camptocamp.github.io/ngeo/master/examples/contribs/gmf/apps/desktop/
  * Use `ngeoPopover` for dropdown menu
  * Use ngeo measure ?
+ * [SOS support](https://github.com/geonetwork/core-geonetwork/wiki/SOS-support) (Joana/Pim)
