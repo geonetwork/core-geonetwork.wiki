@@ -1,6 +1,7 @@
 ## Presentations & discussions
 
-Monday:
+### Monday
+
 * Proposal ready for vote/merge
  * [Solr WFS indexing](https://github.com/geonetwork/core-geonetwork/wiki/WFS-Filters-based-on-WFS-indexing-with-SOLR) (Francois)
  * [Draft](https://github.com/geonetwork/core-geonetwork/pull/1527) (Maria & Jose)
@@ -17,19 +18,27 @@ Monday:
  * CLA - Contributor Licence Agreement ? 
  * Apply and use .editorConfig, Checkstyle, Findbugs ? (All)
 
-## Work items:
+## Work items
 
 * API (Francois)
 * Secure AngularJS routes inside admin application
 * Is this the best way to extend translations? https://github.com/geonetwork/core-geonetwork/pull/1533
-* Github
- * Clean up Pull Requests (Accept or reject. There is no try)
- * Clean up Issues (are they really issues? priorize)
-* Build & test
- * Get e2eTests working
- * Review findbugs/checkstyle issues
- * Compile JS at build time (https://github.com/geonetwork/core-geonetwork/tree/3.0.3-staticcache)
-* Ngeo
+
+#### Community tools
+
+* Clean up Pull Requests (Accept or reject. There is no try)
+* Clean up Issues (are they really issues? priorize)
+
+#### Build & test
+
+* Get e2eTests working / Test at the API level ?
+* Review findbugs/checkstyle issues
+* Compile JS at build time (https://github.com/geonetwork/core-geonetwork/tree/3.0.3-staticcache)
+
+#### Mapviewer 
+
+* https://github.com/geonetwork/core-geonetwork/issues/1500
+* Better use of Ngeo
  * use last version of ngeo (done in wfs-solr-indexing)
  * use gmf instead of ngeo (to have more features), but gmf is not yet in debug-mode (see https://github.com/camptocamp/ngeo/issues/1264)
  * use `ngeoSyncharray` and drag and drop for layermanger see http://camptocamp.github.io/ngeo/master/examples/layerorder.html
@@ -39,4 +48,4 @@ Monday:
  * improve main layout with some inspiration from https://camptocamp.github.io/ngeo/master/examples/contribs/gmf/apps/desktop/
  * Use `ngeoPopover` for dropdown menu
  * Use ngeo measure ?
- * [SOS support](https://github.com/geonetwork/core-geonetwork/wiki/SOS-support) (Joana/Pim)
+* [SOS support](https://github.com/geonetwork/core-geonetwork/wiki/SOS-support) (Joana/Pim)
