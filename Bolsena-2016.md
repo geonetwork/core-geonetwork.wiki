@@ -5,7 +5,6 @@
 * Proposal ready for vote/merge
  * [Solr WFS indexing](https://github.com/geonetwork/core-geonetwork/wiki/WFS-Filters-based-on-WFS-indexing-with-SOLR) (Francois)
  * [Draft](https://github.com/geonetwork/core-geonetwork/pull/1527) (Maria & Jose)
- * [Remove ExtJSUI](https://github.com/geonetwork/core-geonetwork/pull/1464) - Done (Francois)
  * [Remove old XSL service](https://github.com/geonetwork/core-geonetwork/pull/1480) (Francois)
  * [Remove Z39.50 server](https://github.com/geonetwork/core-geonetwork/pull/1502) (Francois)
 * On going work
