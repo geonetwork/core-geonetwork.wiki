@@ -31,6 +31,9 @@
 
 #### Build & test
 
+* Wro4j:
+ * Add build on maven build (Cf. https://github.com/geonetwork/core-geonetwork/tree/3.0.3-staticcache)
+ * Add rebuild cache from admin 
 * Get e2eTests working / Test at the API level ?
 * Review findbugs/checkstyle issues
 * Compile JS at build time (https://github.com/geonetwork/core-geonetwork/tree/3.0.3-staticcache)
