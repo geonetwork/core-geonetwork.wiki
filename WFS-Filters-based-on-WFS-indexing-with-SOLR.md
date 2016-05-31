@@ -9,7 +9,7 @@
   </tr>
   <tr>
       <td>Resources</td><td>Available</td>
-      <td>Ticket #</td><td></td>
+      <td>Ticket #</td><td>https://github.com/geonetwork/core-geonetwork/pull/1568</td>
   </tr>
   <tr>
       <td>Source code</td><td colspan="3"><a href="https://github.com/geonetwork/core-geonetwork/tree/solr-wfs-indexing">https://github.com/geonetwork/core-geonetwork/tree/solr-wfs-indexing</a></td>
