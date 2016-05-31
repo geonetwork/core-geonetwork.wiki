@@ -1,7 +1,7 @@
 <table>
   <tr>
       <td>Date</td><td>August 03 2015</td>
-      <td>Contacts</td><td>Florent Gravin</td>
+      <td>Contacts</td><td>Florent Gravin, Francois Prunayre</td>
   </tr>
   <tr>
       <td>Status</td><td></td>
@@ -9,7 +9,7 @@
   </tr>
   <tr>
       <td>Resources</td><td>Available</td>
-      <td>Ticket #</td><td>[PR](https://github.com/geonetwork/core-geonetwork/pull/1568)</td>
+      <td>Ticket #</td><td><a href="https://github.com/geonetwork/core-geonetwork/pull/1568">Pull request</a></td>
   </tr>
   <tr>
       <td>Source code</td><td colspan="3"><a href="https://github.com/geonetwork/core-geonetwork/tree/solr-wfs-indexing">https://github.com/geonetwork/core-geonetwork/tree/solr-wfs-indexing</a></td>
