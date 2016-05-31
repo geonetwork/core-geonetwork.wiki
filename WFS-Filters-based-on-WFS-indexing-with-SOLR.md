@@ -34,6 +34,9 @@ This proposal add:
 
 ![Table view with facet filters](https://cloud.githubusercontent.com/assets/1701393/12477530/5e94f3e6-c030-11e5-88b2-433ea597cef4.png)
 
+## CFV 31 May 2016
+
+* +1 Florent, Francois
 
 # Proposal
 
