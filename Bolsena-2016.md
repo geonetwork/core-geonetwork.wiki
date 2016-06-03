@@ -17,7 +17,7 @@
  * CLA - Contributor Licence Agreement ? 
  * Apply and use Checkstyle, Findbugs ? (All)
  * Metadata support in QGIS
- * Accessibility testing/support
+ * Accessibility (WCAG AA) testing/support
 
 ## Work items
 
