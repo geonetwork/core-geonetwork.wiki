@@ -20,9 +20,10 @@
 
 ## Work items
 
-* API (Francois, anyone else ?)
+* API (Francois, Jose, anyone else ?)
 * Secure AngularJS routes inside admin application
 * Is this the best way to extend translations? https://github.com/geonetwork/core-geonetwork/pull/1533
+* https://github.com/geonetwork/core-geonetwork/issues/1579
 
 #### Community tools
 
