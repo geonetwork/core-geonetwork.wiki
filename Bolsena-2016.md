@@ -4,7 +4,7 @@
 
 * Proposal ready for vote/merge
  * [Solr WFS indexing](https://github.com/geonetwork/core-geonetwork/wiki/WFS-Filters-based-on-WFS-indexing-with-SOLR) (Francois)
- * schema.org (Paul)
+ * [Search engines](https://github.com/geonetwork/core-geonetwork/wiki/Search-engines) (Paul)
  * [Draft](https://github.com/geonetwork/core-geonetwork/pull/1527) (Maria & Jose)
  * [Formatting](https://github.com/geonetwork/core-geonetwork/pull/1578)
  * [Remove old XSL service](https://github.com/geonetwork/core-geonetwork/pull/1480) (Francois)
@@ -12,7 +12,6 @@
 * On going work
  * Solr migration presentation (Francois)
  * API proposal presentation (Francois & Paul)
- * [Search engines](https://github.com/geonetwork/core-geonetwork/wiki/Search-engines) (Paul)
 * Discussion
  * Roadmap 3.0.x ([stats](https://sourceforge.net/projects/geonetwork/files/GeoNetwork_opensource/stats/timeline?dates=2006-01-21+to+2016-05-20)), 3.2 ?, 4.0 ? (All)
  * CLA - Contributor Licence Agreement ? 
@@ -23,7 +22,7 @@
 ### Sum-up discussions
 
 * WFS indexing / CFV pending
-* schema.org
+* Search engines / Merge in GN
  * PR and link to formatter able to use remote URLs
  * Add annotations to main formatter in GN
  * Feature level pages based on Solr ?
