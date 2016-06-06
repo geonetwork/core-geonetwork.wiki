@@ -120,16 +120,16 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 	<tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/WFS-Filters-based-on-WFS-indexing-with-SOLR">WFS Filters based on WFS indexing with SOLR</a></td>
 		<td>2015-08-03</td>
-		<td>4.0.0</td>
+		<td>3.2.0</td>
 		<td>Florent Gravin</td>
-		<td>Ready for vote</td>
+		<td>Motion passed - Done</td>
 	</tr>
 	<tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Metadata-Draft">Metadata draft workflow</a></td>
 		<td>2015-12-02</td>
 		<td>3.0.3</td>
 		<td>Jose García, María Arias de Reyna</td>
-		<td>Ready for vote</td>
+		<td>Almost ready for vote</td>
 	</tr>
 	<tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/pull/1514">Documentation for schema and doc in webapp</a></td>
