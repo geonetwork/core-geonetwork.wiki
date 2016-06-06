@@ -20,6 +20,18 @@
  * Metadata support in QGIS
  * Accessibility (WCAG AA) testing/support
 
+### Sum-up discussions
+
+* WFS indexing / CFV pending
+* schema.org
+ * PR and link to formatter able to use remote URLs
+ * Add annotations to main formatter in GN
+ * Feature level pages based on Solr ?
+
+
+
+
+
 ## Work items
 
 * API (Francois, Jose, anyone else ?)
