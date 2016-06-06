@@ -10,8 +10,8 @@
  * [Remove old XSL service](https://github.com/geonetwork/core-geonetwork/pull/1480) (Francois)
  * [Remove Z39.50 server](https://github.com/geonetwork/core-geonetwork/pull/1502) (Francois)
 * On going work
- * Solr migration presentation (Francois)
  * API proposal presentation (Francois & Paul)
+ * Solr migration presentation (Francois)
 * Discussion
  * Roadmap 3.0.x ([stats](https://sourceforge.net/projects/geonetwork/files/GeoNetwork_opensource/stats/timeline?dates=2006-01-21+to+2016-05-20)), 3.2 ?, 4.0 ? (All)
  * CLA - Contributor Licence Agreement ? 
