@@ -4,6 +4,7 @@
 
 * Proposal ready for vote/merge
  * [Solr WFS indexing](https://github.com/geonetwork/core-geonetwork/wiki/WFS-Filters-based-on-WFS-indexing-with-SOLR) (Francois)
+ * schema.org (Paul)
  * [Draft](https://github.com/geonetwork/core-geonetwork/pull/1527) (Maria & Jose)
  * [Formatting](https://github.com/geonetwork/core-geonetwork/pull/1578)
  * [Remove old XSL service](https://github.com/geonetwork/core-geonetwork/pull/1480) (Francois)
