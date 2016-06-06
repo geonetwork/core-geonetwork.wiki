@@ -36,7 +36,7 @@ This proposal add:
 
 ## CFV 31 May 2016
 
-* +1 Florent, Francois
+* +1 Florent, Francois, Jeroen, Jose, Simon
 
 # Proposal
 
