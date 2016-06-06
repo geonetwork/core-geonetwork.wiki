@@ -26,7 +26,9 @@
  * PR and link to formatter able to use remote URLs
  * Add annotations to main formatter in GN
  * Feature level pages based on Solr ?
-
+* Draft
+ * PR to improve
+ * Versionning is currently not really working
 
 
 
