@@ -110,7 +110,7 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<th>Status</th>
 	</tr>
 <tr>
-		<td><a href="https://docs.google.com/document/d/1pj6D-hTPFtBDo3drcBF0tUqOVGnzu68VaAgHaMjWTZM/edit?usp=sharing">API</a></td>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/pull/1592">API</a></td>
 		<td>2016-05-23</td>
 		<td>3.2.0</td>
 		<td>Francois Prunayre, Paul Van Genuchten, Jose Garcia</td>
