@@ -4,7 +4,7 @@
       <td>Contacts</td><td><a href="https://github.com/jesseeichar">Jesse Eichar</a></td>
   </tr>
   <tr>
-      <td>Status</td><td>In Progress</td>
+      <td>Status</td><td>Done</td>
       <td>Release</td><td>3.0</td>
   </tr>
   <tr>
