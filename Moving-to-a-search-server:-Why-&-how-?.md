@@ -50,7 +50,7 @@ GeoNetwork major changes:
 
 # Work
 
-See branch https://github.com/titellus/core-geonetwork/tree/solr
+See branch https://github.com/geonetwork/core-geonetwork/tree/solr
 
 # Preview of improvements
 
