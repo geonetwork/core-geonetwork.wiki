@@ -245,6 +245,8 @@ Moving from Lucene to a search engine will bring major benefits by bringing many
 * rework the Angular client to deal with the new format response
 * re-implement all search protocols (the POC focused on CSW, but GN also implement OpenSearch, OAIPMH, SRU, Atom, ...)
 
+Also, this move will allow to make more advanced dashboards based on banana (for Solr) or Kibana (for Elasticsearch) like what the daobs project do (eg. https://inspire-dashboard.eea.europa.eu/official/dashboard2/#/dashboard/solr/INSPIRE Reporting 2011 - Ref. year 2010 - Metadata availability and conformity). Dashboards could be created dynamically from the catalog content (based on record content) and could also replace the search statistics pages available in the admin.
+
 
 
 ***
