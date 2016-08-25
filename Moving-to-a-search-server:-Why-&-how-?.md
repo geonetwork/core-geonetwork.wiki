@@ -238,6 +238,13 @@ To be tested.
 
 ## Misc.
 
+# Conclusion
+
+Moving from Lucene to a search engine will bring major benefits by bringing many features implemented in search servers like Solr or Elasticsearch (including better scalability). In both cases, a proxy is placed in front in order to deal with privileges and building responses. Major tasks which will represent most of the workload is:
+* implementing multilingual support (by using one field per language instead of one index by language as we do now).
+* rework the Angular client to deal with the new format response
+* re-implement all search protocols (the POC focused on CSW, but GN also implement OpenSearch, OAIPMH, SRU, Atom, ...)
+
 
 
 ***
