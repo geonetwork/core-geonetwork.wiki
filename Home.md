@@ -15,6 +15,7 @@ Welcome to the core-geonetwork wiki!
 
 ## Events 
 
+* [Solr POC codesprint](https://github.com/geonetwork/core-geonetwork/wiki/Moving-to-a-search-server:-Why-&-how-%3F)
 * [[Bolsena 2016]]
 * [Bolsena 2015](https://github.com/geonetwork/core-geonetwork/wiki/Bolsena-2015)
 * [GeoNetwork Bern meeting 2015](https://github.com/geonetwork/core-geonetwork/wiki/Meeting2015Bern)
