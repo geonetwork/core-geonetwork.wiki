@@ -7,3 +7,4 @@
 * [Sextant 6](http://sextant.ifremer.fr/geonetwork/srv/fre/catalog.search#/search?sortBy=popularity&from=1&to=20)
 * Tufts' [OGP Metadata toolkit](http://geonetwork-tufts.geocat.net/geonetwork/srv/eng/ogp.edit#/) GeoCat test environment (admin/admin)
 * Metawal 4?
+* [EMODnet Geology](http://emodnet-geology.eu)
