@@ -12,7 +12,8 @@ Proposals are developed on the [WIKI](../wiki) so others can get a better unders
 Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/wiki/PSC) approval before they can be accepted. 
 
 * [Future releases](#future-releases)
-* [3.0.3 Stable release](#a3.0.3release)
+* [3.4.0 Stable release](#a3.4.0release)
+* [3.2.0 Stable release](#a3.2.0release)
 * [3.0.0 Stable release](#a3.0.0release)
 * [2.11.x Development release](#a2.11.xrelease)
 * [2.10.0 Stable release](#a2.10.0release)
@@ -114,14 +115,14 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td>2016-12-05</td>
 		<td>3.4.0</td>
 		<td>Francois Prunayre, Arnaud de Groof, Vincent Bombaerts</td>
-		<td>CFV</td>
+		<td>On going</td>
 	</tr>
         <tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/ProposalBasket">Basket for custom selection</a></td>
 		<td>2016-12-05</td>
 		<td>3.4.0</td>
 		<td>Francois Prunayre, Arnaud de Groof, Vincent Bombaerts</td>
-		<td>CFV</td>
+		<td>On going</td>
 	</tr>
 </table>
 
