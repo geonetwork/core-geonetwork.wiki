@@ -1,5 +1,4 @@
 
-# JS API
 
 ## API configuration
 
