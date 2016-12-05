@@ -1,33 +1,12 @@
 
+The JS API mode allows to build a catalog application from a JSON configuration file and the load of the GeoNetwork JS library. The main goal is to be able to embed GeoNetwork in third party website like CMS. The initial development was made for Ifremer to add GeoNetwork catalog and maps in Liferay & EZpublish. This proposal is supported by the Metawal project.
+
 
 ## API configuration
 
 A new setting for the main app configuration is added. 
 This setting is a JSON object that can be configured from the admin page.
 It defines how the main search application is. 
-
-
-Old UI settings are moved to that main app configuration. The list
-of old settings are:
-* map/isMapViewerEnabled
-* map/is3DModeAllowed
-* map/bingKey
-* map/isSaveMapInCatalogAllowed
-* map/proj4js
-* map/config
-* system/ui/defaultView
-
-Check if needed:
-* metadata/editor/schemaConfig
-* 
-
-
-Settings API change:
-* A new operation is added in order to collect the value of JSON node in a JSON setting. GET /api/settings/<value>?node=config.download
-
-
-## Application configuration
-
 
 The following configuration is used to configure the application.
 
@@ -114,6 +93,25 @@ var gnCfg = {
 
 This configuration is used in the GeoNetwork main app.
 
+## Settings change
+
+Old UI settings are moved to that main app configuration. The list
+of old settings are:
+* map/isMapViewerEnabled
+* map/is3DModeAllowed
+* map/bingKey
+* map/isSaveMapInCatalogAllowed
+* map/proj4js
+* map/config
+* system/ui/defaultView
+
+Check if needed:
+* metadata/editor/schemaConfig
+* 
+
+
+Settings API change:
+* A new operation is added in order to collect the value of JSON node in a JSON setting. GET /api/settings/<value>?node=config.download
 
 ## Build custom configuration
 
