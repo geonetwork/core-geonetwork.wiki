@@ -124,6 +124,13 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td>Francois Prunayre, Arnaud de Groof, Vincent Bombaerts</td>
 		<td>On going</td>
 	</tr>
+        <tr>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Extractor-App-proposal">Extractor app </a></td>
+		<td>2016-12-05</td>
+		<td>3.4.0</td>
+		<td>Francois Prunayre, Arnaud de Groof, Vincent Bombaerts</td>
+		<td>On going</td>
+	</tr>
 </table>
 
 
