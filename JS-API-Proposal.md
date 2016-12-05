@@ -2,6 +2,7 @@
 The JS API mode allows to build a catalog application from a JSON configuration file and the load of the GeoNetwork JS library. The main goal is to be able to embed GeoNetwork in third party website like CMS. The initial development was made for Ifremer to add GeoNetwork catalog and maps in Liferay & EZpublish. This proposal is supported by the Metawal project.
 
 
+
 ## API configuration
 
 A new setting for the main app configuration is added. 
