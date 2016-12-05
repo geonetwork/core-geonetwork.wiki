@@ -11,6 +11,11 @@ Once added to the extraction selection, user can click ```extract``` and open th
 configuration panel.
 
 
+Sample extractor apps:
+
+* Sextant https://github.com/camptocamp/sextant/tree/master/extracteur
+*  geOrchestra https://github.com/georchestra/georchestra/tree/15.12/extractorapp
+
 ### Review list of records
 
 ### Add restrictions
