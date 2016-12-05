@@ -97,6 +97,36 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
     </tr>
 </table>
 
+<a name="a3.4.0release"/>
+## 3.4.0 release
+
+
+<table>
+	<tr>
+		<th>Proposal</th>
+		<th>Date</th>
+		<th>Target version</th>
+		<th>Author(s)</th>
+		<th>Status</th>
+	</tr>
+        <tr>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/ProposalJsApi">JS API</a></td>
+		<td>2016-12-05</td>
+		<td>3.4.0</td>
+		<td>Francois Prunayre, Arnaud de Groof, Vincent Bombaerts</td>
+		<td>CFV</td>
+	</tr>
+        <tr>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/ProposalBasket">Basket for custom selection</a></td>
+		<td>2016-12-05</td>
+		<td>3.4.0</td>
+		<td>Francois Prunayre, Arnaud de Groof, Vincent Bombaerts</td>
+		<td>CFV</td>
+	</tr>
+</table>
+
+
+
 <a name="a3.2.0release"/>
 ## 3.2.0 release
 
