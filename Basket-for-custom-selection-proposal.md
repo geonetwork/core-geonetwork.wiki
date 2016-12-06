@@ -43,17 +43,19 @@ By default, the following persistent selections are added:
 
 
 A new table is added ```selections```
- * type
- * metadataId
- * userId
+* type
+* metadataId
+* userId
 
+How to share a selection ?
+ 
 
 API:
 * GET /api/selections/persistent: Return the list of persistent selection
-* GET /api/selections/persistent/<selectionId>: Return the list of records for current user
-* GET /api/selections/persistent/<selectionId>/<userId>: Return the list of records for requested user 
-* PUT /api/selections/persistent/<selectionId>/<userId>: Add records to requested user selection 
-* DELETE /api/selections/persistent/<selectionId>/<userId>: Delete records from requested user selection
+* GET /api/selections/persistent/```selectionId```: Return the list of records for current user
+* GET /api/selections/persistent/```selectionId```/```userId```: Return the list of records for requested user 
+* PUT /api/selections/persistent/```selectionId```/```userId```: Add records to requested user selection 
+* DELETE /api/selections/persistent/```selectionId```/```userId```: Delete records from requested user selection
  
 
 ## Watching selection
