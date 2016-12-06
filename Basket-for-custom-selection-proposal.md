@@ -48,7 +48,23 @@ A new table is added ```selections```
 * metadataId
 * userId
 
-How to share a selection ?
+or 
+
+
+selection
+* label
+* userid
+* watch : y/n
+
+selectionMetadata
+* selId
+* metadata
+
+
+Persistent selection are indexed in lucene
+* selection_```name```: userId
+
+How to share a selection ? Using the search.
  
 
 API:
