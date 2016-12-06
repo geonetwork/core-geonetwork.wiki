@@ -33,6 +33,7 @@ var gnCfg = {
       // Par exemple, filter: 'resourceType=maps', pour ne rechercher que des cartes
       tabs: 'resourceType',
       facets: ['inspireTheme', 'category']
+      // TODO: template, noSearchForm only results matching a search, filter 
     },
     // Application panier
     basket: {
