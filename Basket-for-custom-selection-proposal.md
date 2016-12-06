@@ -43,7 +43,7 @@ By default, the following persistent selections are added:
 
 
 A new table is added ```selections```
-* type
+* type (allow free persistent selection tag ???)
 * metadataId
 * userId
 
