@@ -4,7 +4,7 @@ A rule is defined to know if a record can be extracted or not. By default, all r
 can be extracted. Custom rules could define more strict rules eg. only records with WFS links
 can be extracted.
 
-== What is the rule for MW ? ==
+== What is the rule for MW ? Keyword ==
 
 
 Once added to the extraction selection, user can click ```extract``` and open the extractor app
@@ -14,7 +14,7 @@ configuration panel.
 Sample extractor apps:
 
 * Sextant https://github.com/camptocamp/sextant/tree/master/extracteur
-*  geOrchestra https://github.com/georchestra/georchestra/tree/15.12/extractorapp
+* geOrchestra https://github.com/georchestra/georchestra/tree/15.12/extractorapp
 
 ### Review list of records
 
