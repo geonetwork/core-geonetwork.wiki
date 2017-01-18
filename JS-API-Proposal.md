@@ -11,7 +11,7 @@ The initial development was made for Ifremer to add GeoNetwork catalog and maps 
 
 ## API configuration
 
-A new setting ```ui/config``` for the main app configuration is added.
+A new setting ```ui/searchAppConfig``` for the main app configuration is added.
 
 This setting is a JSON object that can be configured from the admin page. It defines how the main search application is. The configuration is the following:
 
