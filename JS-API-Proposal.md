@@ -195,6 +195,9 @@ party application. This page provides all the JS API settings and allows user to
 application configuration as JSON file.
 
 
+![](https://github.com/geonetwork/wiki_images/blob/master/proposals/gn-jsapi-config.png?raw=true)
+
+
 ## Testing
 
 A simple HTML page is created in order to test the JS API.
