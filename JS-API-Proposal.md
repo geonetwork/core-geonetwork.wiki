@@ -1,87 +1,157 @@
 
-The JS API mode allows to build a catalog application from a JSON configuration file and the load of the GeoNetwork JS library. The main goal is to be able to embed GeoNetwork in third party website like CMS. The initial development was made for Ifremer to add GeoNetwork catalog and maps in Liferay & EZpublish. This proposal is supported by the Metawal project.
+The JS API mode allows to build a catalog application from a JSON configuration file and the load of the GeoNetwork JS library. The main goals are:
+* clarify UI configuration (by grouping and documenting all UI options)
+* be able to embed GeoNetwork in third party website like CMS. 
+* add admin interface to customize UI options (and preview results)
+
+
+The initial development was made for Ifremer to add GeoNetwork catalog and maps in Liferay & EZpublish. This proposal is supported by the Metawal project.
 
 
 
 ## API configuration
 
-A new setting for the main app configuration is added. 
-This setting is a JSON object that can be configured from the admin page.
-It defines how the main search application is. 
+A new setting ```ui/config``` for the main app configuration is added.
 
-The following configuration is used to configure the application.
+This setting is a JSON object that can be configured from the admin page. It defines how the main search application is. The configuration is the following:
 
 ```
 // GeoNetwork JS API Configuration
 var gnCfg = {
-  mods: {
-    // Search app
-    search: {
-      hitsPerPage: [10, 50, 100],
-      sortBy: ['relevancy', 'title', 'changeDate'],
-      minimap: {
-
+      'langDetector': {
+        'fromHtmlTag': false,
+        'regexp': '^\/[a-zA-Z0-9_\-]+\/[a-zA-Z0-9_\-]+\/([a-z]{3})\/',
+        'default': 'eng'
       },
-      filters: [
-        {id: 'any', label: {fre: 'Recherche'}},
-        {id: 'theme_wallon', label: {fre: 'Thèmes'}},
-        {id: 'orgName', label: {fre: 'Propriétaires'}}
-        ],
-      // Filtre optionnel permettant de surcharger toutes
-      // les recherches
-      // filter: '',
-      // Par exemple, filter: 'resourceType=maps', pour ne rechercher que des cartes
-      tabs: 'resourceType',
-      facets: ['inspireTheme', 'category']
-      // TODO: template, noSearchForm only results matching a search, filter 
-    },
-    // Application panier
-    basket: {
-      // http://geoportail.wallonie.be/mes-notifications-et-services
-      // Les notifications enregistrent pour un utilisateur une liste d'UUIDs
-      // Affiche une liste de fiche avec un filtrage rapide sur une facette
-      // Notifie les utilisateurs lors de mise à jour des fiches
-      notifications: {
-        facets: ['resourceType']
+      'nodeDetector': {
+        'regexp': '^\/[a-zA-Z0-9_\-]+\/([a-zA-Z0-9_\-]+)\/[a-z]{3}\/',
+        'default': 'srv'
       },
-      // http://geoportail.wallonie.be/mes-notifications-et-services
-      // Les préférées enregistrent pour un utilisateur une liste d'UUIDs
-      // Cette liste s'affiche et permet de retrouver une fiche rapidement
-      // Dans walonmap, elles ne portent que sur des services
-      preferred: {
-        filter: 'resourceType:service'
-      },
-      // http://geoportail.wallonie.be/sites/geoportail/geodata-donwload.html
-      // L'extracteur prépare le téléchargement en demandant à l'utilisateur
-      // de préciser ses besoins. Ces informations sont ensuite transmisent à
-      // un outil d'extraction.
-      download: {
-        config: {
-          formats: 'http://extractor.api.be/formats',
-          // or an [{id: 'ESRI Shapefile', label: {fre: 'Fichier de formes'}]
-          crs: 'http://extractor.api.be/crs',
-          // or an [{id: 'EPSG:4326', label: {fre: 'WGS 84'}]
+      'mods': {
+        'header': {
+          'enabled': true,
+          'languages': {
+            'eng': 'en',
+            'dut': 'du',
+            'fre': 'fr',
+            'ger': 'ge',
+            'kor': 'ko',
+            'spa': 'es',
+            'cze': 'cz',
+            'cat': 'ca',
+            'fin': 'fi',
+            'ice': 'is'
+          }
         },
-        aoi: {
-          type: ['communes', 'bbox']
+        'home': {
+          'enabled': true,
+          'appUrl': '#/home'
         },
-        license: {
-          // Add form configuration
+        'search': {
+          'enabled': true,
+          'appUrl': '#/search',
+          'hitsperpageValues': [10, 50, 100],
+          'paginationInfo': {
+            'hitsPerPage': 20
+          },
+          'facetsSummaryType': 'details',
+          'facetConfig': [
+            // {
+            // key: 'createDateYear',
+            // labels: {
+            //   eng: 'Published',
+            //   fre: 'Publication'
+            // }}
+          ],
+          filters: [],
+          'sortbyValues': [{
+            'sortBy': 'relevance',
+            'sortOrder': ''
+          }, {
+            'sortBy': 'changeDate',
+            'sortOrder': ''
+          }, {
+            'sortBy': 'title',
+            'sortOrder': 'reverse'
+          }, {
+            'sortBy': 'rating',
+            'sortOrder': ''
+          }, {
+            'sortBy': 'popularity',
+            'sortOrder': ''
+          }, {
+            'sortBy': 'denominatorDesc',
+            'sortOrder': ''
+          }, {
+            'sortBy': 'denominatorAsc',
+            'sortOrder': 'reverse'
+          }],
+          'sortBy': 'relevance',
+          'resultViewTpls': [{
+            'tplUrl': '../../catalog/components/' +
+                'search/resultsview/partials/viewtemplates/grid.html',
+            'tooltip': 'Grid',
+            'icon': 'fa-th'
+          }],
+          'resultTemplate': '../../catalog/components/' +
+              'search/resultsview/partials/viewtemplates/grid.html',
+          'formatter': {
+            'list': [{
+              'label': 'full',
+              'url' : '../api/records/{{md.getUuid()}}/' +
+                  'formatters/xsl-view?root=div&view=advanced'
+            }]
+          },
+          'linkTypes': {
+            'links': ['LINK', 'kml'],
+            'downloads': ['DOWNLOAD'],
+            'layers': ['OGC'],
+            'maps': ['ows']
+          }
         },
-        userDetails: {
-          // Add user form info
+        'map': {
+          'enabled': true,
+          'appUrl': '#/map',
+          'is3DModeAllowed': true,
+          'storage': 'sessionStorage',
+          'map': '../../map/config-viewer.xml',
+          'listOfServices': {
+            'wms': [{'name': 'BRGM',
+              'url': 'http://geoservices.brgm.fr/geologie'}],
+            'wmts': []},
+          'useOSM': true,
+          'context': '',
+          'layer': {
+            'url': 'http://www2.demis.nl/mapserver/wms.asp?',
+            'layers': 'Countries',
+            'version': '1.1.1'
+          },
+          'projection': 'EPSG:3857',
+          'projectionList': [{
+            'code': 'EPSG:4326',
+            'label': 'WGS84 (EPSG:4326)'
+          }, {
+            'code': 'EPSG:3857',
+            'label': 'Google mercator (EPSG:3857)'
+          }]
+        },
+        'editor': {
+          'enabled': true,
+          'appUrl': '../../srv/eng/catalog.edit'
+        },
+        'admin': {
+          'enabled': true,
+          'appUrl': '../../srv/eng/admin.console'
+        },
+        'signin': {
+          'enabled': true,
+          'appUrl': '../../srv/eng/catalog.signin'
+        },
+        'signout': {
+          'appUrl': '../../signout'
         }
       }
-    },
-    // Map
-    map: {
-      synchWithMinimap: true|false
     }
-  },
-  // Define how to add to custom map app
-  mapLinks: {
-    wms: 'walonmap?uuid={{uuid}}&layerurl={{url}}&layer={{name}}'
-  }
 };
 
 <!-- Main application container -->
@@ -93,7 +163,10 @@ var gnCfg = {
 <script src="http://localhost:8080/geonetwork/static/lib.js"></script>
 ```
 
-This configuration is used in the GeoNetwork main app.
+This configuration is used in:
+* the GeoNetwork main app.
+* the API testing page
+
 
 ## Settings change
 
