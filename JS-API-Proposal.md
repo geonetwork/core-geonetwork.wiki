@@ -8,6 +8,7 @@ The JS API mode allows to build a catalog application from a JSON configuration 
 The initial development was made for Ifremer to add GeoNetwork catalog and maps in Liferay & EZpublish. This proposal is supported by the Metawal project.
 
 
+See video https://www.youtube.com/watch?v=pFyh8LZneIo
 
 ## API configuration
 
