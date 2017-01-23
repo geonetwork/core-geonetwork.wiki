@@ -15,6 +15,15 @@
   </tr>
 </table>
 
+# Proposal Type:
+* Type: UI
+* Module: UI
+
+# Voting History
+ * Vote Proposed: 27 January 2017
+  * 
+  
+
 
 
 The JS API mode allows to build a catalog application from a JSON configuration file and the load of the GeoNetwork JS library. The main goals are:
