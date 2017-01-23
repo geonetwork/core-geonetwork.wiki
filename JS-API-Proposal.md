@@ -1,3 +1,21 @@
+<table>
+  <tr>
+      <td>Date</td><td>23 January 2017</td>
+      <td>Contacts</td><td>Francois Prunayre</td>
+  </tr>
+  <tr>
+      <td>Status</td><td>Call for vote</td>
+      <td>Release</td><td>3.4?</td>
+  </tr>
+  <tr>
+      <td>Source code</td><td colspan="3"><a href="https://github.com/geonetwork/core-geonetwork/pull/XXX">PR 1280</a></td>
+  </tr>
+  <tr>
+      <td>Supported by</td><td colspan="3">metawal, ifremer</td>
+  </tr>
+</table>
+
+
 
 The JS API mode allows to build a catalog application from a JSON configuration file and the load of the GeoNetwork JS library. The main goals are:
 * clarify UI configuration (by grouping and documenting all UI options)
