@@ -1,20 +1,36 @@
+<table>
+  <tr>
+      <td>Date</td><td>2 February 2017</td>
+      <td>Contacts</td><td>Francois Prunayre</td>
+  </tr>
+  <tr>
+      <td>Status</td><td>Call for vote</td>
+      <td>Release</td><td>3.4?</td>
+  </tr>
+  <tr>
+      <td>Source code</td><td colspan="3"><a href="https://github.com/geonetwork/core-geonetwork/pull/1866">PR 1866</a></td>
+  </tr>
+  <tr>
+      <td>Supported by</td><td colspan="3">metawal</td>
+  </tr>
+</table>
+
+# Proposal Type:
+* Type: UI
+* Module: UI
+
+# Voting History
+ * Vote Proposed: 03 February 2017
+  * 
+  
+
+
+
+See https://github.com/geonetwork/core-geonetwork/pull/1866
+
 
 Currently GeoNetwork only support simple & single selection by session. In order to improve
 that mechanism, this proposal add customizable basket feature.
-
-## Multiple selections
-
-Instead of having only one selection in session tagged "metadata" and used by all selection 
-pages (eg. selection in main search, selection in editor board, in batch process) which can
-currently be mixed, improve that to be able to have multiple session selection at a time.
-
-Each selection page, can provide an optional unique ```bucket``` name and as such do not mix 
-selection from other pages.
-
-API change:
-* A new operation is added in order to delete all selection in a session DELETE /api/selections
-
-Session selection are cleared when session ends.
 
 
 ## Add to map selection
