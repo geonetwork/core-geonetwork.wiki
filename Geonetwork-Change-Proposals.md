@@ -111,11 +111,11 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<th>Status</th>
 	</tr>
         <tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/JS-API-Proposal">JS API</a></td>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/JS-client-API-Proposal">JS API</a></td>
 		<td>2016-12-05</td>
 		<td>3.4.0</td>
 		<td>Francois Prunayre, Arnaud de Groof, Vincent Bombaerts</td>
-		<td>On going</td>
+		<td>CFV</td>
 	</tr>
         <tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Basket-for-custom-selection-proposal">Basket for custom selection</a></td>
