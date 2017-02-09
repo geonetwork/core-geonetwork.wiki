@@ -21,7 +21,7 @@
 
 # Voting History
  * Vote Proposed: 27 January 2017
-  * 
+  * +1 from Florent, Jose, Francois
   
 
 
