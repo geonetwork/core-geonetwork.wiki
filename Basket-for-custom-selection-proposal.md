@@ -5,7 +5,7 @@
   </tr>
   <tr>
       <td>Status</td><td>Call for vote</td>
-      <td>Release</td><td>3.4?</td>
+      <td>Release</td><td>3.4</td>
   </tr>
   <tr>
       <td>Source code</td><td colspan="3"><a href="https://github.com/geonetwork/core-geonetwork/pull/1866">PR 1866</a></td>
