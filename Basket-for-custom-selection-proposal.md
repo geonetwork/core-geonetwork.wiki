@@ -21,7 +21,8 @@
 
 # Voting History
  * Vote Proposed: 14 February 2017
-  * 
+  * +1 from Emanuele, Francois - PSC member
+  * +1 from Maria - Committer
   
 
 
