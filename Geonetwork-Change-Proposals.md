@@ -366,8 +366,7 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td>Motion passed - Done</td>
 	</tr>
 	<tr>
-		<td><a href=https://github.com/geonetwork/core-geonetwork/wiki/Custom-Privileges-Filter
-">Custom privileges filter</a></td>
+		<td><a href=https://github.com/geonetwork/core-geonetwork/wiki/Custom-Privileges-Filter">Custom privileges filter</a></td>
 		<td>2014-04-14</td>
 		<td>2.11</td>
 		<td>Francois Prunayre / Florent Gravin</td>
