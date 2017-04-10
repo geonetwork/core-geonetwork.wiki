@@ -279,7 +279,6 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<th>Author(s)</th>
 		<th>Status</th>
 	</tr>
-
 	<tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Documentation-Improvement">Documentation improvement</a></td>
 		<td>2014-01-10</td>
@@ -301,7 +300,6 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td>Florent Gravin</td>
 		<td>OnGoing</td>
 	</tr>
-
         <tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/201411HierarchicalFacetSupport">Support for Hierarchical Faceted Search</a></td>
 		<td>2014-11-13</td>
@@ -465,6 +463,7 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td> Pending </td>
 	</tr>
 </table>
+
 
 <a name="a2.10.0release"/>
 
