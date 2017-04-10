@@ -29,6 +29,7 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 * [Non active proposals](#Nonactiveproposals)
 
 <a name="future-releases"/>
+
 ## Future releases
 
 <table>
@@ -77,6 +78,7 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 </table>
 
 <a name="a4.0.0release"/>
+
 ## 4.0.0 release
 
 
