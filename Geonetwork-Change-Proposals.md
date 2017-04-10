@@ -101,6 +101,7 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 </table>
 
 <a name="a3.4.0release"/>
+
 ## 3.4.0 release
 
 
@@ -138,6 +139,7 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 
 
 <a name="a3.2.0release"/>
+
 ## 3.2.0 release
 
 
@@ -202,6 +204,7 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 
 
 <a name="a3.0.4release"/>
+
 ## 3.0.4 release
 
 <table>
@@ -220,7 +223,9 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td>Motion passed - Done</td>
 	</tr>
 </table> 
+
 <a name="a3.0.3release"/>
+
 ## 3.0.3 release
 
 
@@ -263,6 +268,7 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 </table>
 
 <a name="a3.0.0release"/>
+
 ## 3.0.0 release
 
 <table>
@@ -462,6 +468,7 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 </table>
 
 <a name="a2.10.0release"/>
+
 ## 2.10.0 release
 
 <table>
@@ -612,6 +619,7 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 </table>
 
 <a name="a2.8.1release"/>
+
 ## 2.8.1 release
 
 <table>
@@ -645,6 +653,7 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 </table>
 
 <a name="a2.8.0release"/>
+
 ## 2.8.0 release
 
 <table>
@@ -1010,6 +1019,7 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 </table>
 
 <a name="a2.6.xrelease"/>
+
 ## 2.6.x release
 
 <table>
@@ -1043,6 +1053,7 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 </table>
 
 <a name="a2.5.1release"/>
+
 ## 2.5.1 release
 
 * Code freeze : May 14st
@@ -1088,6 +1099,7 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 </table>
 
 <a name="a2.5.0release"/>
+
 ## 2.5.0 release
 
 * Code freeze : May 1st 2010
@@ -1342,6 +1354,7 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 </table>
 
 <a name="a2.4.3release"/>
+
 ## 2.4.3 release
 
 * Release date : May 26 2010
@@ -1406,6 +1419,7 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 </table>
 
 <a name="a2.4.0release"/>
+
 ## 2.4.0 release
 
 <table>
@@ -1538,6 +1552,7 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 </table>
 
 <a name="a2.3.0release"/>
+
 ## 2.3.0 release
 
 <table>
@@ -1562,6 +1577,7 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 </table>
 
 <a name="Archivepostponedproposals"/>
+
 ## Archive &amp; postponed proposals
 
 <table>
