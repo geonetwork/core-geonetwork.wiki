@@ -1,3 +1,11 @@
+## Presentations & discussions
+
+* Indexing WFS in ES
+* Dashboards & GeoNetwork
+* User projects
+
+  * geocat.ch
+
 ## Work items
 
 * API 
@@ -6,5 +14,8 @@
   * Add validations for DTO and domain objects.
 
 * Remove old Jeeves services in develop branch.
+* Elastic search migration
+
+  * Replace search statistics in db by ES
 
 * Review/merge of pull requests.
