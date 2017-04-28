@@ -18,4 +18,6 @@
 
   * Replace search statistics in db by ES
 
+* Review code quality rules for checkstyle to fix them and agree on the rules to use (Sun vs Google)
+
 * Review/merge of pull requests.
