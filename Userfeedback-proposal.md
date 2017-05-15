@@ -43,7 +43,7 @@ We suggest to create new api-methods to retrieve and create user feedback. The a
 * An external forum/issue system (new issues will be created in the external system, tagged with the metadata-uri)
 The api will also manage to send email to the metadata owner in case new feedback is created.
 
-For storage a schema-profile using the GUF schema will be introduced. The GUF schema is advertised here http://schemas.opengis.net/guf/1.0/. We will focus on idexing and linking to metadata, since visualisation and edits using the gn-editor are not in the scope of this proposal
+For storage a schema-profile using the GUF schema will be introduced. The GUF schema is advertised here http://schemas.opengis.net/guf/1.0/. We will focus on idexing and linking to metadata, since visualisation and edits using the gn-editor are not in the scope of this proposal. Would be interesting to provide mappings to https://schema.org/Rating and [duv](https://www.w3.org/TR/vocab-duv/) as part of the html and rdf output formats.
 
 The admin > settings page will have a setting which facilitates to replace the current "rating stars" with this user feedback mechanism. 
 
