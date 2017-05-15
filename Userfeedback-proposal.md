@@ -21,7 +21,7 @@
 
 # Overview
 
-The W3C working group 'Data on the Web Best Practices' recently included 2 best practices related to gathering and publishing of user feedback when publishing data on the web. In the spatial domain the FP7 GeoViqua project has raised this topic before, the latter work is now adopted by OGC in the Geospatial User Feedback working group.
+The W3C working group [Data on the Web Best Practices](https://www.w3.org/TR/dwbp/) recently included 2 best practices related to gathering and publishing of user feedback when publishing data on the web. In the spatial domain the [FP7 GeoViqua project](https://github.com/GeoViQua) has raised this topic before, the latter work is now adopted by OGC in the [Geospatial User Feedback working group](http://www.opengeospatial.org/standards/guf).
 
 User feedback provides ways to improve metadata and data quality.  Publishing the collected user feedback in the context (metadata) of the dataset provides value to potential users. User feedback can contain hints how to best use the data and gives an indication of the relevance of a dataset.  
 
