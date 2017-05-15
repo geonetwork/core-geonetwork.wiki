@@ -34,6 +34,9 @@ This work is executed in the scope of the EU’s ISA2 Programme, The EC Joint Re
 
 The UI will be updated to show for every metadata recent user feedback and the option to add new user feedback
 
+![detail page](http://pvgenuchten.github.io/images/guf/elise_detailpage.png)
+![add comment](http://pvgenuchten.github.io/images/guf/elise_addcomment.png)
+
 We suggest to create new api-methods to retrieve and create user feedback. The api will be designed in such a way that it will be quite easy to override the storage mechanism to a custom storage backend. Foreseen storage backends are:
 * The catalog itself (using the GUF schema, see below)
 * A database table
@@ -41,6 +44,10 @@ We suggest to create new api-methods to retrieve and create user feedback. The a
 The api will also manage to send email to the metadata owner in case new feedback is created.
 
 For storage a schema-profile using the GUF schema will be introduced. The GUF schema is advertised here http://schemas.opengis.net/guf/1.0/. We will focus on idexing and linking to metadata, since visualisation and edits using the gn-editor are not in the scope of this proposal
+
+The admin > settings page will have a setting which replaces the current "rating stars" with this user feedback mechanism. 
+
+The amount of (positive) user-feedback provided for a metadata should increase it's relevance in the search index 
 
 # Proposal Type:
 
