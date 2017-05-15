@@ -45,9 +45,9 @@ The api will also manage to send email to the metadata owner in case new feedbac
 
 For storage a schema-profile using the GUF schema will be introduced. The GUF schema is advertised here http://schemas.opengis.net/guf/1.0/. We will focus on idexing and linking to metadata, since visualisation and edits using the gn-editor are not in the scope of this proposal
 
-The admin > settings page will have a setting which replaces the current "rating stars" with this user feedback mechanism. 
+The admin > settings page will have a setting which facilitates to replace the current "rating stars" with this user feedback mechanism. 
 
-The amount of (positive) user-feedback provided for a metadata should increase it's relevance in the search index 
+The amount of (positive) user-feedback provided for a metadata should increase its relevance in the search index 
 
 # Proposal Type:
 
