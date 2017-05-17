@@ -91,7 +91,7 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<th>Status</th>
 	</tr>
 	<tr>
-		<td><a href="">Solr migration</a></td>
+		<td><a href="">Index migration</a></td>
 		<td>2016-05-23</td>
 		<td>4.0.0</td>
 		<td></td>
@@ -125,7 +125,7 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td>2016-12-05</td>
 		<td>3.4.0</td>
 		<td>Francois Prunayre, Arnaud de Groof, Vincent Bombaerts</td>
-		<td>On going</td>
+		<td>Motion passed - Done</td>
 	</tr>
         <tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Extractor-App-proposal">Extractor app </a></td>
@@ -163,7 +163,7 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td>2016-05-23</td>
 		<td>3.2.0</td>
 		<td>Francois Prunayre, Paul Van Genuchten, Jose Garcia</td>
-		<td>CFV</td>
+		<td>Motion passed - Done</td>
 	</tr>
 	<tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/WFS-Filters-based-on-WFS-indexing-with-SOLR">WFS Filters based on WFS indexing with SOLR</a></td>
