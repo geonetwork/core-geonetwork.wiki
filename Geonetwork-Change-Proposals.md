@@ -141,6 +141,13 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td>Paul van Genuchten, Jose Garcia</td>
 		<td>On going</td>
 	</tr>
+<tr>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/use-iso19110-in-featureinfo-proposal">Use featurecatalog to improve featureinfo visualisation</a></td>
+		<td>2017-05-19</td>
+		<td>3.4.0</td>
+		<td>Paul van Genuchten, Jose Garcia</td>
+		<td>On going</td>
+	</tr>
 </table>
 
 
