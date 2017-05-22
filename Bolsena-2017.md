@@ -1,8 +1,12 @@
 ## Presentations & discussions
 
 * API discussion 
- * Old services removal
- * Standard services (eg. CSW, Atom) cf. https://github.com/geonetwork/core-geonetwork/pull/1900#discussion_r117707971
+
+  * Old services removal
+
+  * Standard services (eg. CSW, Atom) cf. https://github.com/geonetwork/core-
+geonetwork/pull/1900#discussion_r117707971
+
 * Indexing WFS in ES
 * Dashboards & GeoNetwork
 * User projects
