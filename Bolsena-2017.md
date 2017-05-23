@@ -8,6 +8,8 @@
 geonetwork/pull/1900#discussion_r117707971
 
 * Indexing WFS in ES
+* Testing: cucumber experience in NL ?
+* ISO19115-3: Add to GN default schema ? 
 * Dashboards & GeoNetwork
 * User projects
 
