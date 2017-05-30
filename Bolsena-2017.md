@@ -29,4 +29,6 @@ geonetwork/pull/1900#discussion_r117707971
 
 * Review code quality rules for checkstyle to fix them and agree on the rules to use (Sun vs Google)
 
+* Remove subversion ? or improve error on startup
+
 * Review/merge of pull requests.
