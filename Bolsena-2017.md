@@ -1,5 +1,6 @@
 ## Presentations & discussions
 
+* UI https://github.com/geonetwork/core-geonetwork/pull/1867
 * API discussion 
 
   * Old services removal
