@@ -16,6 +16,8 @@ geonetwork/pull/1900#discussion_r117707971
 
 ## Work items
 
+* Release of 3.2.2?
+
 * API 
 
   * Finish migration of pending services (harvesters, thesaurus, reports, etc).
