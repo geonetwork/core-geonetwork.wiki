@@ -24,7 +24,7 @@ geonetwork/pull/1900#discussion_r117707971
 
 ## Work items
 
-* Release of 3.2.2?
+* Release of 3.2.2? and 3.4.0 ?
 
 * API 
 
@@ -33,7 +33,7 @@ geonetwork/pull/1900#discussion_r117707971
 
 * Remove old Jeeves services in develop branch.
 * Elastic search migration
-
+  * WFS filter improvements https://github.com/camptocamp/sextant-geonetwork/pull/24
   * Replace search statistics in db by ES
 
 * Review code quality rules for checkstyle to fix them and agree on the rules to use (Sun vs Google)
