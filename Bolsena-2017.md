@@ -10,10 +10,12 @@ geonetwork/pull/1900#discussion_r117707971
 
 * Moving to ES: Indexing WFS & indexing catalogue content (https://github.com/geonetwork/core-geonetwork/pull/1966)
 * Testing: cucumber experience in NL ?
+* uri strategy and content negotiation
 * ISO19115-3: Add to GN default schema ? 
 * User projects
 
   * geocat.ch
+  * nationaalgeoregister.nl
 
 ## Work items
 
