@@ -17,6 +17,8 @@ geonetwork/pull/1900#discussion_r117707971
   * geocat.ch
   * nationaalgeoregister.nl
 
+* Modernize/Restyle the GeoNetwork website? (http://geonetwork-opensource.org/)
+
 ## Work items
 
 * Release of 3.2.2?
@@ -36,5 +38,3 @@ geonetwork/pull/1900#discussion_r117707971
 * Remove subversion ? or improve error on startup
 
 * Review/merge of pull requests.
-
-* Modernize/Restyle the GeoNetwork website? (http://geonetwork-opensource.org/)
