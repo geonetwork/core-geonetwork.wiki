@@ -18,6 +18,9 @@ geonetwork/pull/1900#discussion_r117707971
   * nationaalgeoregister.nl
 
 * Modernize/Restyle the GeoNetwork website? (http://geonetwork-opensource.org/)
+* Dataset centric examples of Geonetwork with good styling
+* Examples of CesiumJS + GN3 (update to new versions of CesiumJS, TerrainProvider for examples)
+
 
 ## Work items
 
