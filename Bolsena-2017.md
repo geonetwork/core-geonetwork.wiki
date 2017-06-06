@@ -36,3 +36,5 @@ geonetwork/pull/1900#discussion_r117707971
 * Remove subversion ? or improve error on startup
 
 * Review/merge of pull requests.
+
+* Modernize/Restyle the GeoNetwork website? (http://geonetwork-opensource.org/)
