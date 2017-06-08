@@ -12,11 +12,11 @@
   * nationaalgeoregister.nl
 * API discussion 
   * Old services removal
-  * Standard services (eg. CSW, Atom) cf. https://github.com/geonetwork/core-
-geonetwork/pull/1900#discussion_r117707971
+  * Standard services (eg. CSW, Atom) cf. https://github.com/geonetwork/core-geonetwork/pull/1900#discussion_r117707971
+  * [URI strategy and content negotiation](uristrategy)
 * Features & dev
   * Moving to ES: Indexing WFS & indexing catalogue content (https://github.com/geonetwork/core-geonetwork/pull/1966)
-  * URI strategy and content negotiation
+  
   * ISO19115-3: Add to GN default schema ? 
   * Review code quality rules for checkstyle to fix them and agree on the rules to use (Sun vs Google)
   * Testing: cucumber experience in NL ?
