@@ -16,7 +16,7 @@
 geonetwork/pull/1900#discussion_r117707971
 * Features & dev
   * Moving to ES: Indexing WFS & indexing catalogue content (https://github.com/geonetwork/core-geonetwork/pull/1966)
-  * uri strategy and content negotiation
+  * URI strategy and content negotiation
   * ISO19115-3: Add to GN default schema ? 
   * Review code quality rules for checkstyle to fix them and agree on the rules to use (Sun vs Google)
   * Testing: cucumber experience in NL ?
