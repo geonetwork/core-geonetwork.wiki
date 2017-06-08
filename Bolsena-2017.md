@@ -21,8 +21,9 @@ geonetwork/pull/1900#discussion_r117707971
   * Review code quality rules for checkstyle to fix them and agree on the rules to use (Sun vs Google)
   * Testing: cucumber experience in NL ?
 * Community & conferences
- * Modernize/Restyle the GeoNetwork website? (http://geonetwork-opensource.org/)
- * Workshops & presentations at FOSS4G(-EU https://europe.foss4g.org/2017/Workshops), INSPIRE conference 
+  * Modernize/Restyle the GeoNetwork website? (http://geonetwork-opensource.org/)
+  * Workshops & presentations at FOSS4G(-EU https://europe.foss4g.org/2017/Workshops), INSPIRE conference 
+  * OSGeo live updated
 
 
 ## Work items
