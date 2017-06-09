@@ -10,6 +10,7 @@
 * User projects
   * geocat.ch
   * nationaalgeoregister.nl
+  * sextant / Map & WPS
 * API discussion 
   * Old services removal
   * Standard services (eg. CSW, Atom) cf. https://github.com/geonetwork/core-geonetwork/pull/1900#discussion_r117707971
