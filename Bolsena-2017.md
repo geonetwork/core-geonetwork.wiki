@@ -17,6 +17,7 @@
   * [URI strategy and content negotiation](uristrategy)
 * Features & dev
   * Moving to ES: Indexing WFS & indexing catalogue content (https://github.com/geonetwork/core-geonetwork/pull/1966)
+  * Facets using multiple values for a facet: current implementation only allows 1 item selected per facet, not very useful in cases where a metadata can have several values for a facet item, like Topic Categories.
   
   * ISO19115-3: Add to GN default schema ? 
   * Review code quality rules for checkstyle to fix them and agree on the rules to use (Sun vs Google)
@@ -25,6 +26,7 @@
   * Modernize/Restyle the GeoNetwork website? (http://geonetwork-opensource.org/)
   * Workshops & presentations at FOSS4G(-EU https://europe.foss4g.org/2017/Workshops), INSPIRE conference 
   * OSGeo live updated
+  * Website: Add Case Studies page to share experiences of projects using GeoNetwork. Actually we have the gallery (http://geonetwork-opensource.org/gallery/gallery.html), but thats just a list of GeoNetwork installations. 
 
 
 ## Work items
