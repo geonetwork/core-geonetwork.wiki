@@ -22,7 +22,7 @@
   * [URI strategy and content negotiation](uristrategy)
 * Features & dev
   * Moving to ES: Indexing WFS & indexing catalogue content (https://github.com/geonetwork/core-geonetwork/pull/1966)
-  * Facets using multiple values for a facet: current implementation only allows 1 item selected per facet, not very useful in cases where a metadata can have several values for a facet item, like Topic Categories.
+  * Facets using multiple values for a facet: current implementation only allows 1 item selected per facet, not very useful in cases where a metadata can have several values for a facet item, like Topic Categories. (https://github.com/geonetwork/core-geonetwork/wiki/201411HierarchicalFacetSupport)
   
   * ISO19115-3: Add to GN default schema ? 
   * Review code quality rules for checkstyle to fix them and agree on the rules to use (Sun vs Google)
