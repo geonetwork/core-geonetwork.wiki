@@ -1,7 +1,10 @@
 ## Presentations & discussions
 
 * Releases & roadmap
-  * make 3.2.2? and 3.4.0 ?
+  * release 3.2.2 (Jose)
+  * merge in develop
+  * create a branch 3.4.x
+  * make 3.4.0 depending on the work done and if "stable" enough?
   * What will be the next one 3.6.x/4.0.x
 * User Interface
   * Dataset centric examples of Geonetwork with good styling (https://github.com/geonetwork/core-geonetwork/pull/1867)
