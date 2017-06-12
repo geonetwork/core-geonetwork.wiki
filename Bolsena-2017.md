@@ -7,6 +7,7 @@
   * Dataset centric examples of Geonetwork with good styling (https://github.com/geonetwork/core-geonetwork/pull/1867)
   * Maps & themes to guide users eg. Sweden https://www.geodata.se/geodataportalen
   * Examples of CesiumJS + GN3 (update to new versions of CesiumJS, TerrainProvider for examples)
+  * UI theming using API mode
 * User projects
   * geocat.ch
   * nationaalgeoregister.nl
