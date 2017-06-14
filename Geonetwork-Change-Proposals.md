@@ -114,6 +114,13 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<th>Status</th>
 	</tr>
         <tr>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/DashboardUsingES">Dashboards using Elasticsearch</a></td>
+		<td>2017-06-14</td>
+		<td>3.4.0</td>
+		<td>Francois Prunayre, Arnaud de Groof, Vincent Bombaerts</td>
+		<CFV</td>
+	</tr>
+        <tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/JS-client-API-Proposal">JS API</a></td>
 		<td>2016-12-05</td>
 		<td>3.4.0</td>
