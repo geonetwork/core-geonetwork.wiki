@@ -38,4 +38,4 @@ This proposal fix a number of issues discovered in the search statistics module:
   
 See PR for details:
 * Catalog content dashboard https://github.com/geonetwork/core-geonetwork/pull/1966
-* Search statistics 
+* Search statistics https://github.com/geonetwork/core-geonetwork/pull/2023
