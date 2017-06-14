@@ -8,7 +8,7 @@
       <td>Release</td><td>3.4</td>
   </tr>
   <tr>
-      <td>Source code</td><td colspan="3"><a href="https://github.com/geonetwork/core-geonetwork/pull/1966">PR 1966</a></td>
+      <td>Source code</td><td colspan="3"><a href="https://github.com/geonetwork/core-geonetwork/pull/1966">PR 1966</a> & <a href="https://github.com/geonetwork/core-geonetwork/pull/2023">PR 2023</a></td>
   </tr>
   <tr>
       <td>Supported by</td><td colspan="3">metawal, ifremer</td>
