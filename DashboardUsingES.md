@@ -34,7 +34,7 @@ and Kibana is used to create dashboards.
 
 This proposal fix a number of issues discovered in the search statistics module:
 * CSW and q services search were not logged since drilldown queries are used
-* Exclude fields property were not used
+* Exclude fields property was not used
   
 See PR for details:
 * Catalog content dashboard https://github.com/geonetwork/core-geonetwork/pull/1966
