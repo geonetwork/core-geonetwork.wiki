@@ -32,9 +32,11 @@ For this, an Elasticsearch index is used to:
 * index search statistics.
 and Kibana is used to create dashboards.
 
+The Elasticsearch node used can be the same as the one used for WFS harvesting. 
+
 This proposal fix a number of issues discovered in the search statistics module:
-* CSW and q services search were not logged since drilldown queries are used
-* Exclude fields property was not used
+* CSW and q services search were not logged since drilldown queries are used (ie. hierarchical facet)
+* Excluded fields property was not used (eg. it was logging all _op* privileges criteria)
   
 See PR for details:
 * Catalog content dashboard https://github.com/geonetwork/core-geonetwork/pull/1966
