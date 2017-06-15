@@ -10,7 +10,7 @@ Then you start committing and pushing to svbranch. At the same time, there are o
 
 **These commits pushed to master after creating svbranch will never be on svbranch.**
 
-![git basic branching](http://img827.imageshack.us/img827/3718/gitgeonetwork.png)
+![git basic branching](http://nvie.com/img/git-model@2x.png)
 
 At some point, you can merge svbranch to master, so the features pushed to this branch are also available on master. You can do it as often as you want. 
 
