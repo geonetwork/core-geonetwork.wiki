@@ -1,7 +1,7 @@
 
 ## Adding new committers
 
-Developers can obtain commit access to the GeoNetwork source code repository. Anyone can propose himself as a committer, although it is preferred that new committers are proposed by a member of the PSC. If you feel you can make a sustainable contribution to the project, a good start is to discuss this with a member of the PSC before making a proposal.
+Developers can obtain commit access to the GeoNetwork source code repository. Anyone can propose himself as a committer, although it is preferred that new committers are proposed by a member of the [[PSC]]. If you feel you can make a sustainable contribution to the project, a good start is to discuss this with a member of the [[PSC]] before making a proposal.
 
 To obtain such access, the following steps are required:
 
