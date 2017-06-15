@@ -37,3 +37,7 @@ Try to be as verbose as possible when describing what your code is doing. Better
 ### No merge commits with current branch
 
 If you are pulling from the official branch to your own branch, always rebase. Never to a merge commit.
+
+### Reviews
+
+For a PR to be accepted, it has to be reviewed at least by another person other than you. Better if more than one person can review it. Don't be shy asking for help or reviewing.
