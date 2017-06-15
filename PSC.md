@@ -6,12 +6,12 @@ Members that are inactive can be replaced by the PSC. If the PSC becomes dysfunc
 
 ## Members of the Project Steering Committee
 
-Jeroen Ticheler (Jeroen Ticheler * geocat net ​GeoCat) - Chair
-Patrizia Monteduro (Patrizia Monteduro * fao org ​FAO-UN)
-Emanuele Tajariol (e tajariol * mclink it - Independent consultant)
-Francois Prunayre (francois-xavier prunayre * Independent consultant ​http://fr.linkedin.com/in/fxprunayre)
-Simon Pigot (sppigot * Pigot Simon * csiro au ​CSIRO)
-vacancy - Proposed candidate Jesse Eichar
-vacancy - Proposed candidate Jose Garcia
+* Jeroen Ticheler (Jeroen Ticheler * geocat net ​GeoCat) - Chair
+* Patrizia Monteduro (Patrizia Monteduro * fao org ​FAO-UN)
+* Emanuele Tajariol (e tajariol * mclink it - Independent consultant)
+* Francois Prunayre (francois-xavier prunayre * Independent consultant ​http://fr.linkedin.com/in/fxprunayre)
+* Simon Pigot (sppigot * Pigot Simon * csiro au ​CSIRO)
+* vacancy - Proposed candidate Jesse Eichar
+* vacancy - Proposed candidate Jose Garcia
 
 More info https://trac.osgeo.org/geonetwork/wiki/PSC
