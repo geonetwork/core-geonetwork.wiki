@@ -41,3 +41,19 @@ If you are pulling from the official branch to your own branch, always rebase. N
 ### Reviews
 
 For a PR to be accepted, it has to be reviewed at least by another person other than you. Better if more than one person can review it. Don't be shy asking for help or reviewing.
+
+### Testing
+
+All new features or enhancements should have automatic tests.
+
+### Documenting
+
+All new features or enhacencements should have documentation, both on the source code and on the official documentation in https://github.com/geonetwork/doc
+
+### New libraries and dependencies
+
+If you are adding a new library or depencency on the code, you have to document it or point to any existing external documentation that covers:
+
+ * What the library does
+ * How it interacts with GeoNetwork or how to extend the current usage on GeoNetwork
+ * Pointer to official library tutorials or documentation
