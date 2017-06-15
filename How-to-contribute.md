@@ -1,5 +1,3 @@
-# How to contribute
-
 On the following page we will describe what are the requirements on a Pull Request to be accepted. 
 
 ## On what branch should I pull
