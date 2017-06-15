@@ -6,6 +6,7 @@ Welcome to the core-geonetwork wiki!
 
 ## Documentation 
 
+* [[How to contribute]]
 * [[Committer Guideline]]
 * [GeoNetwork website](http://geonetwork-opensource.org/)
 * [[Git merge/branching good practices]]
