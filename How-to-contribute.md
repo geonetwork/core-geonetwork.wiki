@@ -10,6 +10,8 @@ If you PR is a bug fix, you have to commit it to the stable branch.
 
 If your PR is a new feature, you have to commit it to the unstable branch and go through the [[Committer Guideline]] process.
 
+If your PR is an enhancement of a current feature but not a bug fix, ask on the geonetwork developer mailing list where to commit it.
+
 ## Direct PR or commit
 
 If you have privileges to directly commit to GeoNetwork, please, do not abuse it. 
