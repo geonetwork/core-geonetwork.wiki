@@ -34,7 +34,7 @@ Try to be as verbose as possible when describing what your code is doing. Better
 
 ### No merge commits with current branch
 
-If you are pulling from the official branch to your own branch, always rebase. Never to a merge commit.
+If you are pulling from the official branch to your own branch, always rebase. Never do a merge commit.
 
 ### Reviews
 
