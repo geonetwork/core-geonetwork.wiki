@@ -52,6 +52,6 @@ All new features or enhacencements should have documentation, both on the source
 
 If you are adding a new library or depencency on the code, you have to document it or point to any existing external documentation that covers:
 
- * What the library does
+ * What the library does in the scope of GeoNetwork
  * How it interacts with GeoNetwork or how to extend the current usage on GeoNetwork
  * Pointer to official library tutorials or documentation
