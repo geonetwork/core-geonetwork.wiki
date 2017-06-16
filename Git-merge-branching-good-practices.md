@@ -1,3 +1,13 @@
+# How GeoNetwork works
+
+GeoNetwork has a different git branch per major version: 3.0.x, 3.2.x, 3.4.x,... Then there is another branch for the unstable experimental features: develop. Before each new major release, there is a stabilizing period of develop, but usually you shouldn't trust that the develop branch is stable. Use it on production at your own risk.
+
+The branches are being merged periodically (at least before each release) forward. This means, all commits on a branch  version numerically low will always end up in all the branches with higher versions. Consider the number of develop as infinite, so all commits from all numeric branches end up in develop.
+
+We will always try to fix stuff only the last numeric branch and develop. Fixes for older branches can be made, but there is no rule for porting bugfixes backwards.
+
+# Theory
+
 The leading principal is that master branch (trunk in SVN) has all the commits and the branches of the specific versions are a subset of commits. All commits on branches will eventually end up on master.
 
 Master will contain the main developments, holding possible unstable features. Experimental (very very unstable) features should be placed on another branch.
