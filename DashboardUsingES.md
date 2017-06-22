@@ -21,7 +21,7 @@
 
 # Voting History
  * Vote Proposed: 14 June 2017
-  * 
+  * +1 from Jose, Francois
 
 # Main goal
 
