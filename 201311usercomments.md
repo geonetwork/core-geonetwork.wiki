@@ -6,3 +6,5 @@
 * Tag information
 * Provide feedback through a web form
 * Moderation of comments by operators
+
+see also https://github.com/geonetwork/core-geonetwork/wiki/Userfeedback-proposal
