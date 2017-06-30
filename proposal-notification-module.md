@@ -36,7 +36,7 @@ A new database table containing the notifications, with columns from, to, date, 
 
 Modules that need to send a notification call the notification API to create or update status of a notification.
 
-The notification system could either receive the full message and send it, or it could receive a reference to a template and an array of key|value to substitute in the template.
+The notification system could either receive the full message and send it, or it could receive a reference to a template and an array of key|value to substitute in the template. In the latter case, GeoNetwork can have a central configuration option to manage about the contents of the notification templates.
 
 Some configuration settings on the user profile to configure notification settings (dayly digest, ...)
 
