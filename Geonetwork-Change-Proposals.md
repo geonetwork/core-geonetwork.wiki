@@ -47,6 +47,13 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td>Paul van Genuchten</td>
 		<td></td>
 	</tr>
+<tr>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/proposal-notification-module">Notification module</a></td>
+		<td>2017-06-30</td>
+		<td>future</td>
+		<td>Paul van Genuchten</td>
+		<td></td>
+	</tr>
 	<tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/ValidationReport">Validation Report</a></td>
 		<td>2014-01-28</td>
