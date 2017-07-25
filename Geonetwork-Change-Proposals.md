@@ -125,7 +125,7 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td>2017-06-14</td>
 		<td>3.4.0</td>
 		<td>Francois Prunayre, Arnaud de Groof, Vincent Bombaerts</td>
-		<CFV</td>
+		<td>Motion passed - Done</td>
 	</tr>
         <tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/JS-client-API-Proposal">JS API</a></td>
