@@ -4,7 +4,7 @@
       <td>Contacts</td><td>Francois Prunayre</td>
   </tr>
   <tr>
-      <td>Status</td><td>Call for vote</td>
+      <td>Status</td><td>Motion passed - Done</td>
       <td>Release</td><td>3.4</td>
   </tr>
   <tr>
