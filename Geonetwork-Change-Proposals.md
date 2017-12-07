@@ -104,6 +104,34 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td></td>
 		<td></td>
 	</tr>
+        <tr>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Extractor-App-proposal">Extractor app </a></td>
+		<td>2016-12-05</td>
+		<td>3.4.0</td>
+		<td>Francois Prunayre, Arnaud de Groof, Vincent Bombaerts</td>
+		<td>On going</td>
+	</tr>
+        <tr>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/userfeedback-proposal">Geospatial User Feedback</a></td>
+		<td>2017-05-15</td>
+		<td>3.4.0</td>
+		<td>Paul van Genuchten, Jose Garcia</td>
+		<td>On going</td>
+	</tr>
+<tr>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/use-iso19110-in-featureinfo-proposal">Use featurecatalog to improve featureinfo visualisation</a></td>
+		<td>2017-05-19</td>
+		<td>3.4.0</td>
+		<td>Paul van Genuchten, Jose Garcia</td>
+		<td>On going</td>
+	</tr>
+<tr>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Metadata-Draft">Metadata draft workflow</a></td>
+		<td>2015-12-02</td>
+		<td>3.4.0</td>
+		<td>Jose García, María Arias de Reyna</td>
+		<td>On going</td>
+	</tr>
     </tr>
 </table>
 
@@ -140,34 +168,6 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td>3.4.0</td>
 		<td>Francois Prunayre, Arnaud de Groof, Vincent Bombaerts</td>
 		<td>Motion passed - Done</td>
-	</tr>
-        <tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Extractor-App-proposal">Extractor app </a></td>
-		<td>2016-12-05</td>
-		<td>3.4.0</td>
-		<td>Francois Prunayre, Arnaud de Groof, Vincent Bombaerts</td>
-		<td>On going</td>
-	</tr>
-        <tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/userfeedback-proposal">Geospatial User Feedback</a></td>
-		<td>2017-05-15</td>
-		<td>3.4.0</td>
-		<td>Paul van Genuchten, Jose Garcia</td>
-		<td>On going</td>
-	</tr>
-<tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/use-iso19110-in-featureinfo-proposal">Use featurecatalog to improve featureinfo visualisation</a></td>
-		<td>2017-05-19</td>
-		<td>3.4.0</td>
-		<td>Paul van Genuchten, Jose Garcia</td>
-		<td>On going</td>
-	</tr>
-<tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Metadata-Draft">Metadata draft workflow</a></td>
-		<td>2015-12-02</td>
-		<td>3.4.0</td>
-		<td>Jose García, María Arias de Reyna</td>
-		<td>On going</td>
 	</tr>
 </table>
 
