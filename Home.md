@@ -16,6 +16,7 @@ Welcome to the core-geonetwork wiki!
 
 ## Events 
 
+* [[Bolsena 2018]]
 * [[Bolsena 2017]]
 * [Solr POC codesprint](https://github.com/geonetwork/core-geonetwork/wiki/Moving-to-a-search-server:-Why-&-how-%3F)
 * [[Bolsena 2016]]
