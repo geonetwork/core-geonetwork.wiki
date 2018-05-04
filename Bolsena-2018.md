@@ -17,3 +17,5 @@
 
 * Upgrade of libraries to latest minor version releases to get security fixes.
 
+* Improve website build to publish only the english manual or if possible to check with transifex API, the manuals for languages translated at least 70%
+
