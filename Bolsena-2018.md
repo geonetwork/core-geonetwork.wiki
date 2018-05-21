@@ -22,4 +22,8 @@
 * GeoNetwork 4 ?
     + Move to ES ? A team of 4 or 5 people could do a good start in a week ! 
     + Remove old Jeeves services
+    + Process priority, background tasks
+    + External viewer settings
+    + Formatters, who is still using groovy ?
+    + keep ngeo or not
 
