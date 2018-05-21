@@ -19,3 +19,7 @@
 
 * Improve website build to publish only the english manual or if possible to check with transifex API, the manuals for languages translated at least 70%
 
+* GeoNetwork 4 ?
+    + Move to ES ? A team of 4 or 5 people could do a good start in a week ! 
+    + Remove old Jeeves services
+
