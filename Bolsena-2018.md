@@ -25,7 +25,7 @@ Link to the event: https://wiki.osgeo.org/index.php?title=Bolsena_Code_Sprint_20
 
 * GeoNetwork 4 ?
     + How/When to move to ES? A team of 4 or 5 people could do a good start in a week! (Francois, ...?) 
-      - https://github.com/geonetwork/core-geonetwork/wiki/Migration-to-ES
+      - https://github.com/geonetwork/core-geonetwork/pull/2830
       - is it an option to keep lucene for basic deployments?
       - would it be very impactfull to allow users to select their favourite index (solr, es, lucene, couchdb, postgresql)
       - Discussions:
