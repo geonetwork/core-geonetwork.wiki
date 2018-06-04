@@ -1,5 +1,5 @@
 
-# Use case to illustrate why moving to ES is a good option
+# Use cases to illustrate why moving to ES is a good option
 
 * Better & more relevant searches
 * Performance
@@ -11,10 +11,16 @@
 
 * Removing Lucene dependency
 * Adding ESClient dependency or JEST
-* Proxy https://github.com/geonetwork/core-geonetwork/blob/710d66161a1efbe8088ade1aba78f13cc64c3786/solr/solr-bridge/src/main/java/org/fao/geonet/solr/SolrHTTPProxy.java
-* CSW search
+* Proxy 
+    * Add user privileges to search queries
+    * Add user info to search response
+    * Turn off current proxy see https://github.com/geonetwork/core-geonetwork/blob/3.4.x/web/src/main/webResources/WEB-INF/web.xml#L392-L407
+    * eg. https://github.com/geonetwork/core-geonetwork/blob/710d66161a1efbe8088ade1aba78f13cc64c3786/solr/solr-bridge/src/main/java/org/fao/geonet/solr/SolrHTTPProxy.java
+* CSW 
+    * eg. https://github.com/geonetwork/core-geonetwork/commit/a057c6259c5e43767850d95d409b827137a27324
 * How to integrate ES for running tests ? to installer ?
 * UI
+    * Define response content ? using json object in response for some fields instead of string separated eg. links, contact
 
 ## Lower priority
 
