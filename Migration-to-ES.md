@@ -7,6 +7,8 @@
 
 # Tasks:
 
+Dev branch https://github.com/geonetwork/core-geonetwork/tree/es
+
 ## High priority
 
 * Removing Lucene dependency
