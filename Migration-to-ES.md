@@ -1,7 +1,7 @@
 
 # Use cases to illustrate why moving to ES is a good option
 
-* Better & more relevant searches
+* Better & more relevant searches eg. combined search in features and records, find similar documents
 * Performance
 * ...
 
@@ -13,6 +13,7 @@ Dev branch https://github.com/geonetwork/core-geonetwork/tree/es
 
 * Removing Lucene dependency
 * Adding ESClient dependency or JEST
+* Create a module for search and indexing and make core depends on them
 * Proxy 
     * Add user privileges to search queries
     * Add user info to search response
@@ -24,9 +25,16 @@ Dev branch https://github.com/geonetwork/core-geonetwork/tree/es
 * UI
     * Define response content ? using json object in response for some fields instead of string separated eg. links, contact
 
+
 ## Lower priority
 
 * Do not fail on startup if ES is not available
+* Define how to implement multilingual support
+* Define which protocols must be supported
+* Lucene's features to implement or not:
+     * Search logger
+     * XSLUtils get index fields
+
 
 
 # Reference documents:
