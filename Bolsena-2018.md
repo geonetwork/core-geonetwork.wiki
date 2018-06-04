@@ -24,9 +24,16 @@ Link to the event: https://wiki.osgeo.org/index.php?title=Bolsena_Code_Sprint_20
 * Improve website build to publish only the english manual or if possible to check with transifex API, the manuals for languages translated at least 70%
 
 * GeoNetwork 4 ?
-    + How/When to move to ES? A team of 4 or 5 people could do a good start in a week!  
+    + How/When to move to ES? A team of 4 or 5 people could do a good start in a week! (Francois, ...?) 
       - is it an option to keep lucene for basic deployments?
       - would it be very impactfull to allow users to select their favourite index (solr, es, lucene, couchdb, postgresql)
+      - Discussions:
+          - Create abstraction layer which could help moving/supporting other search index
+          - Use ES API for search and response
+          - Create a q service backward compatible service
+          - Make decision about which search services should be kept: CSW, SRU, opensearch, q
+       
+      - Dev branch https://github.com/geonetwork/core-geonetwork/tree/es
     + Remove old Jeeves services
     + Process priority, background tasks
     + External settings
