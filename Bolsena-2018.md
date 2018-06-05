@@ -33,6 +33,8 @@ Link to the event: https://wiki.osgeo.org/index.php?title=Bolsena_Code_Sprint_20
           - Use ES API for search and response
           - Create a q service backward compatible service
           - Make decision about which search services should be kept: CSW, SRU, opensearch, q
+          - [Overview of ES SQL Plugin](https://github.com/geonetwork/core-geonetwork/wiki/ElasticSearch-SQL-Plugin-Overview)
+
        
     + Remove old Jeeves services
     + Process priority, background tasks
