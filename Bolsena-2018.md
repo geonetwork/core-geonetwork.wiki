@@ -10,7 +10,9 @@ Link to the event: https://wiki.osgeo.org/index.php?title=Bolsena_Code_Sprint_20
   * Move releases to GitHub instead of Sourceforge.
   * Advances in and roadmap for search engine friendlyness
   * Inventarisation of WCAG accessibility options/requests
-
+  * E2E testing (cucumber?) and identification of html elements
+  * Configuration outside war (config file, jndi, data folder, environment)
+ 
 ## Work items
 
 * Review/merge of pull requests (https://github.com/geonetwork/core-geonetwork/pulls)
