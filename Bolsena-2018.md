@@ -13,6 +13,7 @@ Link to the event: https://wiki.osgeo.org/index.php?title=Bolsena_Code_Sprint_20
 * Advances in and roadmap for search engine friendlyness
 * Inventarisation of WCAG accessibility options/requests
 * Configuration outside war (config file, jndi, data folder, environment)
+* DCAT schema-plugin inventarisation of interest
  
 ## Work items
 
