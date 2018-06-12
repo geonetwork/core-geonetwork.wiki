@@ -28,7 +28,7 @@ We will always try to fix stuff only the last numeric branch (last known release
 
 When adding a new bug fix you fork the specific version you are developing for (3.6.x, 3.8.x,...). Once your bug fix is in place, you create a PR and wait for approval. This waiting can be as active as you want.
 
-Once your PR gets approved, fork the master branch and cherry pick the change, if it still applies to master branch. Do another PR and wait for approval. This waiting can be as active as you want.
+Once your PR gets approved, fork the master branch and cherry pick the change, if it still applies to master branch. Do another PR and wait for approval. Refer to previous PR on this PR. This waiting can be as active as you want.
 
 ### Merge new feature
 
