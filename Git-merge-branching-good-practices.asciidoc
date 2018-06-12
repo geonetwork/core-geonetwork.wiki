@@ -1,4 +1,10 @@
+:toc: macro
+:toc-title:
+:toclevels: 99
+
 # How GeoNetwork works
+
+toc::[]
 
 ## GeoNetwork versions
 
