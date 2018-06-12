@@ -2,7 +2,7 @@
 :toc-title:
 :toclevels: 1
 
-On the following page, we will describe what are the requirements on a Pull Request to be accepted. 
+Frequently Asked Questions about contributing:
 
 toc::[]
 
