@@ -6,17 +6,17 @@ On the following page, we will describe what are the requirements on a Pull Requ
 
 toc::[]
 
-## On what branch should I push to
+## On what branch should I push to?
 
 There are always two main branches in GeoNetwork: a stable and an unstable one. The stable one is the latest branch with the name $version.$minor.x The unstable branch is the branch called master.
 
 See more about this in [[Git-merge-branching-good-practices#how-geonetwork-works]].
 
-## Direct PR or commit
+## Should I do a direct PR or commit?
 
 Use Pull Requests even if you can push directly, so the tests are run and other developers can check your code before it gets merged.
 
-## Your Pull Request must
+## How should my PR be to get accepted?
 
 For your Pull request to be accepted, please, follow this rules
 
@@ -66,7 +66,7 @@ You have to wait for a review first and merging later. Please, be quick answerin
 
 In the meantime, if you actively review other open pull requests, even if you have not been explicitly asked to review, that will lower the amount of reviewing work from the core developer group, making your pull request closer to review.
 
-## How can I review
+## How can I review?
 
 There are three basic steps to review:
  * **Readability and Style**: Make sure the code follows the standards and is legible and understandable. Understand what it does and suggest improvements, if any.
