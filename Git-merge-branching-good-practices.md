@@ -6,7 +6,7 @@ The branches are being merged by cherry-picking periodically (at least before ea
 
 We will always try to fix stuff only the last numeric branch and master. Fixes for older branches can be made, but there is no rule for porting bugfixes backwards. If a developer requests a pull on an older branch, it is their responsability to request another pull to master and the rest of version branches.
 
-# Theory
+# Branching
 
 The leading principal is that master branch (trunk in SVN) has all the commits and the branches of the specific versions are a subset of commits. Master will contain the main developments, holding possible unstable features. Experimental (very very unstable) features should be placed on another branch while being developed until merged on master.
 
