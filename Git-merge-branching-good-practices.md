@@ -24,6 +24,16 @@ The branches are being merged by cherry-picking forward. This means, all bug fix
 
 We will always try to fix stuff only the last numeric branch (last known release) and master. Fixes for older branches can be made, but there is no rule for porting bug fixes backwards. If a developer requests a pull on an older branch, it is their responsibility to request another pull to master and the rest of version branches.
 
+### Merge bug fix
+
+When adding a new bug fix you fork the specific version you are developing for (3.6.x, 3.8.x,...). Once your bug fix is in place, you create a PR and wait for approval. This waiting can be as active as you want.
+
+Once your PR gets approved, fork the master branch and cherry pick the change, if it still applies to master branch. Do another PR and wait for approval. This waiting can be as active as you want.
+
+### Merge new feature
+
+When adding a new feature you fork master branch. Once your feature is in place, you create a PR and wait for approval. This waiting can be as active as you want.
+
 ### Workflow for creating a new Major Release
 
 You start with the master branch. Then, you fork to a release version branch: "$major.$minor.x" like "3.8.x". In the beginning the master and the release version branch are the same. 
@@ -35,10 +45,6 @@ Then you start committing and pushing bug fixes to the release version branch. A
 You will never merge from master to the release version branch. No new features are added to the the release version branch.
 
 Master gets all the latest bug fixes from the version branches.
-
-### Merge new feature/bug fix
-
-When adding a new feature you should branch from the master or the specific version you are developing for. If it is a new feature, it has to be the master branch. No new features will be added to any release version branch.
 
 # Still have questions
 
