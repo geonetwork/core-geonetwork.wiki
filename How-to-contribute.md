@@ -1,9 +1,4 @@
 On the following page we will describe what are the requirements on a Pull Request to be accepted. 
-
-:toc: macro
-:toc-title:
-:toclevels: 9
-
 ## On what branch should I push to
 
 There are always two main branches in GeoNetwork: a stable and an unstable one. The stable one is the latest branch with the name $version.$minor.x The unstable branch is the branch called master.
