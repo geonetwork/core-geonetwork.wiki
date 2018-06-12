@@ -69,8 +69,11 @@ In the meantime, if you actively review other open pull requests, even if you ha
 ## How can I review?
 
 There are three basic steps to review:
+
  * **Readability and Style**: Make sure the code follows the standards and is legible and understandable. Understand what it does and suggest improvements, if any.
- * **Run tests**: Checkout the branch on a clean folder ("*git clean -fxxd*" can help), build and compile it with "*mvn clean package install*". Warn if any test does fail.
- * **Run and test**: Deploy it with "*cd web;mvn jetty:run*" and test the functionality. Warn if something is broken.
+
+ * **Run tests**: Checkout the branch on a clean folder ("_git clean -fxxd_" can help), build and compile it with "_mvn clean package install_". Warn if any test does fail.
+
+ * **Run and test**: Deploy it with "_cd web;mvn jetty:run_" and test the functionality. Warn if something is broken.
 
 After each step, comment on the Pull Request that you made that step and the result, even if it is a success.
