@@ -65,3 +65,12 @@ If you are adding a new library or dependency on the code, you have to document 
 You have to wait for a review first and merging later. Please, be quick answering reviewers comments and doing the requested changes. Pull Requests with requested changes or questions will be closed after a few months of inactivity.
 
 In the meantime, if you actively review other open pull requests, even if you have not been explicitly asked to review, that will lower the amount of reviewing work from the core developer group, making your pull request closer to review.
+
+## How can I review
+
+There are three basic steps to review:
+ * **Readability and Style**: Make sure the code follows the standards and is legible and understandable. Understand what it does and suggest improvements, if any.
+ * **Run tests**: Checkout the branch on a clean folder ("*git clean -fxxd*" can help), build and compile it with "*mvn clean package install*". Warn if any test does fail.
+ * **Run and test**: Deploy it with "*cd web;mvn jetty:run*" and test the functionality. Warn if something is broken.
+
+After each step, comment on the Pull Request that you made that step and the result, even if it is a success.
