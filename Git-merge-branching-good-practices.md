@@ -20,7 +20,7 @@ We expect to release a new minor version every six months, but as usual, the rea
 
 GeoNetwork has a separated **git branch per minor version**: 3.0.x, 3.2.x, 3.4.x,... Then there is another branch for the features: **master**. Usually you shouldn't trust that the master branch is stable. Use it on production at your own risk.
 
-The branches are being merged by cherry-picking forward. This means, all bug fixes on a branch version should always end up in master, if applies.
+The branches are being merged by cherry-picking from master. This means, all bug fixes on master should always end up in latest version branch, if applies.
 
 We will always try to fix stuff only the last numeric branch (last known release) and master. Fixes for older branches can be made, but there is no rule for porting bug fixes backwards. If a developer requests a pull on an older branch, it is their responsibility to request another pull to master and the rest of version branches.
 
