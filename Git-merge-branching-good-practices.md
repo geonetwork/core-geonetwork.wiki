@@ -10,7 +10,7 @@ Changes in **$minor** number means new features.
 
 Changes in **$patch** number means new bug fixes.
 
-For each new **minor release** plan (3.2, 3.4, 3.6) we will fork _master_ branch and freeze the code accepting only _bug fixes_ for some weeks. Once this branch is well tested, we will release the **final version** (3.2.0, 3.4.0, 3.6.0). 
+For each new **minor release** plan (3.2, 3.4, 3.6) we will fork _master_ branch into a branch named $major.$minor.x and freeze the code accepting only _bug fixes_ for some weeks. Once this branch is well tested, we will release the **final version** (3.2.0, 3.4.0, 3.6.0). 
 
 This releases will still receive _bug fixes_ in the form of **patch releases** (3.4.1, 3.4.2,...), but _no new features_. New features will only come with minor releases.
 
