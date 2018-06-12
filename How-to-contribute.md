@@ -2,15 +2,17 @@ On the following page we will describe what are the requirements on a Pull Reque
 
 ## On what branch should I push to
 
-There are always two main branches in GeoNetwork: a stable and an unstable one. The stable one is the latest branch with the name $version.$minor.x The unstable branch is the branch called master. See more about this in [[Git-merge-branching-good-practices#how-geonetwork-works]].
+There are always two main branches in GeoNetwork: a stable and an unstable one. The stable one is the latest branch with the name $version.$minor.x The unstable branch is the branch called master.
 
-If you PR is a bug fix, follow the workflow defined on [[Git-merge-branching-good-practices#merge-bug-fix]].
+If you PR is a **bug fix**, you have to request a pull to the stable branch following the workflow defined on [[Git-merge-branching-good-practices#merge-bug-fix]].
 
-If you PR is a feature, follow the workflow defined on [[Git-merge-branching-good-practices#merge-new-feature]].
+If you PR is a **feature**, you have to request a pull to the master branch following the workflow defined on [[Git-merge-branching-good-practices#merge-new-feature]].
+
+See more about this in [[Git-merge-branching-good-practices#how-geonetwork-works]].
 
 ## Direct PR or commit
 
-Use Pull Requests even if you can workaround it, so the tests are run and other developers can check your code before it gets merged.
+Use Pull Requests even if you can push directly, so the tests are run and other developers can check your code before it gets merged.
 
 ## Your Pull Request must
 
