@@ -18,7 +18,7 @@ We expect to release a new minor version every six months, but as usual, the rea
 
 ## Branches
 
-GeoNetwork has a different** git branch per major version**: 3.0.x, 3.2.x, 3.4.x,... Then there is another branch for the features: **master**. Usually you shouldn't trust that the master branch is stable. Use it on production at your own risk.
+GeoNetwork has a separated **git branch per major version**: 3.0.x, 3.2.x, 3.4.x,... Then there is another branch for the features: **master**. Usually you shouldn't trust that the master branch is stable. Use it on production at your own risk.
 
 The branches are being merged by cherry-picking periodically (at least before each release) forward. This means, all commits on a branch version should always end up in master. Remember that this commits will only be bug fixes.
 
