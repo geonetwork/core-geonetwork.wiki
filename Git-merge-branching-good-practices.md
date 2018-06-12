@@ -28,9 +28,7 @@ We will always try to fix stuff only the last numeric branch (last known release
 
 You start with the master branch. Then, you fork to a release version branch: "$major.$minor.x" like "3.8.x". In the beginning the master and the release version branch are the same. 
 
-Then you start committing and pushing bug fixes to the release version branch. At the same time, there are other commits pushed to master. These commits are not for the release version branch, but for a future version.
-
-**These commits pushed to master after creating the release version branch will never be on the release version branch.**
+Then you start committing and pushing bug fixes to the release version branch. At the same time, there are other commits pushed to master. These other commits are not for the release version branch, but for a future version, as they contain new features.
 
 ![git basic branching](http://nvie.com/img/git-model@2x.png)
 
