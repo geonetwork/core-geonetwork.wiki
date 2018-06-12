@@ -44,7 +44,7 @@ Then you start committing and pushing bug fixes to the release version branch. A
 
 You will never merge from master to the release version branch. No new features are added to the the release version branch.
 
-Master gets all the latest bug fixes from the version branches.
+Latest version branch gets all the latest bug fixes from cherry-picking from master.
 
 # Still have questions
 
