@@ -2,7 +2,7 @@ On the following page we will describe what are the requirements on a Pull Reque
 
 ## On what branch should I push to
 
-There are two main branches in GeoNetwork: a stable and an unstable one. The stable one is the latest branch with the name $version.$minor.x The unstable branch is the branch called naster. See more about this in [[Git-merge-branching-good-practices#how-geonetwork-works]].
+There are always two main branches in GeoNetwork: a stable and an unstable one. The stable one is the latest branch with the name $version.$minor.x The unstable branch is the branch called master. See more about this in [[Git-merge-branching-good-practices#how-geonetwork-works]].
 
 If you PR is a bug fix, you have to request a pull to the stable branch and then cherry-pick and request another pull to master.
 
