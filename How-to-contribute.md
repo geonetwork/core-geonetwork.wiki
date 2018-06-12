@@ -2,19 +2,15 @@ On the following page we will describe what are the requirements on a Pull Reque
 
 ## On what branch should I push to
 
-There are two main branches in GeoNetwork: a stable and an unstable one. The stable one is the latest branch with the name $version.$minor.x The unstable branch is the branch called develop. See more about this in [[Git-merge-branching-good-practices#how-geonetwork-works]].
+There are two main branches in GeoNetwork: a stable and an unstable one. The stable one is the latest branch with the name $version.$minor.x The unstable branch is the branch called naster. See more about this in [[Git-merge-branching-good-practices#how-geonetwork-works]].
 
-If you PR is a bug fix, you have to commit it to the stable branch.
+If you PR is a bug fix, you have to request a pull to the stable branch and then cherry-pick and request another pull to master.
 
-If your PR is a new feature, you have to commit it to the unstable branch and go through the [[Committer Guideline]] process.
-
-If your PR is an enhancement of a current feature but not a bug fix, ask on the geonetwork developer mailing list where to commit it.
+If your PR is a new feature, you have to request a pull to the unstable branch and go through the [[Committer Guideline]] process.
 
 ## Direct PR or commit
 
-If you have privileges to directly commit to GeoNetwork, please, do not abuse it. 
-
-The stable branch does not allow direct commits, but the unstable branch will. This means, you have privileges to commit directly to the unstable branch. For big commits or things other than small improvements, please, use Pull Requests even if you can workaround it, so the tests are run and other developers can check your code.
+If you have privileges to directly commit to GeoNetwork, please, do not abuse it. Please, use Pull Requests even if you can workaround it, so the tests are run and other developers can check your code.
 
 ## Your Pull Request must
 
