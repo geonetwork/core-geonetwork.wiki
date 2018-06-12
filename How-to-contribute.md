@@ -4,10 +4,6 @@ On the following page we will describe what are the requirements on a Pull Reque
 
 There are always two main branches in GeoNetwork: a stable and an unstable one. The stable one is the latest branch with the name $version.$minor.x The unstable branch is the branch called master.
 
-If you PR is a **bug fix**, you have to request a pull to the stable branch following the workflow defined on [[Git-merge-branching-good-practices#merge-bug-fix]].
-
-If you PR is a **feature**, you have to request a pull to the master branch following the workflow defined on [[Git-merge-branching-good-practices#merge-new-feature]].
-
 See more about this in [[Git-merge-branching-good-practices#how-geonetwork-works]].
 
 ## Direct PR or commit
