@@ -49,3 +49,9 @@ If you are adding a new library or dependency on the code, you have to document 
  * What the library does in the scope of GeoNetwork
  * How it interacts with GeoNetwork or how to extend the current usage on GeoNetwork
  * Pointer to official library tutorials or documentation
+
+## I created a Pull Request, what now?
+
+You have to wait for review first and merging later. Please, be quick answering reviewers comments and doing the requested changes. Pull Requests with requested changes or questions will be closed after a few months of inactivity.
+
+In the meantime, if you actively review other open pull requests, even if you have not been explicitly asked to review, that will lower the amount of reviewing work from the core developer group, making your pull request closer to review.
