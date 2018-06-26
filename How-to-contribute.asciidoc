@@ -8,7 +8,7 @@ toc::[]
 
 ## On what branch should I push to?
 
-There are always two main branches in GeoNetwork: a stable and an unstable one. The stable one is the latest branch with the name $version.$minor.x The unstable branch is the branch called master.
+There are always two main branches in GeoNetwork: a stable and an unstable one. The stable one is the latest branch with the name $version.$minor.x The unstable branch is the branch called master. You have to do the PR on master.
 
 See more about this in https://github.com/geonetwork/core-geonetwork/wiki/Git-merge-branching-good-practices[Branches].
 
