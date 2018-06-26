@@ -10,7 +10,7 @@ toc::[]
 
 There are always two main branches in GeoNetwork: a stable and an unstable one. The stable one is the latest branch with the name $version.$minor.x The unstable branch is the branch called master.
 
-See more about this in [[Git-merge-branching-good-practices#how-geonetwork-works]].
+See more about this in https://github.com/geonetwork/core-geonetwork/wiki/Git-merge-branching-good-practices[Branches].
 
 ## Should I do a direct PR or commit?
 
