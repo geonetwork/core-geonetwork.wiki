@@ -1,5 +1,3 @@
-# OSGeo Java Codesprint 2018
-
 Regarding [the OSGeo Java 2018 CodeSprint](https://wiki.osgeo.org/wiki/Java_2018_Code_Sprint).
 
 ## Why do we need a codesprint?
