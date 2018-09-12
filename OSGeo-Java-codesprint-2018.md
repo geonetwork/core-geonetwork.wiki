@@ -36,7 +36,7 @@ Strategy:
 
 ### Naive Attempt
 
-Check if GeoNetwork is compatible seamlessly.
+Check if GeoNetwork is compatible seamlessly. TL;DR: No.
 
 #### Run with maven/jetty
 
@@ -58,3 +58,22 @@ Installing OpenJDK 11 and try to run maven fails:
 > WARNING: Please consider reporting this to the maintainers of com.google.inject.internal.cglib.core.$ReflectUtils$1
 > WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
 > WARNING: All illegal access operations will be denied in a future release
+
+## List of actions to make GeoNetwork compatible
+
+This list may not be complete. 
+
+1. Locate and replace all imports referencing missing JDK API
+1. Replace Spring with latest version
+
+### Extras that can make our life easier
+
+1. "Get rid" as much as possible of Jeeves
+1. Migrate all remaining services to REST/API
+1. Remove old/no longer used services
+
+### Out of scope
+
+This is the list of things that would be nice to have, but are not really mandatory (yet).
+
+1. Move to the new module/jigsaw from classpath
