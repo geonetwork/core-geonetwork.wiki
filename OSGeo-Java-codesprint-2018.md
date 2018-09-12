@@ -28,17 +28,17 @@ Java is evolving a lot now. Both in how the language works and in the support of
 
 Strategy:
 
->   Run an existing Java application with JDK 11.
-    Compile the application with Java 11.
-    Modularize the application to use Module System.
+1.   Run an existing Java application with JDK 11.
+1.    Compile the application with Java 11.
+1.    Modularize the application to use Module System.
 
 [source + long explanation](https://medium.com/criciumadev/its-time-migrating-to-java-11-5eb3868354f9)
 
-## Naive Attempt
+### Naive Attempt
 
 Check if GeoNetwork is compatible seamlessly.
 
-### Run with maven/jetty
+#### Run with maven/jetty
 
 1. As expected, Spring fails to load.
 1. Warning on reflection:
@@ -48,7 +48,7 @@ Check if GeoNetwork is compatible seamlessly.
 > WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
 > WARNING: All illegal access operations will be denied in a future release
 
-### Build with maven
+#### Build with maven
 
 Installing OpenJDK 11 and try to run maven fails: 
 1. Missing javax classes (and probably even more missing/moved core JDK classes).
