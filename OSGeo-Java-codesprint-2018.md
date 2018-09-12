@@ -33,3 +33,28 @@ Strategy:
     Modularize the application to use Module System.
 
 [source + long explanation](https://medium.com/criciumadev/its-time-migrating-to-java-11-5eb3868354f9)
+
+## Naive Attempt
+
+Check if GeoNetwork is compatible seamlessly.
+
+### Run with maven/jetty
+
+1. As expected, Spring fails to load.
+1. Warning on reflection:
+> WARNING: An illegal reflective access operation has occurred
+> WARNING: Illegal reflective access by com.google.inject.internal.cglib.core.$ReflectUtils$1 (file:/usr/share/maven/lib/guice.jar) to method java.lang.ClassLoader.defineClass(java.lang.String,byte[],int,int,java.security.ProtectionDomain)
+> WARNING: Please consider reporting this to the maintainers of com.google.inject.internal.cglib.core.$ReflectUtils$1
+> WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
+> WARNING: All illegal access operations will be denied in a future release
+
+### Build with maven
+
+Installing OpenJDK 11 and try to run maven fails: 
+1. Missing javax classes (and probably even more missing/moved core JDK classes).
+1. Warning on reflection:
+> WARNING: An illegal reflective access operation has occurred
+> WARNING: Illegal reflective access by com.google.inject.internal.cglib.core.$ReflectUtils$1 (file:/usr/share/maven/lib/guice.jar) to method java.lang.ClassLoader.defineClass(java.lang.String,byte[],int,int,java.security.ProtectionDomain)
+> WARNING: Please consider reporting this to the maintainers of com.google.inject.internal.cglib.core.$ReflectUtils$1
+> WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
+> WARNING: All illegal access operations will be denied in a future release
