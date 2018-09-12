@@ -1,0 +1,1 @@
+Regarding [the OSGeo Java 2018 CodeSprint](https://wiki.osgeo.org/wiki/Java_2018_Code_Sprint).
