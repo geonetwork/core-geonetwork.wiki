@@ -16,6 +16,8 @@ Java is evolving a lot now. Both in how the language works and in the support of
 
 **Conclusion: We should move to Java 11 version.**
 
+Major changes that break backwards compatibility were introduced mostly in Java9, so the effort would be the same (and Java9 is also out of support).
+
 ## Should we use OpenJDK or Oracle as reference?
 
 > Actually, Oracle JDK’s build process builds from OpenJDK source code. So there is no major technical difference between Oracle JDK and OpenJDK.
@@ -64,7 +66,8 @@ Installing OpenJDK 11 and try to run maven fails:
 This list may not be complete. 
 
 1. Locate and replace all imports referencing missing JDK API
-1. Replace Spring with latest version
+1. Replace Spring with latest version: from 3.2.0 to 5 https://jira.spring.io/browse/SPR-16391
+1. Check all reflection 
 
 ### Extras that can make our life easier
 
@@ -77,3 +80,10 @@ This list may not be complete.
 This is the list of things that would be nice to have, but are not really mandatory (yet).
 
 1. Move to the new module/jigsaw from classpath
+
+## Will GeoNetwork be backwards compatible with JDK 8?
+
+Hard to say.
+
+Spring 5 is compatible with Java 8.
+But the importing of the core JDK libraries and changes on the code for reflection...
