@@ -63,8 +63,9 @@ Installing OpenJDK 11 and try to run maven fails:
 
 This list may not be complete. 
 
-1. Locate and replace all imports referencing missing JDK API
 1. Replace Spring with latest version: from 3.2.0 to 5 https://jira.spring.io/browse/SPR-16391
+1. Locate and replace all imports referencing missing JDK API
+1. Replace other dependencies that may be struggling with JDK 11
 1. Check all reflection 
 
 ### Extras that can make our life easier
