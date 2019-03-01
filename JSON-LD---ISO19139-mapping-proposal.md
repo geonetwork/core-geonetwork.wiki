@@ -1,8 +1,81 @@
 
 This page describe a mapping for ISO19139 to JSON-LD. A formatter could be created to return a record as JSON-LD. This description can then be added to the main XSL formatter in order to provide all info in one place (in combination to schema.org tags already available).
 
+### Sample
 
-### Metadata
+```json
+{
+    "@context": "http://schema.org/",
+    "@type": "Dataset",
+    "@id": "https://data.geoscience.fr/id/dataset/borehole",
+	"identifier": "https://data.geoscience.fr/id/dataset/borehole",
+    "includedInDataCatalog": ["https://data.geoscience.fr/id/catalogue/BRGM","https://data.geocatalogue.fr/id/catalog/geocatalogue"],    
+    "name": [{"@value":"Forages (BSS)",  "@language":"fr"},{"@value":"Borehole",  "@language":"en"}],
+    "description": "Définition à trouver",
+	"distribution": [
+		{
+		"@type":"DataDownload",
+		"contentUrl":"//TODO_the_download_url"		
+		},	
+		{
+		"@id":"https://data.geoscience.fr/api/wms/borehole",
+		"@type":["DataDownload","WebAPI"],
+		"contentUrl":"http://geoservices.brgm.fr/geologie?service=WMS&request=GetCapabilities "
+		},
+		{
+		"@id":"https://data.geoscience.fr/api/wfs/borehole",
+		"@type":["DataDownload","WebAPI"],
+		"contentUrl": "http://geoserverref.brgm-rec.fr/geoserver/ows?service=wfs&version=2.0.0&request=GetCapabilities",
+		"additionalType":"http://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceCategory/infoFeatureAccessService"
+		}
+		],
+	"keywords":[
+				{"@value":"OUVRAGE", "@language":"fr"},
+				{"@value":"BSS", "@language":"fr"},
+				{"@value":"SOUS-SOL", "@language":"fr"},
+				{"@value":"Géologie", "@language":"fr"},
+				{"@value":"Geology", "@language":"en"}
+				],	
+    "about": [
+        {
+		"@id":"https://www.eionet.europa.eu/gemet/en/inspire-theme/ge",
+		"name":[{"@value":"Géologie", "@language":"fr"},{"@value":"Geology", "@language":"en"}]
+		},
+		"http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations/"
+    ],
+	"inLanguage":"fr",
+	"publisher":{
+		"@id":"http://www.brgm.fr",
+		"@type":"Organization",
+		"email" : "bss@brgm.fr",
+		"contactPoint":
+						{	"@type" : "PostalAddress",
+							"addressCountry": "FRANCE",
+							"addressLocality": "ORLEANS",
+							"postalCode": "45060",
+							"streetAddress": "3, avenue Claude Guillemin"						
+						}
+	},
+	"dateModified":"2006-06-17",
+	"spatialCoverage":{	"@type":"Place",
+						"geo": {
+						"@type":"GeoShape",
+						"box":["-5.79028,41.36493 9.56222,51.09111",
+								"-61.7961,15.87 -61.1871,16.5129",
+								"-61.2315,14.4028 -60.817,14.8801",
+								"-54.6038,2.11347 -51.6481,5.75542",
+								"55.2206,-21.3739 55.8531,-20.8565",
+								"45.0392,-12.9925 45.2297,-12.6625"
+						]					
+					}
+	},
+	"isBasedOn":"https://inspire.ec.europa.eu/id/document/tg/ge",
+	"license":"http://www.data.gouv.fr/Licence-Ouverte-Open-Licence"
+	
+}
+```
+
+### Mapping
 
 XML:
 ```xml 
