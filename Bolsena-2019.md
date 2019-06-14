@@ -1,6 +1,6 @@
 # Agenda for the Bolsena Code Sprint 2018
 
-Link to the event: https://wiki.osgeo.org/index.php?title=Bolsena_Code_Sprint_2019
+Link to the event: [Bolsena_Code_Sprint_2019](https://wiki.osgeo.org/wiki/Bolsena_Code_Sprint_2019)
 
 ## Presentations & discussions
 
@@ -8,5 +8,5 @@ Link to the event: https://wiki.osgeo.org/index.php?title=Bolsena_Code_Sprint_20
  
 ## Work items
 
-* Upgrade to GeoTools 21.x.
+* Upgrade to GeoTools 21.x. - see search and replace list [stage 3](https://docs.google.com/spreadsheets/d/1oE6mU4jp-ZL5PebgXf-fuhtf7MY5dzSwPqpMtrzdZ94/edit#gid=2055024842) from [java 11 sprint results](http://geotoolsnews.blogspot.com/2019/01/geotools-java-11-code-sprint-results.html).
   
