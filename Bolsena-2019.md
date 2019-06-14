@@ -4,7 +4,7 @@ Link to the event: [Bolsena_Code_Sprint_2019](https://wiki.osgeo.org/wiki/Bolsen
 
 ## Presentations & discussions
 
-* Java 8 and Java 11 LTS discussion
+* Java 8 and Java 11 LTS discussion along with Java 11 code sprint results
  
 ## Work items
 
