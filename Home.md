@@ -16,6 +16,7 @@ Welcome to the core-geonetwork wiki!
 
 ## Events 
 
+* [[Bolsena 2019]]
 * [[OSGeo Java codesprint 2018]]
 * [[Bolsena 2018]]
 * [[Bolsena 2017]]
