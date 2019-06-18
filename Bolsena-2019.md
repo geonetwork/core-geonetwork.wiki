@@ -4,7 +4,9 @@ Link to the event: [Bolsena_Code_Sprint_2019](https://wiki.osgeo.org/wiki/Bolsen
 
 ## Presentations & discussions
 
+* GeoNetwork 3.8.0
 * Java 8 and Java 11 LTS discussion along with Java 11 code sprint results
+* [Elasticsearch migration](https://github.com/geonetwork/core-geonetwork/pull/2830)
  
 ## Work items
 
@@ -13,4 +15,6 @@ Link to the event: [Bolsena_Code_Sprint_2019](https://wiki.osgeo.org/wiki/Bolsen
   * It looks like this also includes upgrade to [JTS 1.16.x](http://docs.geotools.org/stable/userguide/welcome/upgrade.html#upgrade-to-jts-1-16)
   
   * This is best done as a team activity as it pretty much ensures merge conflicts.
+
+  * Use WFS-NG instead of WFS datastore in [EsWFSFeatureIndexer](https://github.com/geonetwork/core-geonetwork/blob/master/workers/wfsfeature-harvester/src/main/java/org/fao/geonet/harvester/wfsfeatures/worker/EsWFSFeatureIndexer.java) ?
   
