@@ -19,6 +19,8 @@ Link to the event: [Bolsena_Code_Sprint_2019](https://wiki.osgeo.org/wiki/Bolsen
   
   * This is best done as a team activity as it pretty much ensures merge conflicts.
 
+  * Tentative update to GT20 https://github.com/geonetwork/core-geonetwork/pull/3198
+
   * Use WFS-NG instead of WFS datastore in [EsWFSFeatureIndexer](https://github.com/geonetwork/core-geonetwork/blob/master/workers/wfsfeature-harvester/src/main/java/org/fao/geonet/harvester/wfsfeatures/worker/EsWFSFeatureIndexer.java) ?
 
   * Update: Have asked the GeoTools 21.2 release be delayed until next week so we can be sure of a smooth upgrade. So initial update can be to GeoTools 21.1 release, if we have any problems we can fix/test against 21-SNAPSHOT, and then make the 21.2 release with included fix.
