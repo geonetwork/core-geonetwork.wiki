@@ -24,3 +24,5 @@ Link to the event: [Bolsena_Code_Sprint_2019](https://wiki.osgeo.org/wiki/Bolsen
   * Update: Have asked the GeoTools 21.2 release be delayed until next week so we can be sure of a smooth upgrade. So initial update can be to GeoTools 21.1 release, if we have any problems we can fix/test against 21-SNAPSHOT, and then make the 21.2 release with included fix.
 
 * Elasticsearch migration
+
+* Github hooks for better code (eg. indent not following .editorconfig conventions) https://gist.github.com/davetron5000/37350
