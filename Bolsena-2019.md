@@ -15,18 +15,20 @@ Link to the event: [Bolsena_Code_Sprint_2019](https://wiki.osgeo.org/wiki/Bolsen
 
 * Monday
 
-  * Kickoff meeting
   * Improvements for metadata workflow
   * Elastic Search prototyping: Francois, Florent, Jose
   * GeoTools 21.x upgrade: Juan Luis, Jody Garnett
+  * Afternoon: Kickoff meeting
 
 * Tuesday
 
   * Elastic Search prototyping: Francois, Florent, Jose
+  * Afternoon Coffee Chat: Xerces Technical Debt
 
 * Wednesday
 
   * Elastic Search prototyping: Francois, Florent, Jose
+  * Afternoon Coffee Chat: Technical Debt RDF4J upgrade  
 
 * Thursday
 
@@ -36,6 +38,7 @@ Link to the event: [Bolsena_Code_Sprint_2019](https://wiki.osgeo.org/wiki/Bolsen
 
   * Elastic Search prototyping: Francois, Florent, Jose
   * Release GeoNetwork Release 3.8-RC: Paul, Antonio
+  * Afternoon Coffee Chat: Technical Debt NGeo Upgrade to OpenLayers 5 or 6?
 
 ## Work items
 
