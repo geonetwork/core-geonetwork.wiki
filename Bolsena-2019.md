@@ -11,6 +11,22 @@ Link to the event: [Bolsena_Code_Sprint_2019](https://wiki.osgeo.org/wiki/Bolsen
 * New committers ? Antonio ?
 * [ISO19115-3.2018](https://github.com/metadata101/iso19115-3.2018) as a default schema ? in version X ?
 
+## Agenda
+
+* Monday
+** Kickoff meeting
+** Improvements for metadata workflow
+** Elastic Search prototyping: Francois, Florent, Jose
+** GeoTools 21.x upgrade: Juan Luis, Jody Garnett
+* Tuesday
+** Elastic Search prototyping: Francois, Florent, Jose
+* Wednesday
+** Elastic Search prototyping: Francois, Florent, Jose
+* Thursday
+** Elastic Search prototyping: Francois, Florent, Jose
+* Friday
+** Elastic Search prototyping: Francois, Florent, Jose
+** Release GeoNetwork Release 3.8-RC: Paul, Antonio
 
 ## Work items
 
