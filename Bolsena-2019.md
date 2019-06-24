@@ -15,19 +15,27 @@ Link to the event: [Bolsena_Code_Sprint_2019](https://wiki.osgeo.org/wiki/Bolsen
 
 * Monday
 
- * Kickoff meeting
- * Improvements for metadata workflow
- * Elastic Search prototyping: Francois, Florent, Jose
- * GeoTools 21.x upgrade: Juan Luis, Jody Garnett
+  * Kickoff meeting
+  * Improvements for metadata workflow
+  * Elastic Search prototyping: Francois, Florent, Jose
+  * GeoTools 21.x upgrade: Juan Luis, Jody Garnett
+
 * Tuesday
-** Elastic Search prototyping: Francois, Florent, Jose
-* Wednesday
-** Elastic Search prototyping: Francois, Florent, Jose
+
+  * Elastic Search prototyping: Francois, Florent, Jose
+
+*  Wednesday
+
+  * Elastic Search prototyping: Francois, Florent, Jose
+
 * Thursday
-** Elastic Search prototyping: Francois, Florent, Jose
+
+  * Elastic Search prototyping: Francois, Florent, Jose
+
 * Friday
-** Elastic Search prototyping: Francois, Florent, Jose
-** Release GeoNetwork Release 3.8-RC: Paul, Antonio
+
+  * Elastic Search prototyping: Francois, Florent, Jose
+  * Release GeoNetwork Release 3.8-RC: Paul, Antonio
 
 ## Work items
 
