@@ -24,7 +24,7 @@ Link to the event: [Bolsena_Code_Sprint_2019](https://wiki.osgeo.org/wiki/Bolsen
 
   * Elastic Search prototyping: Francois, Florent, Jose
 
-*  Wednesday
+* Wednesday
 
   * Elastic Search prototyping: Francois, Florent, Jose
 
