@@ -9,6 +9,7 @@ Link to the event: [Bolsena_Code_Sprint_2019](https://wiki.osgeo.org/wiki/Bolsen
 * Java 8 and Java 11 LTS discussion along with Java 11 code sprint results
 * [Elasticsearch migration](https://github.com/geonetwork/core-geonetwork/pull/2830)
 * New committers ? Antonio ?
+* [ISO19115-3.2018](https://github.com/metadata101/iso19115-3.2018) as a default schema ? in version X ?
 
 
 ## Work items
