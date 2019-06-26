@@ -6,10 +6,12 @@ Link to the event: [Bolsena_Code_Sprint_2019](https://wiki.osgeo.org/wiki/Bolsen
 
 * [GeoNetwork 3.8.0](https://github.com/geonetwork/core-geonetwork/pulls?q=is%3Aopen+is%3Apr+milestone%3A3.8.0)
 * [OSGeo budget](https://wiki.osgeo.org/wiki/OSGeo_Budget_2019)
-* Java 8 and Java 11 LTS discussion along with Java 11 code sprint results
-* [Elasticsearch migration](https://github.com/geonetwork/core-geonetwork/pull/2830)
 * New committers ? Antonio ?
+* Java 8 and Java 11 LTS discussion along with Java 11 code sprint results
+* [GeoNetwork 4.0.0 based on Elasticsearch](https://github.com/geonetwork/core-geonetwork/pull/2830)
 * [ISO19115-3.2018](https://github.com/metadata101/iso19115-3.2018) as a default schema ? in version X ?
+* GDPR
+
 
 ## Agenda
 
