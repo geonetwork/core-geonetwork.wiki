@@ -16,6 +16,7 @@ Map: https://www.openstreetmap.org/search?query=321%20route%20de%20la%20molli%C3
 * UI (Florent & Olivier)
   * Facet / Improve CSS
   * Facet / Support tree
+  * Facet / Support negative switch
 * Core
   * CSW (Jose)
   * Wire all the apps (Francois)
