@@ -17,6 +17,8 @@
   * Facet / Improve CSS
   * Facet / Support tree
   * Facet / Support negative switch
+* Indexing & search
+  * Synonyms
 * Core
   * CSW (Jose)
   * Wire all the apps (Francois)
