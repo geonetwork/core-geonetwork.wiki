@@ -69,3 +69,10 @@
 ```
 * https://www.elastic.co/guide/en/elasticsearch/reference/current/analysis-pathhierarchy-tokenizer.html
 * No native aggregation on this - check what has been done in Sextant, https://stackoverflow.com/questions/52940790/elasticsearch-aggregation-with-hierarchical-category-subcategory-limit-the-lev
+
+
+## Facet / Support negative switch
+
+Eg. 
+- https://cap.banq.qc.ca/search/4aa8f933-e303-4379-ae3e-e641b6e813ee
+- https://atrium.umontreal.ca/primo-explore/search?query=any,contains,matrice&tab=default_tab&search_scope=Tout_sauf_articles&vid=UM&lang=fr_FR&offset=0
