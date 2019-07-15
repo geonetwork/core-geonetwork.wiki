@@ -65,4 +65,4 @@ Map: https://www.openstreetmap.org/search?query=321%20route%20de%20la%20molli%C3
         },
 ```
 * https://www.elastic.co/guide/en/elasticsearch/reference/current/analysis-pathhierarchy-tokenizer.html
-* No native aggregation on this - check what has been done in Sextant
+* No native aggregation on this - check what has been done in Sextant, https://stackoverflow.com/questions/52940790/elasticsearch-aggregation-with-hierarchical-category-subcategory-limit-the-lev
