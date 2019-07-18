@@ -1,7 +1,13 @@
 # Where?
 
-* Address: 321, Route de la Mollière, Saint-Pierre-de-Genebroz, Chambéry, Savoie, Auvergne-Rhône-Alpes, France
-* Map: https://www.openstreetmap.org/search?query=321%20route%20de%20la%20molli%C3%A8re%2073360#map=19/45.46277/5.75553
+Address: 
+ * **Monday**: Olivier, Florent in camptocamp / Jose, Francois at the farm
+ * **Tuesday/Wednesday**: at the farm, 321, Route de la Mollière, Saint-Pierre-de-Genebroz, Chambéry, Savoie, Auvergne-Rhône-Alpes, France
+ * **Thursday**: All in camptocamp
+ * **Friday**: Olivier, Florent in camptocamp / Jose, Francois at the farm
+
+
+Map: https://www.openstreetmap.org/search?query=321%20route%20de%20la%20molli%C3%A8re%2073360#map=19/45.46277/5.75553
 
 # Who?
 
