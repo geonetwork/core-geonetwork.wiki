@@ -13,17 +13,18 @@
 
 # Agenda
 
-* UI (Florent & Olivier)
+* UI & search (Florent & Olivier)
   * Facet / Improve CSS
   * Facet / Support tree
   * Facet / Support negative switch
+  * Search / Return in _source only the field required by the UI (performance)
 * Indexing & search
   * Synonyms
 * Core
   * CSW (Jose)
   * Wire all the apps (Francois)
 * Install
-  * Docker setup (Pierre)
+  * Docker setup (Pierre?)
 
 # Summary
 
