@@ -24,6 +24,7 @@ Map: https://www.openstreetmap.org/search?query=321%20route%20de%20la%20molli%C3
   * Facet / Support tree
   * Facet / Support negative switch
   * Search / Return in _source only the field required by the UI (performance)
+  * Related records
 * Indexing & search
   * Synonyms
 * Core
