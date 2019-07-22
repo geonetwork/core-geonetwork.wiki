@@ -31,8 +31,10 @@ Map: https://www.openstreetmap.org/search?query=321%20route%20de%20la%20molli%C3
   * Synonyms
 * Core
   * CSW (Jose)
-  * Wire all the apps (Francois):
-    * select all, 
+  * Wire all the apps (Jose & Francois):
+    * Paging,
+    * Select all,
+    * Mef2 export 
     * ... getTitleFromIndex eg. buildMetadataStatusResponses, retrieveMetadataIndexField
   * GN Harvester
 * Tests https://www.elastic.co/guide/en/elasticsearch/reference/current/integration-tests.html
