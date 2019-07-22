@@ -16,6 +16,7 @@ Map: https://www.openstreetmap.org/search?query=321%20route%20de%20la%20molli%C3
 * Jose
 * Francois
 * Pierre ?
+* Michel ?
 
 # Agenda
 
