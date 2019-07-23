@@ -20,6 +20,8 @@ Map: https://www.openstreetmap.org/search?query=321%20route%20de%20la%20molli%C3
 
 # Agenda
 
+PR: https://github.com/geonetwork/core-geonetwork/pull/2830
+
 * UI & search (Florent & Olivier)
   * Facet / Improve CSS
   * Facet / Support tree
@@ -36,7 +38,8 @@ Map: https://www.openstreetmap.org/search?query=321%20route%20de%20la%20molli%C3
     * Paging,
     * Select all,
     * MEF2 export,
-    * PDF export 
+    * PDF export,
+    * CSV export,
     * ... getTitleFromIndex eg. buildMetadataStatusResponses, retrieveMetadataIndexField
   * GN Harvester
 * Tests https://www.elastic.co/guide/en/elasticsearch/reference/current/integration-tests.html
