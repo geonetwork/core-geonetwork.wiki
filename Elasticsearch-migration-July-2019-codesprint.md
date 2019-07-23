@@ -23,24 +23,24 @@ Map: https://www.openstreetmap.org/search?query=321%20route%20de%20la%20molli%C3
 PR: https://github.com/geonetwork/core-geonetwork/pull/2830
 
 * UI & search (Florent & Olivier)
-  * Facet / Improve CSS
-  * Facet / Support tree
-  * Facet / Support negative switch
-  * Facet / Config UI
-  * Search / Return in _source only the field required by the UI (performance)
-  * Search / Map / Restore bbox 
-  * Related records
+  - [ ] Facet / Improve CSS
+  - [ ] Facet / Support tree
+  - [ ] Facet / Support negative switch
+  - [x] Facet / Config UI
+  - [ ] Search / Return in _source only the field required by the UI (performance)
+  - [ ] Search / Map / Restore bbox 
+  - [ ] Related records
 * Indexing & search
-  * Synonyms
+  - [ ] Synonyms
 * Core
-  * CSW (Jose)
+  - [ ] CSW (Jose)
   * Wire all the apps (Jose & Francois):
-    * Paging,
-    * Select all,
-    * MEF2 export,
-    * PDF export,
-    * CSV export,
-    * ... getTitleFromIndex eg. buildMetadataStatusResponses, retrieveMetadataIndexField
+    - [ ] Paging,
+    - [ ] Select all,
+    - [ ] MEF2 export,
+    - [ ] PDF export,
+    - [ ] CSV export,
+    - [ ] ... getTitleFromIndex eg. buildMetadataStatusResponses, retrieveMetadataIndexField
   * GN Harvester
 * Tests https://www.elastic.co/guide/en/elasticsearch/reference/current/integration-tests.html
 * Install
