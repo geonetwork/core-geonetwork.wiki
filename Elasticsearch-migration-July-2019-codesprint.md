@@ -23,7 +23,7 @@ Map: https://www.openstreetmap.org/search?query=321%20route%20de%20la%20molli%C3
 PR: https://github.com/geonetwork/core-geonetwork/pull/2830
 
 * UI & search (Florent & Olivier)
-  - [ ] Facet / Improve CSS
+  - [x] Facet / Improve CSS
   - [ ] Facet / Support tree
   - [ ] Facet / Support negative switch
   - [ ] Facet / More values https://www.elastic.co/guide/en/elasticsearch/reference/current/search-aggregations-bucket-terms-aggregation.html#search-aggregations-bucket-terms-aggregation-size
