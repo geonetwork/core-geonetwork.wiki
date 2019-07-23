@@ -33,14 +33,14 @@ PR: https://github.com/geonetwork/core-geonetwork/pull/2830
 * Indexing & search
   - [ ] Synonyms
 * Core
-  - [ ] CSW (Jose)
+  - [x] CSW (Jose)
   * Wire all the apps (Jose & Francois):
-    - [ ] Paging,
-    - [ ] Select all,
-    - [ ] MEF2 export,
-    - [ ] PDF export,
-    - [ ] CSV export,
-    - [ ] ... getTitleFromIndex eg. buildMetadataStatusResponses, retrieveMetadataIndexField
+    - [x] Paging,
+    - [x] Select all,
+    - [x] MEF2 export,
+    - [x] PDF export,
+    - [x] CSV export,
+    - [ ] ... onlyMyRecord, getTitleFromIndex eg. buildMetadataStatusResponses, retrieveMetadataIndexField
   * GN Harvester
 * Tests https://www.elastic.co/guide/en/elasticsearch/reference/current/integration-tests.html
 * Install
