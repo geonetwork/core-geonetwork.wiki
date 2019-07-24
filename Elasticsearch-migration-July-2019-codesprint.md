@@ -41,6 +41,7 @@ PR: https://github.com/geonetwork/core-geonetwork/pull/2830
   - [x] PDF export,
   - [x] CSV export,
   - [ ] Update field in index (instead of reindex all)
+  - [ ] Index related
   - [ ] ... onlyMyRecord, getTitleFromIndex eg. buildMetadataStatusResponses, retrieveMetadataIndexField
   * [ ] GN Harvester
 * Tests https://www.elastic.co/guide/en/elasticsearch/reference/current/integration-tests.html
