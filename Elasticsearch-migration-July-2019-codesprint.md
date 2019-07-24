@@ -28,8 +28,8 @@ PR: https://github.com/geonetwork/core-geonetwork/pull/2830
   - [ ] Facet / Support negative switch
   - [ ] Facet / More values https://www.elastic.co/guide/en/elasticsearch/reference/current/search-aggregations-bucket-terms-aggregation.html#search-aggregations-bucket-terms-aggregation-size
   - [x] Facet / Config UI
-  - [ ] Search / Return in _source only the field required by the UI (performance)
-  - [ ] Search / Map / Restore bbox 
+  - [x] Search / Return in _source only the field required by the UI (performance)
+  - [x] Search / Map / Restore bbox 
   - [ ] Related records
 * Indexing & search
   - [ ] Synonyms
