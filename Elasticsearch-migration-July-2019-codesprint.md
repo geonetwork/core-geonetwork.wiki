@@ -31,6 +31,7 @@ PR: https://github.com/geonetwork/core-geonetwork/pull/2830
   - [x] Search / Return in _source only the field required by the UI (performance)
   - [x] Search / Map / Restore bbox 
   - [ ] Related records
+  - [ ] Score https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-function-score-query.html
   - [x] Config facet type https://github.com/geonetwork/core-geonetwork/blob/es/web-ui/src/main/resources/catalog/components/elasticsearch/EsService.js#L163
 * Indexing & search
   - [ ] Synonyms
