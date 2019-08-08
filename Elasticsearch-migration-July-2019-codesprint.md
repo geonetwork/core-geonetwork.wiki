@@ -18,6 +18,10 @@ Map: https://www.openstreetmap.org/search?query=321%20route%20de%20la%20molli%C3
 * Pierre ?
 * Michel ?
 
+# Sponsors
+
+* EEA
+
 # Agenda
 
 PR: https://github.com/geonetwork/core-geonetwork/pull/2830
