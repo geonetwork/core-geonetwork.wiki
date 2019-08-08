@@ -192,9 +192,9 @@ The next phase is probably to:
   * Installer build
 * Documentation
 
-A demo server is available at 
-https://apps.titellus.net/geonetwork/srv/eng/catalog
-Login admin/admin
+A demo server is available at:
+* https://apps.titellus.net/geonetwork/srv/eng/catalog.search
+* Login admin/admin
 
 
 
