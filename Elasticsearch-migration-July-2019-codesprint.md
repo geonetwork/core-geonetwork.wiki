@@ -74,46 +74,59 @@ The next section describes some of the significant search experience improvement
 ### Facets
 Facet can now be configured on the client application from the admin page (using JSON based on Elasticsearch API). User can configure the (ordered) list of fields, sorting, size, ... 
 
+![](https://files.titellus.net/geonetwork/es/facetconfig.png)
+
 This requires knowledge on the fields to be used but makes the list of facets easier to configure and customize.
 
 
 GeoNetwork 3 already provides basic support of hierarchy of facet when using keywords from a hierarchical thesaurus like GEMET. This functionality was implemented with Elasticsearch but provides much more flexibility.
 
 Hierarchy of facet is now supported using 2 approaches:
-sub aggregation concept in Elasticsearch which allows to have nested aggregations eg. below on resource type > format
+* sub aggregation concept in Elasticsearch which allows to have nested aggregations eg. below on resource type > format
 
+![](https://files.titellus.net/geonetwork/es/facettree.png)
 
-path hierarchy using a separator eg. below on GEMET thesaurus
+* path hierarchy using a separator eg. below on GEMET thesaurus
+
 
 
 The path hierarchy mode can also be applied at indexing time to non thesaurus elements in order to build a path for classification eg. {resourceType}/{format|serviceType}
  
  
 Multiple facet choices can now be selected to make an OR query:
+![](https://files.titellus.net/geonetwork/es/facetmulti.png)
 
 Selected choices are highlighted in green.
  
 Then user can also negate a query eg. not a service
 
+![](https://files.titellus.net/geonetwork/es/facetnegative.png)
+
 Choices are in red. Note that the permalink is not able to restore a negative query - this is something to improve.
  
 Elasticsearch API also provides paging in facet values. With this, user can navigate in all values:
-
+![](https://files.titellus.net/geonetwork/es/facetpage.png)
  
 Different types of facets are provided in Elasticsearch API. We are mainly using TERM facets in GeoNetwork. But other types can be useful for better analysis (those also used in Kibana). For example, histogram aggregation support allows to build small charts for selecting date range:
 
+![](https://files.titellus.net/geonetwork/es/facetpage.png)
+
 ### Search suggestions, did you mean ? …
 GeoNetwork 3 provides basic autocompletion with some bugs / limitations (eg. does not work on phrase suggestions, can show tokens of private records). Various Elasticsearch queries can be used to configure autocompletion where you define:
-Which fields to search on / and how
-Which fields to suggest
+* Which fields to search on / and how
+* Which fields to suggest
+
+
 
 After different tests, we opted for a multi_match query on anytext returning the title
 * Supports partial word match
-
+![](https://files.titellus.net/geonetwork/es/autocompleteword.png)
 * Support for phrase query
-
+![](https://files.titellus.net/geonetwork/es/autocompletephrase.png)
  
 Autocompletion query can also be configured from the admin console:
+
+![](https://files.titellus.net/geonetwork/es/autocompleconfig.png)
 
 By default, a multi_match on anytext + its ngram associated fields is configured in order to propose record titles based on analysis of partial word match.
  
@@ -121,14 +134,16 @@ By default, a multi_match on anytext + its ngram associated fields is configured
 
 By default Lucene and Elasticsearch provides a default scoring mechanism based on term frequency. The scoring can be customized by custom functions. Some testing was done and for now are hardcoded (see
 https://github.com/geonetwork/core-geonetwork/commit/ff184e9402dfb181266074e89fe9f18dc6229ac9#diff-e5f71169531dd443a7dead183fbc8e52R42) eg.
-Promote grid instead of vector (a bit dummy example)
-Score down old records (eg. older than 200days)
-Promote records with good rating!
+* Promote grid instead of vector (a bit dummy example)
+* Score down old records (eg. older than 200days)
+* Promote records with good rating!
 
 
 ### Similar records
 
 Based on similarity algorithm, Elasticsearch can provide similar records to the one user is currently viewing. The similarity can be built on specific fields. Similar records are presented in the record view and allows to navigate easily between records of same topics:
+
+![](https://files.titellus.net/geonetwork/es/similarrecords.png)
 
 ### Search conclusion
 
