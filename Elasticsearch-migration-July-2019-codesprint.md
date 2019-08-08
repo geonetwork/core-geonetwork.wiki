@@ -190,6 +190,7 @@ The next phase is probably to:
 * Packaging
   * Docker setup
   * Installer build
+* Documentation
 
 A demo server is available at 
 https://apps.titellus.net/geonetwork/srv/eng/catalog
