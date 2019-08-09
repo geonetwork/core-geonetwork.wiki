@@ -192,10 +192,16 @@ The next phase is probably to:
   * Installer build
 * Documentation
 
+
 A demo server is available at:
 * https://apps.titellus.net/geonetwork/srv/eng/catalog.search
 * Login admin/admin
 
+
+Also, not really related to this task, but we have been discussing improving performances of the client applications and couple of ideas would need some support/funding/attention:
+* Bootstrap the map application only once requested (and not on startup)
+* Decrease number of watchers 
+This could make the Angular application faster.
 
 
 # Annexes
