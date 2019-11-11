@@ -14,7 +14,7 @@
 * Anyone else ?
 
 
-# Agenda?
+# Agenda
 
 * Writing doc (https://geonetwork-opensource.org/manuals/3.8.x/en/contributing/writing-documentation.html)
 * Link application & doc 
