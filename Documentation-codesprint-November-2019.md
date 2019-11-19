@@ -11,6 +11,8 @@ Monday 25 to Wednesday 27 November 2019
 
 * Jo Cook
 * Francois Prunayre
+* Terry Curran
+* Jeff Campbell 
 * Anyone else ?
 
 
