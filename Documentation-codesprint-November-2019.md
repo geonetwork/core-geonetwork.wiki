@@ -13,6 +13,7 @@ Monday 25 to Wednesday 27 November 2019
 * Francois Prunayre
 * Terry Curran
 * Jeff Campbell 
+* Byron Cochrane
 * Anyone else ?
 
 
