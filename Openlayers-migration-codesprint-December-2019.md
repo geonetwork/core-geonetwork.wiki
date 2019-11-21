@@ -20,7 +20,7 @@ Monday 2 to Friday 6 December 2019
 
 # Agenda
 
-## Openlayers
+## Openlayers update
 
 * Removing NGeo 
 * Updating to latest Openlayers version
@@ -37,6 +37,14 @@ Monday 2 to Friday 6 December 2019
 * Doc / How to install?
 * Build / Installer update
 * docker run?
+
+
+# Work summary
+
+## OpenLayers update
+
+Development branch: https://github.com/geonetwork/core-geonetwork/tree/olupgrade
+
 
 
 # Funding
