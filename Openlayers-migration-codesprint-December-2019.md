@@ -66,6 +66,6 @@ Sprint budget is required for OSGeo Code Sprint funding request:
 * Venue: Venue is being contributed in-kind
 * Sprint Catering / Group Meal: 250 EUR - 4 days *  5 attendees * 25 EUR
 * Accommodation: billeting is being provided 
-* Travel/Logistics: 200 EUR
+* Travel/Logistics: 250 EUR
 
-GeoNetwork PSC requests 450 EUR towards this activity.
+GeoNetwork PSC requests 500 EUR towards this activity.
