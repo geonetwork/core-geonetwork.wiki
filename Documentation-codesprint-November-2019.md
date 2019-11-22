@@ -15,6 +15,7 @@ Monday 25 to Wednesday 27 November 2019
 * Jeff Campbell 
 * Byron Cochrane
 * Paul van Genuchten
+* Víctor Olaya
 * Anyone else ?
 
 
