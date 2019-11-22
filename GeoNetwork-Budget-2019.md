@@ -4,21 +4,21 @@
 * OSGeo Foundation Code-Sprint program
 * Project Sponsorship
 
-## Operational Activities
+## Operational Support
 
-PSC Approved:
+PSC Spending approval:
 
 * Support for release manager activities for GeoNetwork v3.6.1 in March 2019, v3.8.0 in June 2019, website maintenance (Amount 1500USD)
 
 ## Team Activities
 
-PSC Approved:
+PSC Spending approval:
 
 * Support for organizing and attending GeoNetwork community codesprint (Bolsena, Italy in June 2019) (Amount 500USD)
 
-## Code Sprints
+### Code Sprints
 
-* Bolsena code-sprint: 500 USD Operational Budget
+* [Bolsena code-sprint](Bolsena-2019): 500 USD Operational Budget
 
   Community was unable to provide a budget in time to request assistance from the OSGeo code-sprint program.
 
