@@ -46,12 +46,26 @@ Monday 2 to Friday 6 December 2019
 
 Development branch: https://github.com/geonetwork/core-geonetwork/tree/olupgrade
 
-
-
 # Funding
+
+The following organizations have provided funding or in-kind contributions towards this activity.
 
 * EEA
 * Ifremer
 * camptocamp
 * titellus
 * [GeoCat](https://www.geocat.net)
+* OSGeo
+
+If you are interested in financially supporting this activity via OSGeoo: [PayPal Donation](https://www.paypal.com/donate/?token=9wYm9NWeAsvNCkmTNjyCgOWArZ3AE0nHxGJ-YA7xx5mqcjRoEJdEIhTUkKHyxoZDdFdk7G&country.x=US&locale.x=US) or [Sponsorship](https://www.osgeo.org/about/how-to-become-a-sponsor/) is appropriate. The OSGeo treasurer can provide invoice for your records.
+
+## Sprint Budget
+
+Sprint budget is required for OSGeo Code Sprint funding request:
+
+* Venue: Venue is being contributed in-kind
+* Sprint Catering / Group Meal: 250 EUR - 4 days *  5 attendees * 25 EUR
+* Accommodation: billeting is being provided 
+* Travel/Logistics: 200 EUR
+
+GeoNetwork PSC requests 450 EUR towards this activity.
