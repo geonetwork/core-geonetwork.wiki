@@ -9,7 +9,6 @@ Monday 25 to Wednesday 27 November 2019
 
 * **Meeting at 09:00GMT Monday morning** to organize and set priorities (if you can't attend, don't worry you can catch the sprint in https://gitter.im/geonetwork/core-geonetwork at any time!)
 
-
 # Who?
 
 * Jo Cook
@@ -38,7 +37,11 @@ Monday 25 to Wednesday 27 November 2019
 
 # Funding
 
+The following organizations have provided funding or in-kind contributions towards this activity.
+
 * BRGM
 * Astun Technology
 * titellus
 * [GeoCat](https://www.geocat.net)
+
+If you are interested in financially supporting this activity via OSGeoo: [PayPal Donation](https://www.paypal.com/donate/?token=9wYm9NWeAsvNCkmTNjyCgOWArZ3AE0nHxGJ-YA7xx5mqcjRoEJdEIhTUkKHyxoZDdFdk7G&country.x=US&locale.x=US) or [Sponsorship](https://www.osgeo.org/about/how-to-become-a-sponsor/) is appropriate. The OSGeo treasurer can provide invoice for your records.
