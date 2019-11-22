@@ -14,6 +14,7 @@ Monday 25 to Wednesday 27 November 2019
 * Terry Curran
 * Jeff Campbell 
 * Byron Cochrane
+* Paul van Genuchten
 * Anyone else ?
 
 
