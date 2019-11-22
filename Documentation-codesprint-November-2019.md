@@ -29,6 +29,12 @@ Monday 25 to Wednesday 27 November 2019
 1. Priority topics (https://docs.google.com/spreadsheets/d/1l5FwIj5wpr7QUGsmVNJsvvK5KenMEhHmdL_svfeqDXk/edit#gid=1668835383)
 1. Write/Improve doc
 
+# Sprint progress
+
+* Progress monitored in:
+  * https://docs.google.com/spreadsheets/d/1l5FwIj5wpr7QUGsmVNJsvvK5KenMEhHmdL_svfeqDXk/edit#gid=1668835383
+  * https://github.com/geonetwork/doc/projects/1
+
 
 # Funding
 
