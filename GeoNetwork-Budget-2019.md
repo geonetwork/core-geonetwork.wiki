@@ -2,7 +2,7 @@
 
 * OSGeo Foundation operational budget, The GeoNetwork PSC requests a 2019 budget of 2000USD (Approved)
 * OSGeo Foundation Code-Sprint program
-* Project Sponsorship
+* Project Sponsorship via OSGeo [PayPal Donation](https://www.paypal.com/donate/?token=9wYm9NWeAsvNCkmTNjyCgOWArZ3AE0nHxGJ-YA7xx5mqcjRoEJdEIhTUkKHyxoZDdFdk7G&country.x=US&locale.x=US) or [Sponsorship](https://www.osgeo.org/about/how-to-become-a-sponsor/)
 
 ## Operational Support
 
