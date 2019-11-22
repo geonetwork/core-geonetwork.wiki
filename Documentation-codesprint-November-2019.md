@@ -7,6 +7,9 @@
 
 Monday 25 to Wednesday 27 November 2019
 
+* **Meeting at 09:00GMT Monday morning** to organize and set priorities (if you can't attend, don't worry you can catch the sprint in https://gitter.im/geonetwork/core-geonetwork at any time!)
+
+
 # Who?
 
 * Jo Cook
@@ -21,10 +24,10 @@ Monday 25 to Wednesday 27 November 2019
 
 # Agenda
 
-* Writing doc (https://geonetwork-opensource.org/manuals/3.8.x/en/contributing/writing-documentation.html)
-* Link application & doc
-* Priority topics (https://docs.google.com/spreadsheets/d/1l5FwIj5wpr7QUGsmVNJsvvK5KenMEhHmdL_svfeqDXk/edit#gid=1668835383)
-* Write/Improve doc
+1. Writing doc (https://geonetwork-opensource.org/manuals/3.8.x/en/contributing/writing-documentation.html)
+1. Link application & doc
+1. Priority topics (https://docs.google.com/spreadsheets/d/1l5FwIj5wpr7QUGsmVNJsvvK5KenMEhHmdL_svfeqDXk/edit#gid=1668835383)
+1. Write/Improve doc
 
 
 # Funding
