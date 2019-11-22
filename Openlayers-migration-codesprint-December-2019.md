@@ -54,4 +54,4 @@ Development branch: https://github.com/geonetwork/core-geonetwork/tree/olupgrade
 * Ifremer
 * camptocamp
 * titellus
-* GeoCat
+* [GeoCat](https://www.geocat.net)
