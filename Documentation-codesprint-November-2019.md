@@ -32,3 +32,4 @@ Monday 25 to Wednesday 27 November 2019
 * BRGM
 * Astun Technology
 * titellus
+* [GeoCat](https://www.geocat.net)
