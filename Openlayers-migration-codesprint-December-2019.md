@@ -16,6 +16,7 @@ Monday 2 to Friday 6 December 2019
 * Olivier Guyot
 * Christophe Mangeat
 * Francois Prunayre
+* Michel Gabriël
 * Anyone else ?
 
 # Agenda
