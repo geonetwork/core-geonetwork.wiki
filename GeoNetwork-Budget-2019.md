@@ -22,11 +22,11 @@ PSC Approved:
 
   Community was unable to provide a budget in time to request assistance from the OSGeo code-sprint program.
 
-* [GeoNetwork Documentation code-sprint](Documentation-codesprint-November-2019): 
+* [GeoNetwork Documentation code-sprint](Documentation-codesprint-November-2019): n/a
   
-  We were unable to provide a budget in-time to request assistance from the OSGeo code-sprint program. Sprint being conducted remotely as a result. 
+  We were unable to provide a budget in-time to request assistance from the OSGeo code-sprint program. Sprint being conducted remotely as a result.
 
-* [GeoNetwork Open Layers Migration code-sprint](Openlayers-migration-codesprint-December-2019): 700 EUR
+* [GeoNetwork Open Layers Migration code-sprint](Openlayers-migration-codesprint-December-2019): 500 EUR
   
   500 EUR requested from OSGeo code-sprint program.
 
