@@ -44,4 +44,4 @@ The following organizations have provided funding or in-kind contributions towar
 * titellus
 * [GeoCat](https://www.geocat.net)
 
-If you are interested in financially supporting this activity via OSGeoo: [PayPal Donation](https://www.paypal.com/donate/?token=9wYm9NWeAsvNCkmTNjyCgOWArZ3AE0nHxGJ-YA7xx5mqcjRoEJdEIhTUkKHyxoZDdFdk7G&country.x=US&locale.x=US) or [Sponsorship](https://www.osgeo.org/about/how-to-become-a-sponsor/) is appropriate. The OSGeo treasurer can provide invoice for your records.
+If you are interested in financially supporting this activity via OSGeoo: [PayPal Donation](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LDTWEL3XKUVU8&source=url) or [Sponsorship](https://www.osgeo.org/about/how-to-become-a-sponsor/) is appropriate. The OSGeo treasurer can provide invoice for your records.
