@@ -36,6 +36,9 @@ Monday 25 to Wednesday 27 November 2019
   * https://github.com/geonetwork/doc/projects/1
 
 
+* Questions:
+  * How-to deal with deprecated features? eg. multinode mode (https://geonetwork-opensource.org/manuals/3.8.x/en/maintainer-guide/installing/using-multinode-mode.html)
+
 # Funding
 
 The following organizations have provided funding or in-kind contributions towards this activity.
