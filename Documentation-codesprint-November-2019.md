@@ -37,7 +37,13 @@ Monday 25 to Wednesday 27 November 2019
 
 
 * Questions:
-  * How-to deal with deprecated features? eg. multinode mode (https://geonetwork-opensource.org/manuals/3.8.x/en/maintainer-guide/installing/using-multinode-mode.html)
+  * How-to deal with deprecated features? eg. multinode mode (https://geonetwork-opensource.org/manuals/3.8.x/en/maintainer-guide/installing/using-multinode-mode.html) - remove or mark as deprecated ?
+```rst
+.. deprecated:: 3.8.0
+     Use :ref:`portal-configuration` instead.
+```
+
+
 
 # Funding
 
