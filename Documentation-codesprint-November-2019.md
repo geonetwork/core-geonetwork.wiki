@@ -24,6 +24,7 @@ Monday 25 to Wednesday 27 November 2019
 # Agenda
 
 1. Writing doc (https://geonetwork-opensource.org/manuals/3.8.x/en/contributing/writing-documentation.html)
+1. Building doc - remove redundant information (move https://github.com/geonetwork/doc/blob/develop/README.md to the doc and add a link in the README to that new page)
 1. Link application & doc
 1. Priority topics (https://docs.google.com/spreadsheets/d/1l5FwIj5wpr7QUGsmVNJsvvK5KenMEhHmdL_svfeqDXk/edit#gid=1668835383)
 1. Write/Improve doc
