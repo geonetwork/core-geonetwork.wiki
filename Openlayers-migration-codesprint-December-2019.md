@@ -44,8 +44,12 @@ Monday 2 to Friday 6 December 2019
 
 ## OpenLayers update
 
-Development branch: https://github.com/geonetwork/core-geonetwork/tree/olupgrade
-Pull request: https://github.com/geonetwork/core-geonetwork/pull/4236
+* Development branch: https://github.com/geonetwork/core-geonetwork/tree/olupgrade
+* Pull request: https://github.com/geonetwork/core-geonetwork/pull/4236
+
+# ES update
+
+* Development branch https://github.com/geonetwork/core-geonetwork/tree/es
 
 # Funding
 
