@@ -34,7 +34,7 @@ Monday 2 to Friday 6 December 2019
 
 * Update to latest ES - Done
 * Merge with current master - Done
-* Unit testing / Start ES, run tests
+* Unit testing / Start ES, run tests - https://www.elastic.co/guide/en/elasticsearch/reference/current/integration-tests.html
 * Doc / How to install?
 * Build / Installer update
 * docker run?
