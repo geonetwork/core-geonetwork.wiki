@@ -32,8 +32,8 @@ Monday 2 to Friday 6 December 2019
 
 ## Elasticsearch migration
 
-* Update to latest ES
-* Merge with current master
+* Update to latest ES - Done
+* Merge with current master - Done
 * Unit testing / Start ES, run tests
 * Doc / How to install?
 * Build / Installer update
