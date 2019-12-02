@@ -29,6 +29,7 @@ Monday 2 to Friday 6 December 2019
 * Fix issues with some WMTS https://gitlab.ifremer.fr/sextant/geonetwork/issues/53 (Ifremer requirement)
 * Lazy loading of the map component
 * Restore OL Cesium support
+* Add samples for WFS indexing, WPS and some doc https://github.com/geonetwork/doc
 
 ## Elasticsearch migration
 
