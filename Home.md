@@ -16,10 +16,10 @@ Welcome to the core-geonetwork wiki!
 
 ## Coming events 
 
-* [[Openlayers migration codesprint December 2019]]
 
 ## Past events 
 
+* [[Openlayers migration codesprint December 2019]]
 * [[Documentation codesprint November 2019]]
 * [[Elasticsearch migration July 2019 codesprint]]
 * [[Bolsena 2019]]
