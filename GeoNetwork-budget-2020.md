@@ -8,7 +8,7 @@
 
 PSC Spending proposal:
 
-* Support for release manager activities for GeoNetwork v3.8.4 in March 2020, v3.8.5 in June 2020, website maintenance (Amount 3*500USD = 1500USD)
+* Support for release manager activities for GeoNetwork v3.8.4 in March 2020, v3.8.5 in June 2020, 3.8.6 in October 2020, website maintenance (Amount 4*500USD = 2000USD)
 
 ## Team Activities
 
