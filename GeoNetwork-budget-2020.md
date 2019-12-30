@@ -1,7 +1,6 @@
 # Income
 
 * OSGeo Foundation operational budget, The GeoNetwork PSC requests a 2020 budget of 2000USD (Requested)
-* OSGeo Foundation Code-Sprint program 2000USD (Requested)
 * Project Sponsorship via OSGeo [PayPal Donation](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LDTWEL3XKUVU8&source=url) or [Sponsorship](https://www.osgeo.org/about/how-to-become-a-sponsor/)
 
 ## Operational Support
@@ -18,4 +17,4 @@ PSC Spending proposal:
 
 ### Code Sprints
 
-* [Bolsena code-sprint](Bolsena-2020): 2000 USD Operational Budget Reducing the cost of participation (now 550€ excluding VAT).
+* [Bolsena code-sprint](Bolsena-2020): 2000 USD Code Sprint Budget to improve kitchen facilities.
