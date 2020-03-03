@@ -22,7 +22,7 @@ Regarding the Geonetwork road map, we are considering three topics for discussio
 
 * 10:45 : GeoNetwork live: Real life examples
 
- * GeoNetwork in UK - Jo Cook
+  * GeoNetwork in UK - Jo Cook
 
 * 12:30 : Lunch
 
