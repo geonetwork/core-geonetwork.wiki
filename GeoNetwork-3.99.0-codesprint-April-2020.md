@@ -13,6 +13,7 @@ Monday 20 to Wednesday 22 April 2020
 
 * Jose Garcia
 * Francois Prunayre
+* Arnaud De Groof
 * Anyone else ?
 
 # Agenda
@@ -40,5 +41,6 @@ The following organizations have provided funding or in-kind contributions towar
 * [Ifremer](https://sextant.ifremer.fr/)
 * [camptocamp](https://www.camptocamp.com/)
 * [GeoCat](https://www.geocat.net)
+* [Spacebel](https://www.spacebel.be/)
 
 If you are interested in financially supporting this activity via OSGeo: [PayPal Donation](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LDTWEL3XKUVU8&source=url) or [Sponsorship](https://www.osgeo.org/about/how-to-become-a-sponsor/) is appropriate. The OSGeo treasurer can provide invoice for your records.
