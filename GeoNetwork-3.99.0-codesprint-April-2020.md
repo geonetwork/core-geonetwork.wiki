@@ -1,0 +1,43 @@
+This sprint will focus on making the release of GeoNetwork based on Elasticsearch. The version will be named 3.99.0
+
+# Where?
+
+* Remote
+* Discussion on https://gitter.im/geonetwork/core-geonetwork
+
+# When?
+
+Monday 20 to Wednesday 22 April 2020
+
+# Who?
+
+* Jose Garcia
+* Francois Prunayre
+* Anyone else ?
+
+# Agenda
+
+* Docker composition for easy deployment
+* Documentation for installation
+* Testing & listing missing functionalities (define roadmap for next levels)
+* Improvements
+  * ES / Index / Temporal coverage using date range type (see https://www.elastic.co/guide/en/elasticsearch/reference/current/range.html)
+  * ES / suggestion / current filter apply
+  * ES / sort / Most recent (to easily find latest created)
+  * Performance improvement : only update fields when no need to reindex all the records (eg. privileges, category, rating, ...)
+* Release a GeoNetwork 3.99.0
+
+
+# Work summary
+
+# Funding
+
+The following organizations have provided funding or in-kind contributions towards this activity.
+
+* EEA
+* titellus
+* Ifremer
+* camptocamp
+* [GeoCat](https://www.geocat.net)
+
+If you are interested in financially supporting this activity via OSGeo: [PayPal Donation](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LDTWEL3XKUVU8&source=url) or [Sponsorship](https://www.osgeo.org/about/how-to-become-a-sponsor/) is appropriate. The OSGeo treasurer can provide invoice for your records.
