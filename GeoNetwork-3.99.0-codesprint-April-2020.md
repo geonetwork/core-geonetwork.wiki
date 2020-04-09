@@ -1,4 +1,4 @@
-This sprint will focus on making the first release of GeoNetwork based on Elasticsearch. The version will be named 3.99.0.
+This sprint will focus on making the first release of GeoNetwork based on Elasticsearch. The version will be named 3.99.0. See https://github.com/geonetwork/core-geonetwork/pull/2830
 
 # Where?
 
