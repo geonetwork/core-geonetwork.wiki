@@ -1,4 +1,4 @@
-This sprint will focus on making the release of GeoNetwork based on Elasticsearch. The version will be named 3.99.0
+This sprint will focus on making the first release of GeoNetwork based on Elasticsearch. The version will be named 3.99.0.
 
 # Where?
 
@@ -19,7 +19,7 @@ Monday 20 to Wednesday 22 April 2020
 
 * Docker composition for easy deployment
 * Documentation for installation
-* Testing & listing missing functionalities (define roadmap for next levels)
+* Testing & listing missing functionalities (define roadmap for next steps)
 * Improvements
   * ES / Index / Temporal coverage using date range type (see https://www.elastic.co/guide/en/elasticsearch/reference/current/range.html)
   * ES / suggestion / current filter apply
