@@ -16,6 +16,7 @@ Welcome to the core-geonetwork wiki!
 
 ## Coming events 
 
+* [[GeoNetwork 3.99.0 codesprint April 2020]]
 * [[GeoNetwork user meeting 2020 in Paris]]
 * [Bolsena 2020](https://www.osgeo.org/events/bolsena-codesprint-2020/)
 
