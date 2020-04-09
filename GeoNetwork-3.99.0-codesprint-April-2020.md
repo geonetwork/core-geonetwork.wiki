@@ -34,11 +34,11 @@ Monday 20 to Wednesday 22 April 2020
 
 The following organizations have provided funding or in-kind contributions towards this activity.
 
-* EEA
-* Metawal
-* titellus
-* Ifremer
-* camptocamp
+* [EEA](https://sdi.eea.europa.eu/)
+* [Metawal](http://metawal.wallonie.be/)
+* [titellus](https://titellus.net/)
+* [Ifremer](https://sextant.ifremer.fr/)
+* [camptocamp](https://www.camptocamp.com/)
 * [GeoCat](https://www.geocat.net)
 
 If you are interested in financially supporting this activity via OSGeo: [PayPal Donation](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LDTWEL3XKUVU8&source=url) or [Sponsorship](https://www.osgeo.org/about/how-to-become-a-sponsor/) is appropriate. The OSGeo treasurer can provide invoice for your records.
