@@ -35,6 +35,7 @@ Monday 20 to Wednesday 22 April 2020
 The following organizations have provided funding or in-kind contributions towards this activity.
 
 * EEA
+* Metawal
 * titellus
 * Ifremer
 * camptocamp
