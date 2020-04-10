@@ -31,6 +31,12 @@ Monday 20 to Wednesday 22 April 2020
 
 # Work summary
 
+## Questions
+
+* Transifex / How to have resources for 2 versions?
+
+
+
 # Funding
 
 The following organizations have provided funding or in-kind contributions towards this activity.
