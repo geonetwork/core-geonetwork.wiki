@@ -14,6 +14,7 @@ Monday 20 to Wednesday 22 April 2020
 * Jose Garcia
 * Francois Prunayre
 * Arnaud De Groof
+* Pierre Mauduit
 * Anyone else ?
 
 # Agenda
