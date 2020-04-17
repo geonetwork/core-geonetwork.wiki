@@ -30,6 +30,7 @@ Monday 20 to Wednesday 22 April 2020
   * Performance improvement : only update fields when no need to reindex all the records (eg. privileges, category, rating, ...)
   * UI / Check configuration for facets (Arnaud)
   * Dashboard / Restore and improve KB dashboards (Arnaud)
+  * Cleaning & removal of deprecated stuffs (Jose & Francois)
 * Documentation for installation (All)
 * Release a GeoNetwork 3.99.0
 
