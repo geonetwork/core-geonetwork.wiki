@@ -20,22 +20,22 @@ Monday 20 to Wednesday 22 April 2020
 
 # Agenda
 
-* Docker composition for easy deployment (Pierre)
+* [ ] Docker composition for easy deployment (Pierre)
 * Testing & listing missing functionalities (define roadmap for next steps - Francois & Jose)
 * Improvements
-  * Prefix for module https://github.com/geonetwork/core-geonetwork/pull/4310 (Jose)
+  * [ ] Prefix for module https://github.com/geonetwork/core-geonetwork/pull/4310 (Jose)
   * [ ] CSW / Checks (Jose)
-  * ES / Index / Temporal coverage using date range type (see https://www.elastic.co/guide/en/elasticsearch/reference/current/range.html) (Francois)
-  * ES / suggestion / current filter apply (Francois)
-  * ES / sort / Most recent (to easily find latest created) (Francois)
-  * Performance improvement : only update fields when no need to reindex all the records (eg. privileges, category, rating, ...)
-  * UI / Check configuration for facets (Arnaud)
+  * [ ] ES / Index / Temporal coverage using date range type (see https://www.elastic.co/guide/en/elasticsearch/reference/current/range.html) (Francois)
+  * [ ] ES / suggestion / current filter apply (Francois)
+  * [x] ES / sort / Most recent (to easily find latest created) (Francois)
+  * [ ] Performance improvement : only update fields when no need to reindex all the records (eg. privileges, category, rating, ...)
+  * [ ] UI / Check configuration for facets (Arnaud)
   * [ ] Style / Search / Facet / Long value not truncated properly (eg. in contact) / relates to .text-ellipsis  (Arnaud)
   * [ ] Style / Search / Results / Button with long links not truncated (Arnaud)
-  * Dashboard / Restore and improve KB dashboards (Arnaud)
-  * Cleaning & removal of deprecated stuffs (Jose & Francois)
-* Documentation for installation (All)
-* Release a GeoNetwork 3.99.0
+  * [ ] Dashboard / Restore and improve KB dashboards (Arnaud)
+  * [ ] Cleaning & removal of deprecated stuffs (Jose & Francois)
+* [ ] Documentation for installation (All)
+* [ ] Release a GeoNetwork 3.99.0
 
 
 # Work summary
