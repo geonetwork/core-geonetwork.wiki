@@ -46,6 +46,10 @@ Monday 20 to Wednesday 22 April 2020
 * Search / Response / Remove op* ?
 * CSW / results_with_summary drop, displayinfo drop ?
 
+## Future work
+
+* Harvester / ArcSDE / Set thumbnail using FileStore (Jeeves service removed)
+
 
 
 # Funding
