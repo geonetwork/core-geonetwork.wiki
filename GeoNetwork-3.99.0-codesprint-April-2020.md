@@ -20,19 +20,24 @@ Monday 20 to Wednesday 22 April 2020
 
 # Agenda
 
-* [ ] Docker composition for easy deployment (Pierre)
 * Testing & listing missing functionalities (define roadmap for next steps - Francois & Jose)
-* Improvements
+* Build
+  * [ ] Docker composition for easy deployment (Pierre)
   * [ ] Prefix for module https://github.com/geonetwork/core-geonetwork/pull/4310 (Jose)
+* Search
   * [ ] CSW / Checks (Jose)
   * [ ] ES / Index / Temporal coverage using date range type (see https://www.elastic.co/guide/en/elasticsearch/reference/current/range.html) (Francois)
   * [ ] ES / suggestion / current filter apply (Francois)
   * [x] ES / sort / Most recent (to easily find latest created) (Francois)
+* Index
   * [ ] Performance improvement : only update fields when no need to reindex all the records (eg. privileges, category, rating, ...)
+* UI
   * [ ] UI / Check configuration for facets (Arnaud)
   * [ ] Style / Search / Facet / Long value not truncated properly (eg. in contact) / relates to .text-ellipsis  (Arnaud)
   * [ ] Style / Search / Results / Button with long links not truncated (Arnaud)
+  * [ ] UI / Check association - service/dataset/parent/source/... (Arnaud)
   * [ ] Dashboard / Restore and improve KB dashboards (Arnaud)
+* If we have time ...
   * [ ] Cleaning & removal of deprecated stuffs (Jose & Francois)
 * [ ] Documentation for installation (All)
 * [ ] Release a GeoNetwork 3.99.0
@@ -44,10 +49,13 @@ Monday 20 to Wednesday 22 April 2020
 
 * Transifex / How to have resources for 2 versions?
 * Search / Response / Remove op* ?
-* CSW / results_with_summary drop, displayinfo drop ?
+* CSW / results_with_summary drop, displayinfo drop?
 
-## Future work
 
+##  Future work
+
+Roadmap:
+* Level 3 ...
 * Harvester / ArcSDE / Set thumbnail using FileStore (Jeeves service removed)
 
 
