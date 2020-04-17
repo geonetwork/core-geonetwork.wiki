@@ -20,8 +20,8 @@ Monday 20 to Wednesday 22 April 2020
 
 # Agenda
 
-* Testing & listing missing functionalities (define roadmap for next steps - Francois & Jose)
-* Build
+* Testing & listing missing functionalities (define roadmap for next steps - All)
+* Build & deploy
   * [ ] Docker composition for easy deployment (Pierre)
   * [ ] Prefix for module https://github.com/geonetwork/core-geonetwork/pull/4310 (Jose)
 * Search
