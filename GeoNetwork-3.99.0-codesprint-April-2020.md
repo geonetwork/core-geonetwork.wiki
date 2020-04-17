@@ -43,6 +43,8 @@ Monday 20 to Wednesday 22 April 2020
 ## Questions
 
 * Transifex / How to have resources for 2 versions?
+* Search / Response / Remove op* ?
+* CSW / results_with_summary drop, displayinfo drop ?
 
 
 
