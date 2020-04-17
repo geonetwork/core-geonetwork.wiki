@@ -50,6 +50,7 @@ Monday 20 to Wednesday 22 April 2020
 * Transifex / How to have resources for 2 versions?
 * Search / Response / Remove op* ?
 * CSW / results_with_summary drop, displayinfo drop?
+* CFV to rename branch `es` to `3.99.x` ?
 
 
 ##  Future work
