@@ -4,6 +4,7 @@ This sprint will focus on making the first release of GeoNetwork based on Elasti
 
 * Remote
 * Discussion on https://gitter.im/geonetwork/core-geonetwork
+* Working place https://github.com/geonetwork/core-geonetwork/tree/es
 
 # When?
 
@@ -19,14 +20,17 @@ Monday 20 to Wednesday 22 April 2020
 
 # Agenda
 
-* Docker composition for easy deployment
-* Documentation for installation
-* Testing & listing missing functionalities (define roadmap for next steps)
+* Docker composition for easy deployment (Pierre)
+* Testing & listing missing functionalities (define roadmap for next steps - Francois & Jose)
 * Improvements
-  * ES / Index / Temporal coverage using date range type (see https://www.elastic.co/guide/en/elasticsearch/reference/current/range.html)
-  * ES / suggestion / current filter apply
-  * ES / sort / Most recent (to easily find latest created)
+  * Prefix for module https://github.com/geonetwork/core-geonetwork/pull/4310 (Jose)
+  * ES / Index / Temporal coverage using date range type (see https://www.elastic.co/guide/en/elasticsearch/reference/current/range.html) (Francois)
+  * ES / suggestion / current filter apply (Francois)
+  * ES / sort / Most recent (to easily find latest created) (Francois)
   * Performance improvement : only update fields when no need to reindex all the records (eg. privileges, category, rating, ...)
+  * UI / Check configuration for facets (Arnaud)
+  * Dashboard / Restore and improve KB dashboards (Arnaud)
+* Documentation for installation (All)
 * Release a GeoNetwork 3.99.0
 
 
