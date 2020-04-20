@@ -34,6 +34,7 @@ Monday 20 to Wednesday 22 April 2020
 ## Build & deploy
 
 * [ ] Docker composition for easy deployment (Pierre)
+* [ ] Data directory / Copy index definition while initializing external data dir (Francois)
 * [x] Prefix for module https://github.com/geonetwork/core-geonetwork/pull/4310 (Jose)
 * [x] Schema plugins / Update version to 4.0 (they are not backward compatible with 3.x anymore) (Jose).
 * [ ] Kubernetes config (Arnaud & Pierre)
