@@ -66,7 +66,7 @@ About new release:
 * Once changes are committed `generate-stackbrew-library.sh` is used to generated the file that Docker official library uses to build the images. 
 * Create a Pull Request to https://github.com/docker-library/official-images to update https://github.com/docker-library/official-images/blob/master/library/geonetwork with the output from `generate-stackbrew-library.sh`.
 * Docker official images team review the pull request and merge it if all looks fine.
-* Docker Hub automatically build and publish the new image.
+* Docker Hub automatically builds and publishes the new image.
 
 
 
