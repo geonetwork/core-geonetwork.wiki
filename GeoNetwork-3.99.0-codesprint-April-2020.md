@@ -39,7 +39,7 @@ Monday 20 to Wednesday 22 April 2020
   * [ ] Performance improvement : only update fields when no need to reindex all the records (eg. privileges, category, rating, ...)
 * UI
   * [ ] UI / Check configuration for facets (Arnaud)
-  * [ ] Style / Search / Facet / Long value not truncated properly (eg. in contact) / relates to .text-ellipsis  (Arnaud) https://github.com/geonetwork/core-geonetwork/pull/4616
+  * [x] Style / Search / Facet / Long value not truncated properly (eg. in contact) / relates to .text-ellipsis  (Arnaud) https://github.com/geonetwork/core-geonetwork/pull/4616
   * [ ] Style / Search / Results / Button with long links not truncated (Arnaud)
   * [ ] UI / Check association - service/dataset/parent/source/... (Arnaud)
   * [ ] Dashboard / Restore and improve KB dashboards (Arnaud)
