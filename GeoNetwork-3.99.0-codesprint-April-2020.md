@@ -47,7 +47,7 @@ Monday 20 to Wednesday 22 April 2020
 
 ![](https://user-images.githubusercontent.com/1701393/79743248-87392b00-8304-11ea-9e9a-567be8d36b20.png)
 
-* [ ] ES / suggestion / current filter apply (Francois)
+* [x] ES / suggestion / current filter apply (Francois)
 * [x] ES / sort / Most recent (to easily find latest created) (Francois)
 
 
