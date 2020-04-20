@@ -24,6 +24,7 @@ Monday 20 to Wednesday 22 April 2020
 * Build & deploy
   * [ ] Docker composition for easy deployment (Pierre)
   * [ ] Prefix for module https://github.com/geonetwork/core-geonetwork/pull/4310 (Jose)
+  * [ ] Kubernetes config (Arnaud & Pierre)
 * Search
   * [ ] CSW / Checks (Jose)
   * [ ] ES / Index / Temporal coverage using date range type (see https://www.elastic.co/guide/en/elasticsearch/reference/current/range.html) (Francois)
