@@ -62,7 +62,7 @@ Once a new proposal was accepted, the author is responsible for keeping their im
 
 About new release:
 * Create a new folder for the version in [GeoNetwork's official images repo](https://github.com/geonetwork/docker-geonetwork). 
-* Dockerfile are updated to get the WAR for that version and tags in [generate-stackbrew-library.sh](https://github.com/geonetwork/docker-geonetwork/blob/master/generate-stackbrew-library.sh) are updated to match the release. 
+* `Dockerfile`s are updated to get the WAR for that version and tags in [generate-stackbrew-library.sh](https://github.com/geonetwork/docker-geonetwork/blob/master/generate-stackbrew-library.sh) are updated to match the release. 
 * Once changes are committed `generate-stackbrew-library.sh` is used to generated the file that Docker official library uses to build the images. 
 * Create a Pull Request to https://github.com/docker-library/official-images to update https://github.com/docker-library/official-images/blob/master/library/geonetwork with the output from `generate-stackbrew-library.sh`.
 * Docker official images team review the pull request and merge it if all looks fine.
