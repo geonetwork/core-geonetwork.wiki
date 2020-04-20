@@ -20,7 +20,21 @@
 The Buildstack of Geonetwork Releases should be extended to publish Geonetwork Artifacts in a maven Repo hosted by OSGeo (https://repo.osgeo.org/). Hosting the Geonetwork artifacts on a publicly available Server makes it possible to build the jar-Files of own Metadata-Schemas (like those on Metadata101 - https://github.com/metadata101) without having to build whole Geonetwork locally. Theis may increase acceptance of custom inherited Schemas and make Geonetwork more flexible.
 
 # Technical Details:
-Add deployment of artifacts on Release builds to publish them on repo.osgeo.org
+
+Add deployment of artifacts on Release builds to publish them on repo.osgeo.org:
+
+* OSGeo would provide project specific deployment of artifacts geonetwork-releases and geonetwork-snapshots
+* This replaces core-maven-repo https://raw.githubusercontent.com/geonetwork/core-maven-repo/master
+* Cache The Seasar Foundation Maven2 Repository http://maven.seasar.org/maven2 used by geonetwork build, or we can deploy these third-party dependencies to our geonetwork-releases repository
+* Cache Developer k-int repository http://maven.k-int.com/content/repositories/releases/ used by geonetwork build, or we can deploy these third-party dependencies to our geonetwork-releases repository* Cache mapfish-print https://packages.georchestra.org/artifactory/mapfish-print used by geonetwork build, or we can deploy these third-party dependencies to our geonetwork-releases repository
+* Downstream projects use osgeo-release and osgeo-snapshot group repos for increased build times (as only a single repository is checked)
+
+Making these changes will result in a significant reduction in geonetwork build time and allow downstream application, distributions, and docker images to be composed using maven dependencies.
+
+References:
+
+* [SAC:Repo](https://wiki.osgeo.org/wiki/SAC:Repo) (OSGeo Wiki)
+* [#2443 geonetwork maven repository](https://trac.osgeo.org/osgeo/ticket/2443) (OSGeo Trac)request)
 
 # Proposal Type:
 * Type: Idea
