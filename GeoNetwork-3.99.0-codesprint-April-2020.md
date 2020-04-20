@@ -28,6 +28,7 @@ Monday 20 to Wednesday 22 April 2020
   * [ ] Kubernetes config (Arnaud & Pierre)
 * Search
   * [ ] CSW / Checks (Jose)
+  * [ ] Search / Response / Remove op* (Jose)
   * [x] ES / Index / Temporal coverage using date range type (see https://www.elastic.co/guide/en/elasticsearch/reference/current/range.html) (Francois)
 
 ![](https://user-images.githubusercontent.com/1701393/79743248-87392b00-8304-11ea-9e9a-567be8d36b20.png)
@@ -38,14 +39,15 @@ Monday 20 to Wednesday 22 April 2020
   * [ ] Performance improvement : only update fields when no need to reindex all the records (eg. privileges, category, rating, ...)
 * UI
   * [ ] UI / Check configuration for facets (Arnaud)
-  * [ ] Style / Search / Facet / Long value not truncated properly (eg. in contact) / relates to .text-ellipsis  (Arnaud)
+  * [ ] Style / Search / Facet / Long value not truncated properly (eg. in contact) / relates to .text-ellipsis  (Arnaud) https://github.com/geonetwork/core-geonetwork/pull/4616
   * [ ] Style / Search / Results / Button with long links not truncated (Arnaud)
   * [ ] UI / Check association - service/dataset/parent/source/... (Arnaud)
   * [ ] Dashboard / Restore and improve KB dashboards (Arnaud)
 * If we have time ...
   * [ ] Cleaning & removal of deprecated stuffs (Jose & Francois)
+  * [ ] CSW / results_with_summary drop, displayinfo drop
   * [ ] Hide INSPIRE Themes panel in home page if INSPIRE setting is disabled (https://github.com/geonetwork/core-geonetwork/blob/es/web-ui/src/main/resources/catalog/views/default/templates/home.html#L84) (Jose)
-  * [ ] Turn off INSPIRE indexing if INSPIRE setting is disabled (Jose)
+  * [ ] INSPIRE / Indexing / Turn if off if INSPIRE settings is off. see https://github.com/geonetwork/core-geonetwork/blob/es/schemas/iso19139/src/main/plugin/iso19139/index-fields/index.xsl#L378-L446
 * [ ] Documentation for installation (All)
 * [ ] Release a GeoNetwork 3.99.0
 
@@ -57,11 +59,11 @@ Monday 20 to Wednesday 22 April 2020
 
 #### 1. Transifex / How to have resources for 2 versions?
 
-#### 2. Search / Response / Remove op* ?
-
-#### 3. CSW / results_with_summary drop, displayinfo drop?
+See Juan info about API but no clue how to do this in the UI.
 
 #### 4. CFV to rename branch `es` to `3.99.x` ?
+
+To be done on Wednesday for PSC approval.
 
 #### 5. Docker: how does the process to generate and publish images onto the docker official library work ?
 GeoNetwork went some time ago through the [process](https://docs.docker.com/docker-hub/official_images/#creating-an-official-image) to be listed in Docker Hub official images.
@@ -79,8 +81,6 @@ About new release:
 
 
 ## Bugs & missing features
-
-* [ ] INSPIRE / Indexing / Turn if off if INSPIRE settings is off. see https://github.com/geonetwork/core-geonetwork/blob/es/schemas/iso19139/src/main/plugin/iso19139/index-fields/index.xsl#L378-L446
 
 
 ##  Future work
