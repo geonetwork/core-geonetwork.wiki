@@ -48,11 +48,27 @@ Monday 20 to Wednesday 22 April 2020
 
 ## Questions
 
-* Transifex / How to have resources for 2 versions?
-* Search / Response / Remove op* ?
-* CSW / results_with_summary drop, displayinfo drop?
-* CFV to rename branch `es` to `3.99.x` ?
-* Docker: how does the process to generate and publish images onto the docker official library work ?
+#### 1. Transifex / How to have resources for 2 versions?
+
+#### 2. Search / Response / Remove op* ?
+
+#### 3. CSW / results_with_summary drop, displayinfo drop?
+
+#### 4. CFV to rename branch `es` to `3.99.x` ?
+
+#### 5. Docker: how does the process to generate and publish images onto the docker official library work ?
+GeoNetwork went some time ago through the [process](https://docs.docker.com/docker-hub/official_images/#creating-an-official-image) to be listed in Docker Hub official images.
+Once a new proposal is accepted, the author is responsible for keeping their images up-to-date and responding to user feedback. The Official Repositories team becomes responsible for publishing the images and documentation on Docker Hub. Updates to the Official Image follow the same pull request process, though with less review. The Official Images team ultimately acts as a gatekeeper for all changes, which helps mitigate the risk of quality and security issues from being introduced.
+
+About new release:
+* Create a new folder for the version in [GeoNetwork's official images repo](https://github.com/geonetwork/docker-geonetwork). 
+* Dockerfile are updated to get the WAR for that version and tags in [generate-stackbrew-library.sh](https://github.com/geonetwork/docker-geonetwork/blob/master/generate-stackbrew-library.sh) are updated to match the release. 
+* Once changes are committed `generate-stackbrew-library.sh` is used to generated the file that Docker official library uses to build the images. 
+* Create a Pull Request to https://github.com/docker-library/official-images to update https://github.com/docker-library/official-images/blob/master/library/geonetwork with the output from `generate-stackbrew-library.sh`.
+* Docker official images team review the pull request and merge it if all looks fine.
+* Docker Hub automatically build and publish the new image.
+
+
 
 
 ## Bugs
