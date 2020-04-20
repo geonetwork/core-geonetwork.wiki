@@ -111,7 +111,8 @@ About new release:
 
 * Level 3 ...
 * Harvester / ArcSDE / Set thumbnail using FileStore (Jeeves service removed)
-
+* Search / Statistics (index.search.slowlog?)
+* Multilingual support
 
 
 # Funding
