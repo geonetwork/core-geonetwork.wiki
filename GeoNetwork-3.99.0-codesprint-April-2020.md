@@ -58,7 +58,7 @@ Monday 20 to Wednesday 22 April 2020
 
 #### 5. Docker: how does the process to generate and publish images onto the docker official library work ?
 GeoNetwork went some time ago through the [process](https://docs.docker.com/docker-hub/official_images/#creating-an-official-image) to be listed in Docker Hub official images.
-Once a new proposal is accepted, the author is responsible for keeping their images up-to-date and responding to user feedback. The Official Repositories team becomes responsible for publishing the images and documentation on Docker Hub. Updates to the Official Image follow the same pull request process, though with less review. The Official Images team ultimately acts as a gatekeeper for all changes, which helps mitigate the risk of quality and security issues from being introduced.
+Once a new proposal was accepted, the author is responsible for keeping their images up-to-date and responding to user feedback. The Official Repositories team becomes responsible for publishing the images and documentation on Docker Hub. Updates to the Official Image follow the same pull request process, though with less review. The Official Images team ultimately acts as a gatekeeper for all changes, which helps mitigate the risk of quality and security issues from being introduced.
 
 About new release:
 * Create a new folder for the version in [GeoNetwork's official images repo](https://github.com/geonetwork/docker-geonetwork). 
