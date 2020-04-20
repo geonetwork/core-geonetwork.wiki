@@ -34,7 +34,7 @@ Monday 20 to Wednesday 22 April 2020
 ## Build & deploy
 
 * [ ] Docker composition for easy deployment (Pierre)
-* [ ] Data directory / Copy index definition while initializing external data dir (Francois)
+* [x] Data directory / Copy index definition while initializing external data dir (Francois)
 * [x] Prefix for module https://github.com/geonetwork/core-geonetwork/pull/4310 (Jose)
 * [x] Schema plugins / Update version to 4.0 (they are not backward compatible with 3.x anymore) (Jose).
 * [ ] Kubernetes config (Arnaud & Pierre)
@@ -64,7 +64,7 @@ Monday 20 to Wednesday 22 April 2020
 
 ## Dashboards
 
-* [ ] Dashboard / Restore and improve KB dashboards (Arnaud)
+* [ ] Dashboard / Restore and improve KB dashboards (Arnaud) - Create a space, Update export.json to new format https://github.com/geonetwork/core-geonetwork/blob/es/es/es-dashboards/data/export.json
 
 ## If we have time ...
 
