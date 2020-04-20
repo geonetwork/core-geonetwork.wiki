@@ -76,9 +76,9 @@ About new release:
 
 
 
-## Bugs
+## Bugs & missing features
 
-* [ ] 
+* [ ] INSPIRE / Indexing / Turn if off if INSPIRE settings is off. see https://github.com/geonetwork/core-geonetwork/blob/es/schemas/iso19139/src/main/plugin/iso19139/index-fields/index.xsl#L378-L446
 
 
 ##  Future work
