@@ -20,39 +20,65 @@ Monday 20 to Wednesday 22 April 2020
 
 # Agenda
 
-* Testing & listing missing functionalities (define roadmap for next steps - All)
-* Build & deploy
-  * [ ] Docker composition for easy deployment (Pierre)
-  * [x] Prefix for module https://github.com/geonetwork/core-geonetwork/pull/4310 (Jose)
-  * [x] Schema plugins / Update version to 4.0 (they are not backward compatible with 3.x anymore) (Jose).
-  * [ ] Kubernetes config (Arnaud & Pierre)
-* Search
-  * [ ] CSW / Checks (Jose)
-  * [ ] Search / Response / Remove op* (Jose)
-  * [x] ES / Index / Temporal coverage using date range type (see https://www.elastic.co/guide/en/elasticsearch/reference/current/range.html) (Francois)
+* Docker
+* Testing and roadmap
+* 3.99.0 release
 
-![](https://user-images.githubusercontent.com/1701393/79743248-87392b00-8304-11ea-9e9a-567be8d36b20.png)
-
-  * [ ] ES / suggestion / current filter apply (Francois)
-  * [x] ES / sort / Most recent (to easily find latest created) (Francois)
-* Index
-  * [ ] Performance improvement : only update fields when no need to reindex all the records (eg. privileges, category, rating, ...)
-* UI
-  * [ ] UI / Check configuration for facets (Arnaud)
-  * [x] Style / Search / Facet / Long value not truncated properly (eg. in contact) / relates to .text-ellipsis  (Arnaud) https://github.com/geonetwork/core-geonetwork/pull/4616
-  * [ ] Style / Search / Results / Button with long links not truncated (Arnaud)
-  * [ ] UI / Check association - service/dataset/parent/source/... (Arnaud)
-  * [ ] Dashboard / Restore and improve KB dashboards (Arnaud)
-* If we have time ...
-  * [ ] Cleaning & removal of deprecated stuffs (Jose & Francois)
-  * [ ] CSW / results_with_summary drop, displayinfo drop
-  * [ ] Hide INSPIRE Themes panel in home page if INSPIRE setting is disabled (https://github.com/geonetwork/core-geonetwork/blob/es/web-ui/src/main/resources/catalog/views/default/templates/home.html#L84) (Jose)
-  * [ ] INSPIRE / Indexing / Turn if off if INSPIRE settings is off. see https://github.com/geonetwork/core-geonetwork/blob/es/schemas/iso19139/src/main/plugin/iso19139/index-fields/index.xsl#L378-L446
-* [ ] Documentation for installation (All)
-* [ ] Release a GeoNetwork 3.99.0
 
 
 # Work summary
+
+
+## Testing & listing missing functionalities (define roadmap for next steps - All)
+
+## Build & deploy
+
+* [ ] Docker composition for easy deployment (Pierre)
+* [x] Prefix for module https://github.com/geonetwork/core-geonetwork/pull/4310 (Jose)
+* [x] Schema plugins / Update version to 4.0 (they are not backward compatible with 3.x anymore) (Jose).
+* [ ] Kubernetes config (Arnaud & Pierre)
+
+## Searches 
+
+* [ ] CSW / Checks (Jose)
+* [ ] Search / Response / Remove op* (Jose)
+* [x] ES / Index / Temporal coverage using date range type (see https://www.elastic.co/guide/en/elasticsearch/reference/current/range.html) (Francois)
+
+![](https://user-images.githubusercontent.com/1701393/79743248-87392b00-8304-11ea-9e9a-567be8d36b20.png)
+
+* [ ] ES / suggestion / current filter apply (Francois)
+* [x] ES / sort / Most recent (to easily find latest created) (Francois)
+
+
+## Index
+
+* [ ] Performance improvement : only update fields when no need to reindex all the records (eg. privileges, category, rating, ...)
+
+## UI
+
+* [ ] UI / Check configuration for facets (Arnaud)
+* [x] Style / Search / Facet / Long value not truncated properly (eg. in contact) / relates to .text-ellipsis  (Arnaud) https://github.com/geonetwork/core-geonetwork/pull/4616
+* [ ] Style / Search / Results / Button with long links not truncated (Arnaud)
+* [ ] UI / Check association - service/dataset/parent/source/... (Arnaud)
+
+## Dashboards
+
+* [ ] Dashboard / Restore and improve KB dashboards (Arnaud)
+
+## If we have time ...
+
+* [ ] Cleaning & removal of deprecated stuffs (Jose & Francois)
+* [ ] CSW / results_with_summary drop, displayinfo drop
+* [ ] Hide INSPIRE Themes panel in home page if INSPIRE setting is disabled (https://github.com/geonetwork/core-geonetwork/blob/es/web-ui/src/main/resources/catalog/views/default/templates/home.html#L84) (Jose)
+* [ ] INSPIRE / Indexing / Turn if off if INSPIRE settings is off. see https://github.com/geonetwork/core-geonetwork/blob/es/schemas/iso19139/src/main/plugin/iso19139/index-fields/index.xsl#L378-L446
+
+## Doc
+
+* [ ] Documentation for installation (All)
+
+## Release
+
+* [ ] Release a GeoNetwork 3.99.0
 
 
 ## Questions
@@ -78,14 +104,9 @@ About new release:
 * Docker Hub automatically builds and publishes the new image.
 
 
+## Roadmap
 
 
-## Bugs & missing features
-
-
-##  Future work
-
-Roadmap:
 * Level 3 ...
 * Harvester / ArcSDE / Set thumbnail using FileStore (Jeeves service removed)
 
