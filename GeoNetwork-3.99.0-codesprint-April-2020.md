@@ -23,7 +23,8 @@ Monday 20 to Wednesday 22 April 2020
 * Testing & listing missing functionalities (define roadmap for next steps - All)
 * Build & deploy
   * [ ] Docker composition for easy deployment (Pierre)
-  * [ ] Prefix for module https://github.com/geonetwork/core-geonetwork/pull/4310 (Jose)
+  * [x] Prefix for module https://github.com/geonetwork/core-geonetwork/pull/4310 (Jose)
+  * [x] Schema plugins / Update version to 4.0 (they are not backward compatible with 3.x anymore) (Jose).
   * [ ] Kubernetes config (Arnaud & Pierre)
 * Search
   * [ ] CSW / Checks (Jose)
