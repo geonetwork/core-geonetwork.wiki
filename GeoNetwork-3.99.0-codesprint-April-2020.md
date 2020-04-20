@@ -45,7 +45,7 @@ Monday 20 to Wednesday 22 April 2020
 * If we have time ...
   * [ ] Cleaning & removal of deprecated stuffs (Jose & Francois)
   * [ ] Hide INSPIRE Themes panel in home page if INSPIRE setting is disabled (https://github.com/geonetwork/core-geonetwork/blob/es/web-ui/src/main/resources/catalog/views/default/templates/home.html#L84) (Jose)
-  * Turn off INSPIRE indexing if INSPIRE setting is disabled (Jose)
+  * [ ] Turn off INSPIRE indexing if INSPIRE setting is disabled (Jose)
 * [ ] Documentation for installation (All)
 * [ ] Release a GeoNetwork 3.99.0
 
