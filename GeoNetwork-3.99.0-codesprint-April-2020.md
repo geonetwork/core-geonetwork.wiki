@@ -59,6 +59,7 @@ Monday 20 to Wednesday 22 April 2020
 
 
 * [x] Batch editing facet and search
+* [x] Associated record / Fix multiple UUID search & fix dataset search
 * [x] Style / Search / Facet / Long value not truncated properly (eg. in contact) / relates to .text-ellipsis  (Arnaud) https://github.com/geonetwork/core-geonetwork/pull/4616
 * [ ] UI / Check configuration for facets (Arnaud)
 * [ ] Style / Search / Results / Button with long links not truncated (Arnaud)
