@@ -71,6 +71,7 @@ Monday 20 to Wednesday 22 April 2020
 
 ## If we have time ...
 
+* [ ] Search something, refresh = no results
 * [ ] Cleaning & removal of deprecated stuffs (Jose & Francois)
 * [ ] Hide INSPIRE Themes panel in home page if INSPIRE setting is disabled (https://github.com/geonetwork/core-geonetwork/blob/es/web-ui/src/main/resources/catalog/views/default/templates/home.html#L84) (Jose)
 * [ ] INSPIRE / Indexing / Turn if off if INSPIRE settings is off. see https://github.com/geonetwork/core-geonetwork/blob/es/schemas/iso19139/src/main/plugin/iso19139/index-fields/index.xsl#L378-L446
