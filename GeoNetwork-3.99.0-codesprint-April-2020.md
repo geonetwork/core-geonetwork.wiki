@@ -42,6 +42,7 @@ Monday 20 to Wednesday 22 April 2020
 ## Searches 
 
 * [ ] CSW / Checks (Jose)
+* [x] CSW / results_with_summary drop, displayinfo drop
 * [x] ES / Index / Temporal coverage using date range type (see https://www.elastic.co/guide/en/elasticsearch/reference/current/range.html) (Francois)
 
 ![](https://user-images.githubusercontent.com/1701393/79743248-87392b00-8304-11ea-9e9a-567be8d36b20.png)
@@ -70,7 +71,6 @@ Monday 20 to Wednesday 22 April 2020
 ## If we have time ...
 
 * [ ] Cleaning & removal of deprecated stuffs (Jose & Francois)
-* [ ] CSW / results_with_summary drop, displayinfo drop
 * [ ] Hide INSPIRE Themes panel in home page if INSPIRE setting is disabled (https://github.com/geonetwork/core-geonetwork/blob/es/web-ui/src/main/resources/catalog/views/default/templates/home.html#L84) (Jose)
 * [ ] INSPIRE / Indexing / Turn if off if INSPIRE settings is off. see https://github.com/geonetwork/core-geonetwork/blob/es/schemas/iso19139/src/main/plugin/iso19139/index-fields/index.xsl#L378-L446
 
