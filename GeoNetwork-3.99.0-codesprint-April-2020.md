@@ -71,6 +71,7 @@ Monday 20 to Wednesday 22 April 2020
 
 ## If we have time ...
 
+* [ ] Add facet on datestamp
 * [ ] Search something, refresh = no results
 * [ ] Cleaning & removal of deprecated stuffs (Jose & Francois)
 * [ ] Hide INSPIRE Themes panel in home page if INSPIRE setting is disabled (https://github.com/geonetwork/core-geonetwork/blob/es/web-ui/src/main/resources/catalog/views/default/templates/home.html#L84) (Jose)
