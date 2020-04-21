@@ -41,7 +41,7 @@ Monday 20 to Wednesday 22 April 2020
 
 ## Searches 
 
-* [ ] CSW / Checks (Jose)
+* [x] CSW / Checks (Jose)
 * [x] CSW / results_with_summary drop, displayinfo drop
 * [x] ES / Index / Temporal coverage using date range type (see https://www.elastic.co/guide/en/elasticsearch/reference/current/range.html) (Francois)
 
@@ -61,10 +61,12 @@ Monday 20 to Wednesday 22 April 2020
 * [x] Batch editing facet and search
 * [x] Associated record / Fix multiple UUID search & fix dataset search
 * [x] Style / Search / Facet / Long value not truncated properly (eg. in contact) / relates to .text-ellipsis  (Arnaud) https://github.com/geonetwork/core-geonetwork/pull/4616
-* [ ] UI / Check configuration for facets (Arnaud)
-* [ ] Style / Search / Results / Button with long links not truncated (Arnaud)
-* [ ] UI / Check association - service/dataset/parent/source/... (Arnaud)
+* [x] UI / Check configuration for facets (Arnaud)
+* [x] Style / Search / Results / Button with long links not truncated (Arnaud)
+* [x] UI / Check association - service/dataset/parent/source/... (Arnaud)
 * [x] Prevent displaying the index not available panel while the page is loaded (Jose)
+* [x] Facet, search with nested aggregation (resourceType/format) is down (query is made only with the  codelist_hierarchyLevel_text param)
+
 
 ## Dashboards
 
@@ -73,9 +75,7 @@ Monday 20 to Wednesday 22 April 2020
 ## If we have time ...
 
 
-* [ ] Facet, search with nested aggregation (resourceType/format) is down (query is made only with the  codelist_hierarchyLevel_text param)
 * [ ] Add facet on datestamp
-* [ ] Search something, refresh = no results
 * [ ] Cleaning & removal of deprecated stuffs (Jose & Francois)
 * [ ] Hide INSPIRE Themes panel in home page if INSPIRE setting is disabled (https://github.com/geonetwork/core-geonetwork/blob/es/web-ui/src/main/resources/catalog/views/default/templates/home.html#L84) (Jose)
 * [ ] INSPIRE / Indexing / Turn if off if INSPIRE settings is off. see https://github.com/geonetwork/core-geonetwork/blob/es/schemas/iso19139/src/main/plugin/iso19139/index-fields/index.xsl#L378-L446
