@@ -42,14 +42,13 @@ Monday 20 to Wednesday 22 April 2020
 ## Searches 
 
 * [ ] CSW / Checks (Jose)
-* [ ] Search / Response / Remove op* (Jose)
 * [x] ES / Index / Temporal coverage using date range type (see https://www.elastic.co/guide/en/elasticsearch/reference/current/range.html) (Francois)
 
 ![](https://user-images.githubusercontent.com/1701393/79743248-87392b00-8304-11ea-9e9a-567be8d36b20.png)
 
 * [x] ES / suggestion / current filter apply (Francois)
 * [x] ES / sort / Most recent (to easily find latest created) (Francois)
-
+* [ ] Search / Response / Remove op* (Jose)
 
 ## Index
 
@@ -57,8 +56,10 @@ Monday 20 to Wednesday 22 April 2020
 
 ## UI
 
-* [ ] UI / Check configuration for facets (Arnaud)
+
+* [x] Batch editing facet and search
 * [x] Style / Search / Facet / Long value not truncated properly (eg. in contact) / relates to .text-ellipsis  (Arnaud) https://github.com/geonetwork/core-geonetwork/pull/4616
+* [ ] UI / Check configuration for facets (Arnaud)
 * [ ] Style / Search / Results / Button with long links not truncated (Arnaud)
 * [ ] UI / Check association - service/dataset/parent/source/... (Arnaud)
 
@@ -70,7 +71,6 @@ Monday 20 to Wednesday 22 April 2020
 
 * [ ] Cleaning & removal of deprecated stuffs (Jose & Francois)
 * [ ] CSW / results_with_summary drop, displayinfo drop
-* [ ] Batch editing facet and search
 * [ ] Hide INSPIRE Themes panel in home page if INSPIRE setting is disabled (https://github.com/geonetwork/core-geonetwork/blob/es/web-ui/src/main/resources/catalog/views/default/templates/home.html#L84) (Jose)
 * [ ] INSPIRE / Indexing / Turn if off if INSPIRE settings is off. see https://github.com/geonetwork/core-geonetwork/blob/es/schemas/iso19139/src/main/plugin/iso19139/index-fields/index.xsl#L378-L446
 
