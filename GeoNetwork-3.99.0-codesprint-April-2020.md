@@ -71,6 +71,9 @@ Monday 20 to Wednesday 22 April 2020
 
 ## If we have time ...
 
+
+* [ ] Facet, search with nested aggregation (resourceType/format) is down (query is made only with the  codelist_hierarchyLevel_text param)
+`{query_string: {query: "((codelist_hierarchyLevel_text:"Jeu de données"))"}}`
 * [ ] Add facet on datestamp
 * [ ] Search something, refresh = no results
 * [ ] Cleaning & removal of deprecated stuffs (Jose & Francois)
