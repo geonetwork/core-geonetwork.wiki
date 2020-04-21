@@ -49,7 +49,7 @@ Monday 20 to Wednesday 22 April 2020
 
 * [x] ES / suggestion / current filter apply (Francois)
 * [x] ES / sort / Most recent (to easily find latest created) (Francois)
-* [ ] Search / Response / Remove op* (Jose)
+* [x] Search / Response / Remove op* (Jose)
 
 ## Index
 
@@ -64,6 +64,7 @@ Monday 20 to Wednesday 22 April 2020
 * [ ] UI / Check configuration for facets (Arnaud)
 * [ ] Style / Search / Results / Button with long links not truncated (Arnaud)
 * [ ] UI / Check association - service/dataset/parent/source/... (Arnaud)
+* [x] Prevent displaying the index not available panel while the page is loaded (Jose)
 
 ## Dashboards
 
