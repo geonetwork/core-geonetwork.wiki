@@ -85,15 +85,26 @@ Monday 20 to Wednesday 22 April 2020
 
 ## Questions
 
-#### 1. Transifex / How to have resources for 2 versions?
+##### Index structure & facet translation?
+
+In GN3 we are using:
+* server side translations (eg. codelistTranslator, thesaurusTranslator)
+* client side translations
+
+With the move to ES, should we store translations and make aggregations on it? 
+* + this allows KB to make dashboard on real value and not key
+
+
+
+##### Transifex / How to have resources for 2 versions?
 
 See Juan info about API but no clue how to do this in the UI.
 
-#### 4. CFV to rename branch `es` to `3.99.x` ?
+##### CFV to rename branch `es` to `3.99.x` ?
 
 To be done on Wednesday for PSC approval.
 
-#### 5. Docker: how does the process to generate and publish images onto the docker official library work ?
+##### Docker: how does the process to generate and publish images onto the docker official library work ?
 GeoNetwork went some time ago through the [process](https://docs.docker.com/docker-hub/official_images/#creating-an-official-image) to be listed in Docker Hub official images.
 Once a new proposal was accepted, the author is responsible for keeping their images up-to-date and responding to user feedback. The Official Repositories team becomes responsible for publishing the images and documentation on Docker Hub. Updates to the Official Image follow the same pull request process, though with less review. The Official Images team ultimately acts as a gatekeeper for all changes, which helps mitigate the risk of quality and security issues from being introduced.
 
