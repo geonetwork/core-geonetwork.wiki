@@ -79,7 +79,7 @@ Monday 20 to Wednesday 22 April 2020
 * [ ] Overrides ? https://github.com/geonetwork/core-geonetwork/blob/es/web/src/main/webapp/WEB-INF/overrides/config-overrides.xsd
 * [ ] geonetwork.css & modalbox.css and all dependencies in xsl folder (ie. old UI) - some Jeeves service may still be used them?
 * [ ] Loc directory https://github.com/geonetwork/core-geonetwork/tree/es/web/src/main/webapp/loc/ara (remove images and xml/?.xml
-* [ ] Notification ? https://github.com/geonetwork/core-geonetwork/blob/es/web/src/main/webapp/WEB-INF/config/config-service-admin-notification.xml
+* [x] Notification ? https://github.com/geonetwork/core-geonetwork/blob/es/web/src/main/webapp/WEB-INF/config/config-service-admin-notification.xml
 * [x] LanguageDetector and https://github.com/geonetwork/core-geonetwork/tree/es/web/src/main/webapp/resources/language-profiles
 * [x] https://github.com/geonetwork/core-geonetwork/tree/es/web/src/main/webapp/images/*.png ?
 * [ ] https://github.com/geonetwork/core-geonetwork/tree/es/web/src/main/webapp/htmlCache/schematronscripts
