@@ -84,8 +84,15 @@ Monday 20 to Wednesday 22 April 2020
 
 * [ ] Documentation for installation (All)
 
+  * https://github.com/geonetwork/doc/blob/3.99.x/source/overview/change-log/version-3.99.0.rst
+  * https://github.com/geonetwork/doc/blob/3.99.x/source/maintainer-guide/installing/installing-from-war-file.rst
+
+
+
 ## Release
 
+* [ ] Change version to 3.99.x, db migration check, link to doc 
+* [ ] CVF
 * [ ] Release a GeoNetwork 3.99.0
 
 
