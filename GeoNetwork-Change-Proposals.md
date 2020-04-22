@@ -12,6 +12,8 @@ Proposals are developed on the [WIKI](../wiki) so others can get a better unders
 Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/wiki/PSC) approval before they can be accepted. 
 
 * [Future releases](#future-releases)
+* [3.99.0 Stable release](#a3.99.0release)
+* [3.10.0 Stable release](#a3.10.0release)
 * [3.4.0 Stable release](#a3.4.0release)
 * [3.2.0 Stable release](#a3.2.0release)
 * [3.0.0 Stable release](#a3.0.0release)
@@ -68,6 +70,54 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td>Landry Breuil</td>
 		<td>In Progress</td>
 	</tr>
+<tr>   
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Use-iso19110-in-GetFeatureinfo-response-visualisation">Use featurecatalog to improve featureinfo visualisation</a></td>
+		<td>2017-05-19</td>
+		<td>3.4.0</td>
+		<td>Paul van Genuchten, Jose Garcia</td>
+		<td>On going</td>
+	</tr>
+<tr>
+</table>
+
+<a name="a4.0.0release"/>
+
+## 4.0.0 release
+
+
+<a name="a3.99.0release"/>
+
+## 3.99.0 release
+
+<table>
+	<tr>
+		<th>Proposal</th>
+		<th>Date</th>
+		<th>Target version</th>
+		<th>Author(s)</th>
+		<th>Status</th>
+	</tr>
+	<tr>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/pull/2830">Elasticsearch migration</a></td>
+		<td>2016-05-23</td>
+		<td>3.99.0</td>
+		<td></td>
+		<td></td>
+	</tr>
+</table>
+
+
+<a name="a3.10.0release"/>
+
+## 3.10.0 release
+<table>
+	<tr>
+		<th>Proposal</th>
+		<th>Date</th>
+		<th>Target version</th>
+		<th>Author(s)</th>
+		<th>Status</th>
+	</tr>
         <tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Proposal-Save-Your-Search">Save your search</a></td>
 		<td>2015-08-27</td>
@@ -82,35 +132,6 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td>Arnaud De Groof, Francois Prunayre</td>
 		<td>In Progress</td>
 	</tr>
-</table>
-
-<a name="a4.0.0release"/>
-
-## 4.0.0 release
-
-
-<table>
-	<tr>
-		<th>Proposal</th>
-		<th>Date</th>
-		<th>Target version</th>
-		<th>Author(s)</th>
-		<th>Status</th>
-	</tr>
-	<tr>
-		<td><a href="">Index migration</a></td>
-		<td>2016-05-23</td>
-		<td>4.0.0</td>
-		<td></td>
-		<td></td>
-	</tr>
-        <tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Extractor-App-proposal">Extractor app </a></td>
-		<td>2016-12-05</td>
-		<td>3.4.0</td>
-		<td>Francois Prunayre, Arnaud de Groof, Vincent Bombaerts</td>
-		<td>On going</td>
-	</tr>
         <tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/userfeedback-proposal">Geospatial User Feedback</a></td>
 		<td>2017-05-15</td>
@@ -118,14 +139,6 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td>Paul van Genuchten, Jose Garcia</td>
 		<td>On going</td>
 	</tr>
-<tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Use-iso19110-in-GetFeatureinfo-response-visualisation">Use featurecatalog to improve featureinfo visualisation</a></td>
-		<td>2017-05-19</td>
-		<td>3.4.0</td>
-		<td>Paul van Genuchten, Jose Garcia</td>
-		<td>On going</td>
-	</tr>
-<tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Metadata-Draft">Metadata draft workflow</a></td>
 		<td>2015-12-02</td>
 		<td>3.4.0</td>
