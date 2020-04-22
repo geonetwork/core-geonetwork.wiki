@@ -80,7 +80,7 @@ Monday 20 to Wednesday 22 April 2020
 * [ ] geonetwork.css & modalbox.css and all dependencies in xsl folder (ie. old UI) - some Jeeves service may still be used them?
 * [ ] Notification ? https://github.com/geonetwork/core-geonetwork/blob/es/web/src/main/webapp/WEB-INF/config/config-service-admin-notification.xml
 * [ ] LanguageDetector and https://github.com/geonetwork/core-geonetwork/tree/es/web/src/main/webapp/resources/language-profiles
-* [ ] https://github.com/geonetwork/core-geonetwork/tree/es/web/src/main/webapp/loc/ara/images
+* [ ] Loc directory https://github.com/geonetwork/core-geonetwork/tree/es/web/src/main/webapp/loc/ara (remove images and xml/?.xml
 
 ## If we have time ...
 
