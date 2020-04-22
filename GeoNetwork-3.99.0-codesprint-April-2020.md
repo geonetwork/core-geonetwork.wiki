@@ -84,7 +84,7 @@ Monday 20 to Wednesday 22 April 2020
 * [x] https://github.com/geonetwork/core-geonetwork/tree/es/web/src/main/webapp/images/*.png ?
 * [x] https://github.com/geonetwork/core-geonetwork/tree/es/web/src/main/webapp/htmlCache/schematronscripts
 * [x] https://github.com/geonetwork/core-geonetwork/tree/es/web/src/main/webapp/conversion/iso19115-to-iso19139 same as https://github.com/geonetwork/core-geonetwork/tree/es/web/src/main/webapp/xsl/conversion/19115to19139 and not used? (looks only used by ArcSDE harvester)
-* [ ] Unused settings / Migration script
+* [x] Unused settings / Migration script
   * INSPIRE Search panel, language detection
 * [ ] API / move those spring service to the API https://github.com/geonetwork/core-geonetwork/tree/es/services/src/main/java/org/fao/geonet/guiservices/csw/customelementset
 * [ ] Run mvn dependency:analyze and fix the warning 
