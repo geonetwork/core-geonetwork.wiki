@@ -67,7 +67,6 @@ Monday 20 to Wednesday 22 April 2020
 * [x] Prevent displaying the index not available panel while the page is loaded (Jose)
 * [x] Facet, search with nested aggregation (resourceType/format) is down (query is made only with the  codelist_hierarchyLevel_text param)
 
-
 ## Dashboards
 
 * [ ] Dashboard / Restore and improve KB dashboards (Arnaud) - Create a space, Update export.json to new format https://github.com/geonetwork/core-geonetwork/blob/es/es/es-dashboards/data/export.json
@@ -78,7 +77,15 @@ Monday 20 to Wednesday 22 April 2020
 * [ ] Add facet on datestamp
 * [ ] Cleaning & removal of deprecated stuffs (Jose & Francois)
 * [x] Hide INSPIRE Themes panel in home page if INSPIRE setting is disabled (https://github.com/geonetwork/core-geonetwork/blob/es/web-ui/src/main/resources/catalog/views/default/templates/home.html#L84) (Jose)
-* [ ] INSPIRE / Indexing / Turn if off if INSPIRE settings is off. see https://github.com/geonetwork/core-geonetwork/blob/es/schemas/iso19139/src/main/plugin/iso19139/index-fields/index.xsl#L378-L446
+* [x] INSPIRE / Indexing / Turn if off if INSPIRE settings is off. see https://github.com/geonetwork/core-geonetwork/blob/es/schemas/iso19139/src/main/plugin/iso19139/index-fields/index.xsl#L378-L446
+* [ ] Resource type facet (at least) show duplicated entries for some values, like:
+
+```
+Service(8)
+Service(2)
+```
+
+Selecting the first one doesn't return results, while the second one returns 10 results. Seem an issue of the value indexed (the text value of the codelist). Proposal to index the text value, but using the `codelistValue` to extract the translation from `codelist.xml` file, so the indexed value is unified.
 
 ## Doc
 
