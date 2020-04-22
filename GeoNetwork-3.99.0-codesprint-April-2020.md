@@ -138,7 +138,7 @@ See Juan info about API but no clue how to do this in the UI.
 
 ##### CFV to rename branch `es` to `3.99.x` ?
 
-To be done on Wednesday for PSC approval.
+To be done this week for PSC approval.
 
 ##### Docker: how does the process to generate and publish images onto the docker official library work ?
 GeoNetwork went some time ago through the [process](https://docs.docker.com/docker-hub/official_images/#creating-an-official-image) to be listed in Docker Hub official images.
@@ -155,12 +155,7 @@ About new release:
 
 ## Roadmap
 
-
-* Level 3 ...
-* Harvester / ArcSDE / Set thumbnail using FileStore (Jeeves service removed)
-* Search / Statistics (index.search.slowlog?)
-* Multilingual support
-
+https://github.com/geonetwork/doc/blob/3.99.x/source/overview/change-log/version-3.99.0.rst#what-is-next
 
 # Funding
 
