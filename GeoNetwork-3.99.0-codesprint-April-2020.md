@@ -84,6 +84,8 @@ Monday 20 to Wednesday 22 April 2020
 * [ ] https://github.com/geonetwork/core-geonetwork/tree/es/web/src/main/webapp/images/*.png ?
 * [ ] https://github.com/geonetwork/core-geonetwork/tree/es/web/src/main/webapp/htmlCache/schematronscripts
 * [ ] https://github.com/geonetwork/core-geonetwork/tree/es/web/src/main/webapp/conversion/iso19115-to-iso19139 same as https://github.com/geonetwork/core-geonetwork/tree/es/web/src/main/webapp/xsl/conversion/19115to19139 and not used? (looks only used by ArcSDE harvester)
+* [ ] Unused settings: 
+  * [ ] INSPIRE Search panel
 
 ## If we have time ...
 
