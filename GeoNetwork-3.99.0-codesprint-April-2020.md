@@ -82,7 +82,7 @@ Monday 20 to Wednesday 22 April 2020
 * [x] Notification ? https://github.com/geonetwork/core-geonetwork/blob/es/web/src/main/webapp/WEB-INF/config/config-service-admin-notification.xml
 * [x] LanguageDetector and https://github.com/geonetwork/core-geonetwork/tree/es/web/src/main/webapp/resources/language-profiles
 * [x] https://github.com/geonetwork/core-geonetwork/tree/es/web/src/main/webapp/images/*.png ?
-* [ ] https://github.com/geonetwork/core-geonetwork/tree/es/web/src/main/webapp/htmlCache/schematronscripts
+* [x] https://github.com/geonetwork/core-geonetwork/tree/es/web/src/main/webapp/htmlCache/schematronscripts
 * [ ] https://github.com/geonetwork/core-geonetwork/tree/es/web/src/main/webapp/conversion/iso19115-to-iso19139 same as https://github.com/geonetwork/core-geonetwork/tree/es/web/src/main/webapp/xsl/conversion/19115to19139 and not used? (looks only used by ArcSDE harvester)
 * [ ] Unused settings / Migration script
   * INSPIRE Search panel, language detection
