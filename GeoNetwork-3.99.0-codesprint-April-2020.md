@@ -76,9 +76,9 @@ Monday 20 to Wednesday 22 April 2020
 ## Cleaning & removal of deprecated stuffs
 
 
-* [ ] Overrides ? https://github.com/geonetwork/core-geonetwork/blob/es/web/src/main/webapp/WEB-INF/overrides/config-overrides.xsd
-* [ ] geonetwork.css & modalbox.css and all dependencies in xsl folder (ie. old UI) - some Jeeves service may still be used them?
-* [ ] Loc directory https://github.com/geonetwork/core-geonetwork/tree/es/web/src/main/webapp/loc/ara (remove images and xml/?.xml
+* [x] Overrides ? https://github.com/geonetwork/core-geonetwork/blob/es/web/src/main/webapp/WEB-INF/overrides/config-overrides.xsd
+* [x] geonetwork.css & modalbox.css and all dependencies in xsl folder (ie. old UI) - some Jeeves service may still be used them?
+* [x] Loc directory https://github.com/geonetwork/core-geonetwork/tree/es/web/src/main/webapp/loc/ara (remove images and xml/?.xml
 * [x] Notification ? https://github.com/geonetwork/core-geonetwork/blob/es/web/src/main/webapp/WEB-INF/config/config-service-admin-notification.xml
 * [x] LanguageDetector and https://github.com/geonetwork/core-geonetwork/tree/es/web/src/main/webapp/resources/language-profiles
 * [x] https://github.com/geonetwork/core-geonetwork/tree/es/web/src/main/webapp/images/*.png ?
@@ -86,13 +86,13 @@ Monday 20 to Wednesday 22 April 2020
 * [x] https://github.com/geonetwork/core-geonetwork/tree/es/web/src/main/webapp/conversion/iso19115-to-iso19139 same as https://github.com/geonetwork/core-geonetwork/tree/es/web/src/main/webapp/xsl/conversion/19115to19139 and not used? (looks only used by ArcSDE harvester)
 * [x] Unused settings / Migration script
   * INSPIRE Search panel, language detection
-* [ ] API / move those spring service to the API https://github.com/geonetwork/core-geonetwork/tree/es/services/src/main/java/org/fao/geonet/guiservices/csw/customelementset
-* [ ] Run mvn dependency:analyze and fix the warning 
+
 
 ## If we have time ...
 
 
-* [ ] Hide RDF export (not available yet)
+* [ ] API / move those spring service to the API https://github.com/geonetwork/core-geonetwork/tree/es/services/src/main/java/org/fao/geonet/guiservices/csw/customelementset
+* [ ] Run mvn dependency:analyze and fix the warning 
 * [ ] Add facet on datestamp
 * [ ] Resource type facet (at least) show duplicated entries for some values, like:
 
@@ -105,7 +105,7 @@ Selecting the first one doesn't return results, while the second one returns 10 
 
 ## Doc
 
-* [ ] Documentation for installation (All)
+* [x] Documentation for installation (All)
 
   * https://github.com/geonetwork/doc/blob/3.99.x/source/overview/change-log/version-3.99.0.rst
   * https://github.com/geonetwork/doc/blob/3.99.x/source/maintainer-guide/installing/installing-from-war-file.rst
