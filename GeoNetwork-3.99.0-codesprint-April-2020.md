@@ -82,6 +82,8 @@ Monday 20 to Wednesday 22 April 2020
 * [ ] LanguageDetector and https://github.com/geonetwork/core-geonetwork/tree/es/web/src/main/webapp/resources/language-profiles
 * [ ] Loc directory https://github.com/geonetwork/core-geonetwork/tree/es/web/src/main/webapp/loc/ara (remove images and xml/?.xml
 * [ ] https://github.com/geonetwork/core-geonetwork/tree/es/web/src/main/webapp/images/*.png ?
+* [ ] https://github.com/geonetwork/core-geonetwork/tree/es/web/src/main/webapp/htmlCache/schematronscripts
+
 
 ## If we have time ...
 
