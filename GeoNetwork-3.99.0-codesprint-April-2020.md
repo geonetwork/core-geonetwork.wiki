@@ -77,7 +77,7 @@ Monday 20 to Wednesday 22 April 2020
 
 
 * [ ] Overrides ? https://github.com/geonetwork/core-geonetwork/blob/es/web/src/main/webapp/WEB-INF/overrides/config-overrides.xsd
-* [ ] geonetwork.css & modalbox.css
+* [ ] geonetwork.css & modalbox.css and all dependencies in xsl folder (ie. old UI) - some Jeeves service may still be used them?
 * [ ] 
 
 
