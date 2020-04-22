@@ -83,7 +83,7 @@ Monday 20 to Wednesday 22 April 2020
 * [ ] Loc directory https://github.com/geonetwork/core-geonetwork/tree/es/web/src/main/webapp/loc/ara (remove images and xml/?.xml
 * [ ] https://github.com/geonetwork/core-geonetwork/tree/es/web/src/main/webapp/images/*.png ?
 * [ ] https://github.com/geonetwork/core-geonetwork/tree/es/web/src/main/webapp/htmlCache/schematronscripts
-
+* [ ] https://github.com/geonetwork/core-geonetwork/tree/es/web/src/main/webapp/conversion/iso19115-to-iso19139
 
 ## If we have time ...
 
