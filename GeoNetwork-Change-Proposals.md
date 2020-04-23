@@ -43,13 +43,21 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<th>Status</th>
 	</tr>
 	<tr>
+		<td><a href="
+https://github.com/geonetwork/core-geonetwork/wiki/Host-Geonetwork-artifacts-on-repo.osgeo.org-(Nexus-Artifactory-Repo)">Artifacts</a></td>
+		<td>2020-04-21</td>
+		<td>future</td>
+		<td>Marco Lechner</td>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/issues/4618">waiting for PSC voting</a></td>
+	</tr>
+	<tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/community-module">Community module</a></td>
 		<td>2014-06-23</td>
 		<td>future</td>
 		<td>Paul van Genuchten</td>
 		<td></td>
 	</tr>
-<tr>
+	<tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/proposal-notification-module">Notification module</a></td>
 		<td>2017-06-30</td>
 		<td>future</td>
