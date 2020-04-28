@@ -12,7 +12,7 @@ Proposals are developed on the [WIKI](../wiki) so others can get a better unders
 Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/wiki/PSC) approval before they can be accepted. 
 
 * [Future releases](#future-releases)
-* [3.99.0 Stable release](#a3.99.0release)
+* [4.0.0.alpha-1 Stable release](#a4.0.0.alpha-1release)
 * [3.10.0 Stable release](#a3.10.0release)
 * [3.4.0 Stable release](#a3.4.0release)
 * [3.2.0 Stable release](#a3.2.0release)
@@ -108,7 +108,7 @@ https://github.com/geonetwork/core-geonetwork/wiki/Host-Geonetwork-artifacts-on-
 	<tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/pull/2830">Elasticsearch migration</a></td>
 		<td>2016-05-23</td>
-		<td>3.99.0</td>
+		<td>4.0.0.alpha-1</td>
 		<td></td>
 		<td>Motion passed</td>
 	</tr>
