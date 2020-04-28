@@ -93,9 +93,9 @@ https://github.com/geonetwork/core-geonetwork/wiki/Host-Geonetwork-artifacts-on-
 ## 4.0.0 release
 
 
-<a name="a3.99.0release"/>
+<a name="a4.0.0.alpha-1release"/>
 
-## 3.99.0 release
+## 4.0.0.alpha-1 release
 
 <table>
 	<tr>
@@ -110,7 +110,7 @@ https://github.com/geonetwork/core-geonetwork/wiki/Host-Geonetwork-artifacts-on-
 		<td>2016-05-23</td>
 		<td>3.99.0</td>
 		<td></td>
-		<td></td>
+		<td>Motion passed</td>
 	</tr>
 </table>
 
