@@ -4,20 +4,22 @@
       <td>Contacts</td><td>Marco Lechner, German Federal Office for Radiation Protection, Germany</td>
   </tr>
   <tr>
-      <td>Status</td><td>NEW</td>
-      <td>Release</td><td>Future Releases</td>
+      <td>Status</td><td>Approved</td>
+      <td>Release</td><td>All active</td>
   </tr>
   <tr>
-      <td>Ticket #</td><td>coming soon</td>
+      <td>Ticket #</td><td colspan="3"> <a href="https://github.com/geonetwork/core-geonetwork/issues/4618"> 4618</a> </td>
   </tr>
   <tr>
-      <td>Funding</td><td colspan="3">small</td>
+      <td>Funding</td><td colspan="3">GeoCat / OSGeo SAC</td>
   </tr>
 </table>
 
 # Overview
 
-The Buildstack of Geonetwork Releases should be extended to publish Geonetwork Artifacts in a maven Repo hosted by OSGeo (https://repo.osgeo.org/). Hosting the Geonetwork artifacts on a publicly available Server makes it possible to build the jar-Files of own Metadata-Schemas (like those on Metadata101 - https://github.com/metadata101) without having to build whole Geonetwork locally. Theis may increase acceptance of custom inherited Schemas and make Geonetwork more flexible.
+The Buildstack of GeoNetwork Releases should be extended to publish Geonetwork Artifacts in a maven Repo hosted by OSGeo (https://repo.osgeo.org/).
+
+Hosting the GeoNetwork artifacts on a publicly available Server makes it possible to build the jar-Files of own Metadata-Schemas (like those on Metadata101 - https://github.com/metadata101) without having to build whole Geonetwork locally. This may increase acceptance of custom inherited Schemas and make Geonetwork more flexible.
 
 # Technical Details:
 
