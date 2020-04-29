@@ -47,8 +47,8 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 https://github.com/geonetwork/core-geonetwork/wiki/Host-Geonetwork-artifacts-on-repo.osgeo.org-(Nexus-Artifactory-Repo)">Artifacts</a></td>
 		<td>2020-04-21</td>
 		<td>All active versions</td>
-		<td>Marco Lechner</td>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/issues/4618">waiting for PSC voting</a></td>
+		<td>Marco Lechner, Jody Garnett</td>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/issues/4618">In progress</a></td>
 	</tr>
 	<tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/community-module">Community module</a></td>
