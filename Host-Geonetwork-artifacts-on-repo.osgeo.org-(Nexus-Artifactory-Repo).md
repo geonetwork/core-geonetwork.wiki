@@ -83,10 +83,13 @@ References:
 * Module: modules and schemas
 
 # Voting History
- * Vote Proposed: 2020-04-20
+
+  * Vote Proposed: 2020-04-20
+
+# Participants
+
   * Francois +1
   * Jose +1
   * Jo +1
 
-# Participants
- * All
+# Passed: 2020-04-27
