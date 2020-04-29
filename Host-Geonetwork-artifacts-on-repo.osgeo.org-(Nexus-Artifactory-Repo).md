@@ -1,7 +1,7 @@
 <table>
   <tr>
       <td>Date</td><td>2020-04-20</td>
-      <td>Contacts</td><td>Marco Lechner, German Federal Office for Radiation Protection, Germany</td>
+      <td>Contacts</td><td>Marco Lechner, German Federal Office for Radiation Protection, Germany<br/>Jody Garnett, GeoCat</td>
   </tr>
   <tr>
       <td>Status</td><td>Approved</td>
