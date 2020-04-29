@@ -78,14 +78,15 @@ References:
 * [SAC:Repo](https://wiki.osgeo.org/wiki/SAC:Repo) (OSGeo Wiki)
 * [#2443 geonetwork maven repository](https://trac.osgeo.org/osgeo/ticket/2443) (OSGeo Trac)request)
 
-# Proposal Type:
+# Proposal Type: build
 * Type: Idea
-* Module: schemas
+* Module: modules and schemas
 
 # Voting History
- * Vote Proposed: TBA
-  *
-  *
+ * Vote Proposed: 2020-04-20
+  * Francois +1
+  * Jose +1
+  * Jo +1
 
 # Participants
  * All
