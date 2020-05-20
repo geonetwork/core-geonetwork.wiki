@@ -78,7 +78,7 @@ Repositories change to:
 </repositories>
 ```
 
-Distribution management section added::
+Distribution management section added:
 
 ```xml
   <distributionManagement>
