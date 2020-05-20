@@ -99,8 +99,10 @@ References:
 
 * [SAC:Repo](https://wiki.osgeo.org/wiki/SAC:Repo) (OSGeo Wiki)
 * [#2443 geonetwork maven repository](https://trac.osgeo.org/osgeo/ticket/2443) (OSGeo Trac)request)
+# https://github.com/geonetwork/core-geonetwork/pull/4700
 
 # Proposal Type: build
+
 * Type: Idea
 * Module: modules and schemas
 
@@ -116,4 +118,3 @@ References:
 
 # Passed: 2020-04-27
 
-# https://github.com/geonetwork/core-geonetwork/pull/4700
