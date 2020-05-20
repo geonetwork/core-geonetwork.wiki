@@ -28,11 +28,15 @@ Add deployment of artifacts on Release builds to publish them on repo.osgeo.org:
 * OSGeo would provide project specific deployment of artifacts geonetwork-releases and geonetwork-snapshots
 * This replaces core-maven-repo https://raw.githubusercontent.com/geonetwork/core-maven-repo/master
 * Cache The Seasar Foundation Maven2 Repository http://maven.seasar.org/maven2 used by geonetwork build, or we can deploy these third-party dependencies to our geonetwork-releases repository
-* Cache Developer k-int repository http://maven.k-int.com/content/repositories/releases/ used by geonetwork build, or we can deploy these third-party dependencies to our geonetwork-releases repository
+* Cache Developer k-int repository http://maven.k-int.com/content/repositories/releases/ used by geonetwork build, or we can deploy these third-party dependencies to our geonetwork-releases repository.
 * Cache mapfish-print https://packages.georchestra.org/artifactory/mapfish-print used by geonetwork build, or we can deploy these third-party dependencies to our geonetwork-releases repository
 * Downstream projects use osgeo-release and osgeo-snapshot group repos for increased build times (as only a single repository is checked)
 
 Making these changes will result in a significant reduction in geonetwork build time and allow downstream application, distributions, and docker images to be composed using maven dependencies.
+
+Many of the above "one off" dependencies are used to get a single dependency:
+
+* `marc4j/marc4j` 2.3.1 is obtained from k-int repository. The project is now on [github](https://github.com/marc4j/marc4j) and distributed on central as `org.marc4j/marc4j 2.7.1`
 
 Repositories changes to:
 
