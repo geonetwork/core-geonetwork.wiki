@@ -51,8 +51,7 @@ Many of the above "one off" dependencies are used to get a single dependency:
   
   * `globus:cog-jglobus:jar:1.2-060802`
   * `xml-resolver:xml-resolver-patched:jar:1.2.1`
-
-Update: Because of the above blocker I have setup `geonetwork-cache` as a temporary measure.
+  * Update: Because of the above blocker I have setup `geonetwork-cache` as a temporary measure.
 
 # pom.xml
 
