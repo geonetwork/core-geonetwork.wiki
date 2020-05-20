@@ -21,7 +21,7 @@ The Buildstack of GeoNetwork Releases should be extended to publish Geonetwork A
 
 Hosting the GeoNetwork artifacts on a publicly available Server makes it possible to build the jar-Files of own Metadata-Schemas (like those on Metadata101 - https://github.com/metadata101) without having to build whole Geonetwork locally. This may increase acceptance of custom inherited Schemas and make Geonetwork more flexible.
 
-# Technical Details
+# Repositories
 
 Add deployment of artifacts on Release builds to publish them on repo.osgeo.org:
 
@@ -34,8 +34,7 @@ Add deployment of artifacts on Release builds to publish them on repo.osgeo.org:
 
 Making these changes will result in a significant reduction in geonetwork build time and allow downstream application, distributions, and docker images to be composed using maven dependencies.
 
-
-# Third-party dependencies
+# Handling of Third-party dependencies
 
 The repository `geonetwork/core-maven-repo` dependencies need to be migrated to `geonetwork-releases`.
 
@@ -53,7 +52,11 @@ Many of the above "one off" dependencies are used to get a single dependency:
   * `globus:cog-jglobus:jar:1.2-060802`
   * `xml-resolver:xml-resolver-patched:jar:1.2.1`
 
-Repositories changes to:
+Update: Because of the above blocker I have setup `geonetwork-cache` as a temporary measure.
+
+# pom.xml
+
+Repositories change to:
 
 ```xml
 <repositories>
@@ -112,3 +115,5 @@ References:
   * Jo +1
 
 # Passed: 2020-04-27
+
+# https://github.com/geonetwork/core-geonetwork/pull/4700
