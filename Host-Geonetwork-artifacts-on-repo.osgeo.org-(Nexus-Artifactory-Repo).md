@@ -38,6 +38,7 @@ Many of the above "one off" dependencies are used to get a single dependency:
 
 * `marc4j/marc4j:2.3.1` is obtained from k-int repository. The project is now on  central as `org.marc4j/marc4j 2.7.1`onward (see [github](https://github.com/marc4j/marc4j))
 * `net.arnx.jsonic/jsonic:1.2.0` is obtained from seasar repository. The project is now on central as of `net.arnx.jsonic/jsonic:1.2.7` onward.
+* `org.mapfish.print/print-lib:2.1.6` only available from mapfish repo
 
 Repositories changes to:
 
