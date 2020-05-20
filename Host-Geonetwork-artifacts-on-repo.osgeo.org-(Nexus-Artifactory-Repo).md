@@ -21,7 +21,7 @@ The Buildstack of GeoNetwork Releases should be extended to publish Geonetwork A
 
 Hosting the GeoNetwork artifacts on a publicly available Server makes it possible to build the jar-Files of own Metadata-Schemas (like those on Metadata101 - https://github.com/metadata101) without having to build whole Geonetwork locally. This may increase acceptance of custom inherited Schemas and make Geonetwork more flexible.
 
-# Technical Details:
+# Technical Details
 
 Add deployment of artifacts on Release builds to publish them on repo.osgeo.org:
 
@@ -34,6 +34,11 @@ Add deployment of artifacts on Release builds to publish them on repo.osgeo.org:
 
 Making these changes will result in a significant reduction in geonetwork build time and allow downstream application, distributions, and docker images to be composed using maven dependencies.
 
+
+# Third-party dependencies
+
+The repository `geonetwork/core-maven-repo` dependencies need to be migrated to `geonetwork-releases`.
+
 Many of the above "one off" dependencies are used to get a single dependency:
 
 * `marc4j/marc4j:2.3.1` is obtained from k-int repository. The project is now on  central as `org.marc4j/marc4j 2.7.1`onward (see [github](https://github.com/marc4j/marc4j))
@@ -43,7 +48,7 @@ Many of the above "one off" dependencies are used to get a single dependency:
   * `org.mapfish.print/print-lib:2.1.6` only available from mapfish repo
   * `net.sf.saxon:saxon:jar:9.1.0.8b-patch` available on core-maven-repo, open source "home edition" available on central (see [search results](https://mvnrepository.com/artifact/net.sf.saxon/Saxon-HE) ).
 
-* Third-party dependencies that refuse to upload:
+* Blocker: Third-party dependencies from `geonetwork/core-maven-repo` that refuse to upload:
   
   * `globus:cog-jglobus:jar:1.2-060802`
   * `xml-resolver:xml-resolver-patched:jar:1.2.1`
