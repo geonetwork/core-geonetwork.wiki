@@ -98,8 +98,8 @@ Distribution management section added:
 References:
 
 * [SAC:Repo](https://wiki.osgeo.org/wiki/SAC:Repo) (OSGeo Wiki)
-* [#2443 geonetwork maven repository](https://trac.osgeo.org/osgeo/ticket/2443) (OSGeo Trac)request)
-# https://github.com/geonetwork/core-geonetwork/pull/4700
+* [#2443 geonetwork maven repository](https://trac.osgeo.org/osgeo/ticket/2443) (OSGeo Trac)
+* https://github.com/geonetwork/core-geonetwork/pull/4700
 
 # Proposal Type: build
 
