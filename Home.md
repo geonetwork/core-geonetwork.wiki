@@ -16,7 +16,7 @@ Welcome to the core-geonetwork wiki!
 
 ## Coming events 
 
-* [[GeoNetwork client app building blocks codesprint 1 & 2 June 2020]]
+* [[GeoNetwork client app building blocks codesprint 1st and 2nd June 2020]]
 * [[GeoNetwork online user meeting 23 June 2020]]
 
 
