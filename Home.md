@@ -18,11 +18,11 @@ Welcome to the core-geonetwork wiki!
 
 * [[GeoNetwork client app building blocks codesprint 1 & 2 June 2020]]
 * [[GeoNetwork online user meeting 23 June 2020]]
-* [Bolsena 2020](https://www.osgeo.org/events/bolsena-codesprint-2020/)
 
 
 ## Past events 
 
+* [Bolsena 2020](https://www.osgeo.org/events/bolsena-codesprint-2020/) - Cancelled
 * [[GeoNetwork 3.99.0 codesprint April 2020]]
 * [[Openlayers migration codesprint December 2019]]
 * [[Documentation codesprint November 2019]]
