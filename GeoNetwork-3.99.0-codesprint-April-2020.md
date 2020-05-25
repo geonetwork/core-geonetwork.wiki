@@ -155,7 +155,7 @@ About new release:
 
 ## Roadmap
 
-https://github.com/geonetwork/doc/blob/3.99.x/source/overview/change-log/version-3.99.0.rst#what-is-next
+https://github.com/geonetwork/doc/blob/4.0.x/source/overview/change-log/version-4.0.0-alpha.1.rst#whats-new
 
 # Funding
 
