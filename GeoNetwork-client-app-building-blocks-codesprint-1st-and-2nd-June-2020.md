@@ -50,3 +50,6 @@ Define the base rules of a new client application for GeoNetwork. Choose librari
 
 * Performances
 * Embedable
+
+
+Results will be presented during [[GeoNetwork online user meeting 23 June 2020]]
