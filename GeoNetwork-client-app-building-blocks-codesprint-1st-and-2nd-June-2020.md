@@ -55,5 +55,7 @@ Define the base rules of a new client application for GeoNetwork. Choose librari
 * Performances
 * Embedable
 
+## Outputs
 
-Results will be presented during [[GeoNetwork online user meeting 23 June 2020]]
+* Discussion https://sourceforge.net/p/geonetwork/mailman/message/37021872/
+* Results will be presented during [[GeoNetwork online user meeting 23 June 2020]]
