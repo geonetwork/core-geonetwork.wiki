@@ -19,11 +19,14 @@ Address:
 
 # Agenda
 
-Describes the building blocks of a new GeoNetwork client app.
+* Monday morning / Brainstorming based on concerns & recommendations from everyone. First draft guideline document (Florent, Olivier, Francois)
+* Monday afternoon / Online meeting to present the options (All who are available)
+* Tuesday / Write a first guideline & project basis setup 
 
 ## Sprint goals
 
-Define the base rules of a new client application for GeoNetwork. Choose libraries and start setting up the project.
+Define possible base rules for a new client application for GeoNetwork. 
+Choose libraries and start setting up the project to be able to make prototype and show new possibilities required in some projects.
 
 ## Why a new app?
 
@@ -34,19 +37,25 @@ Define the base rules of a new client application for GeoNetwork. Choose librari
 
 
 ## Issues in current app?
-* Quite some years on overlaying features over features - all can be simplified
-* Nobody is using JSLint … probably because not mandatory or lazy devs ;)
-   * Reminder: all devs are lazy by definition
-* WRO4J works but is effectively a completely custom, hand-made bundler which is hard to maintain (written in Java for frontend devs…), based on old assumptions, and has such a large role in the build that it is almost impossible to get rid of
-* Define UI design templates, so pages look as unified as possible across the application.
-* 2 notification systems
-* No component testing
-* No strict encapsulation of components (either scopes or styles), scopes are shared between many components eg. the search directive => this also means components are not really reusable outside of the standard UI
-* No type checking
-* Using Jquery and Bootstrap means putting the app in a shadow dom is not feasible
-* No centralized state management
-* Improve the current asynchronous code to retrieve the information from the catalog that is needed in the UI.
-* UI configuration - how much config options? Good defaults? Merge a custom one with the defaults
+
+* Technical debt
+  * Quite some years on overlaying features over features - all can be simplified
+* Code style
+  * Nobody is using JSLint … probably because not mandatory or lazy devs ;)
+  * WRO4J works but is effectively a completely custom, hand-made bundler which is hard to maintain (written in Java for frontend devs…), based on old assumptions, and has such a large role in the build that it is almost impossible to get rid of
+  * No type checking
+  * No centralized state management
+  * No strict encapsulation of components (either scopes or styles), scopes are shared between many components eg. the search directive => this also means components are not really reusable outside of the standard UI
+* UI
+  * Define UI design templates, so pages look as unified as possible across the application.
+  * Accessibility can be better
+  * UI configuration - how much config options? Good defaults? Merge a custom one with the defaults
+  * 2 notification systems
+* Limitations
+  * Using Jquery and Bootstrap means putting the app in a shadow dom is not feasible
+  * Improve the current asynchronous code to retrieve the information from the catalog that is needed in the UI.
+* Testing
+  * No component testing
 * …
 
 
@@ -57,5 +66,6 @@ Define the base rules of a new client application for GeoNetwork. Choose librari
 
 ## Outputs
 
+* Base project for building prototypes
 * Discussion https://sourceforge.net/p/geonetwork/mailman/message/37021872/
 * Results will be presented during [[GeoNetwork online user meeting 23 June 2020]]
