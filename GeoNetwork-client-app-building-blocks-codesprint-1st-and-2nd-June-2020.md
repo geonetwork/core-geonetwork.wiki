@@ -60,7 +60,7 @@ Choose libraries and start setting up the project to be able to make prototype a
   * Sometimes you can init app with the location URL (eg. search - most of the time, not in batch edit), sometimes not (point to a category page in the admin or an harvester). 
 * Limitations
   * Using Jquery and Bootstrap means putting the app in a shadow dom is not feasible
-  * Improve the current asynchronous code to retrieve the information from the catalog that is needed in the UI.
+  * Improve the current asynchronous code to retrieve the information from the catalog that is needed in the UI. Cancel pending search when clicking multiple times on search button.
 * Testing
   * No component testing
 * …
