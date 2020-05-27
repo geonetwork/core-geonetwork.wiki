@@ -9,6 +9,7 @@ Address:
 * Florent
 * Olivier
 * Francois
+* Arnaud
 * ?
 
 # Sponsors
