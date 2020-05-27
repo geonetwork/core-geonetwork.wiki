@@ -46,6 +46,12 @@ Choose libraries and start setting up the project to be able to make prototype a
   * No type checking
   * No centralized state management
   * No strict encapsulation of components (either scopes or styles), scopes are shared between many components eg. the search directive => this also means components are not really reusable outside of the standard UI
+* CSS
+  * the large size of all the CSS continued 
+  * overruling of styles
+  * HTML I want to change is outside of the view directory and therefore unreachable
+  * sometimes the guidelines of the UI framework (Bootstrap) are interpreted loosely 
+  * ‘difficult' HTML for the Editor
 * UI
   * Define UI design templates, so pages look as unified as possible across the application.
   * Accessibility can be better
