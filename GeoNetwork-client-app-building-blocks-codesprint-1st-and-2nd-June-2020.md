@@ -20,7 +20,7 @@ Address:
 # Agenda
 
 * Monday morning / Brainstorming based on concerns & recommendations from everyone. First draft guideline document (Florent, Olivier, Francois)
-* Monday afternoon / Online meeting to present the options (All who are available)
+* Tuesday / 9h30 CET / Online meeting to present the options (All who are available - Michel, Paul, Olivier, Florent, Francois, ?)
 * Tuesday / Write a first guideline & project basis setup 
 
 ## Sprint goals
