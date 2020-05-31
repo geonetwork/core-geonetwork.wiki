@@ -53,6 +53,7 @@ Choose libraries and start setting up the project to be able to make prototype a
   * sometimes the guidelines of the UI framework (Bootstrap) are interpreted loosely 
   * ‘difficult' HTML for the Editor
 * UI
+  * Disable client app module when services are down or unavailable? Eg if one day we have an harvesting machine, we have to have a client app for this app and be able to load it when needed, check service availability and enable it if running.
   * Define UI design templates, so pages look as unified as possible across the application.
   * Accessibility can be better
   * UI configuration - how much config options? Good defaults? Merge a custom one with the defaults
