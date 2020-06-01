@@ -62,6 +62,8 @@ Choose libraries and start setting up the project to be able to make prototype a
 * Limitations
   * Using Jquery and Bootstrap means putting the app in a shadow dom is not feasible
   * Improve the current asynchronous code to retrieve the information from the catalog that is needed in the UI. Cancel pending search when clicking multiple times on search button.
+* Design
+  * Bootstrap app / Sometimes debug mode and prod does not behave the same. Load UI config & user info first, then bootstrap app components ... 
 * Testing
   * No component testing
 * …
