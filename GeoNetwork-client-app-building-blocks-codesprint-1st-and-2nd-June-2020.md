@@ -73,6 +73,7 @@ Choose libraries and start setting up the project to be able to make prototype a
 
 * Performances
 * Embeddable
+* [Search engine crawling SPA's](https://codelabs.developers.google.com/codelabs/making-a-single-page-app-search-friendly/#0)
 
 ## Current drawbacks & proposals for the next
 
