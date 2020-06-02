@@ -110,7 +110,7 @@ Choose libraries and start setting up the project to be able to make prototype a
 * Typescript
 * Style with CSS
 * Angular https://angular.io/
-* Bootstrap https://getbootstrap.com/
+* Bootstrap https://getbootstrap.com/ (no JQuery)
 * Storybook to demo components https://storybook.js.org/
 * Prettier for linting https://prettier.io/
 * Jest for testing
