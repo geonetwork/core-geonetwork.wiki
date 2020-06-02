@@ -66,14 +66,14 @@ Choose libraries and start setting up the project to be able to make prototype a
   * Bootstrap app / Sometimes debug mode and prod does not behave the same. Load UI config & user info first, then bootstrap app components ... 
 * Testing
   * No component testing
-* …
+* catalog can not be indexed by search engine as [SingelPageApplication](https://www.searchenginejournal.com/angular-seo-guide/303849/). Google has a tool to [optimise SPA crawling](https://codelabs.developers.google.com/codelabs/making-a-single-page-app-search-friendly/#0)  
 
 
 ## New client app challenges?
 
 * Performances
 * Embeddable
-* [Search engine crawling SPA's](https://codelabs.developers.google.com/codelabs/making-a-single-page-app-search-friendly/#0)
+
 
 ## Current drawbacks & proposals for the next
 
