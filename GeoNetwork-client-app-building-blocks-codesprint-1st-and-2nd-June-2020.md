@@ -72,7 +72,38 @@ Choose libraries and start setting up the project to be able to make prototype a
 ## New client app challenges?
 
 * Performances
-* Embedable
+* Embeddable
+
+## Current drawbacks & proposals for the next
+
+* Build
+  * Codestyle & linting > prettier + CI for UI (PR blocked if not valid (lint + format))
+  * Wro4j > abandoned, modern frontend architecture (nodejs, webpack or other, bundlers, tasks ..)
+  * Dependency Google closure > abandoned, ES6 modules
+  * Type checking > typescript
+  * Debug and prod different: managed by bundler and source map
+  * Test: test are mandatory on ui changes, check test coverage
+* JS
+  * State management > Very likely to use something like Redux, for core data (not UI for instance)
+  * Component encapsulation > should disappear with modern component framework (ex Angular OnPush Change Detection Strategy)
+  * Shadow DOM & jquery > remove jquery
+  * Disable client app module when services > lazy loading, good code splitting, state, service healthcheck
+  * Improve the current asynchronous: use observable (rxjs) eg. to cancel pending requests
+* Styling
+  * Css language: scss ? css variable works well, likely use css native
+  * Style encapsulation > CSS is embedded in component in some framework lik Angular. If other frameworks, be more careful
+  * Large CSS: small css file embedded in components. In Bootstrap 4 for instance, many helpers class to use in markup (so less css).
+  * Overruling of styles: css are encapsulated in component
+* Template
+  * Custom HTML: no custom > derive from master
+  * Define UI design templates: give a try to storybook
+* Config
+  * UI configuration: keep UI settings (themes, some config, remove features)..
+  * Permalink: router state
+* Follow guidelines > better experience to avoid same mistakes, be more critical on review and be more strict on guidelines. Write a guideline for GN developers
+* Accessibility can be better: storybook plugin, tool that checks accessibility for you, use framework css that help ? Add specific task on CI
+
+
 
 ## Outputs
 
