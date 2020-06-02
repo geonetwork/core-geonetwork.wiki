@@ -104,6 +104,30 @@ Choose libraries and start setting up the project to be able to make prototype a
 * Accessibility can be better: storybook plugin, tool that checks accessibility for you, use framework css that help ? Add specific task on CI
 
 
+## Proposal
+
+* Typescript
+* Style with CSS
+* Angular https://angular.io/
+* Bootstrap https://getbootstrap.com/
+* Storybook to demo components https://storybook.js.org/
+* Prettier for linting https://prettier.io/
+* Jest for testing
+
+## Ongoing work
+
+* Search input
+* Sort by component
+* Result panel
+* Then a webcomponent
+
+## Questions
+
+* Comment on the proposal?
+* Name for the project? 
+* Repo on github https://github.com/fgravin/gn-ui
+
+
 
 ## Outputs
 
