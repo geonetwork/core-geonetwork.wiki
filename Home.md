@@ -17,7 +17,7 @@ Welcome to the core-geonetwork wiki!
 ## Coming events 
 
 * [[GeoNetwork online user meeting 23 June 2020]]
-* [Bolsena 2020](https://www.osgeo.org/events/bolsena-codesprint-2020/) - Remote
+* [[Bolsena 2020]] - Remote sprint
 
 ## Past events 
 
