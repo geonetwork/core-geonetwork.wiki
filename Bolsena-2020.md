@@ -19,3 +19,9 @@ Link to the event: [Bolsena Code Sprint 2020](https://wiki.osgeo.org/wiki/Bolsen
 * Friday
 
 ## Work items
+
+
+### Version 4
+
+* OpenAPI / Generate typescript client 
+
