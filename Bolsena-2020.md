@@ -2,13 +2,18 @@
 
 Link to the event: [Bolsena Code Sprint 2020](https://wiki.osgeo.org/wiki/Bolsena_Code_Sprint_2020)
 
+* [Timezone Planner](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20200629&p1=152&p2=16&p3=1091)
+
 ## Presentations & discussions
 
+* All: Kickoff
+* Jody: [14:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=29&hour=14&min=0&sec=0&p1=152&p2=16&p3=1091) Moving to Maven artifacts
 
 ## Agenda
 
 * Monday
  * TBD
+ * Kickoff:
 
 * Tuesday
 
