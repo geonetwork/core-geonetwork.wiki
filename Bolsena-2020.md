@@ -1,4 +1,4 @@
-# Agenda for the Bolsena Code Sprint 2019
+# Agenda for the Bolsena Code Sprint 2020
 
 Link to the event: [Bolsena Code Sprint 2020](https://wiki.osgeo.org/wiki/Bolsena_Code_Sprint_2020)
 
