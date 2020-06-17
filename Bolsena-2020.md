@@ -28,6 +28,14 @@ Link to the event: [Bolsena Code Sprint 2020](https://wiki.osgeo.org/wiki/Bolsen
 * Switch build over to use of maven artifacts
 * Evaluate Java 11 compatibility
 
+### OSGeoLive 14.0 update?
+
+Anyone available to update the current version 3.2.1 before 2 July.
+See
+* https://docs.google.com/spreadsheets/d/1Q5BaEgQtgw4O1bXyeWMlM8XtAOhUgcjZ7Y2O0FZc2H0/edit#gid=430477653
+* https://git.osgeo.org/gitea/osgeolive/OSGeoLive/src/branch/master/app-conf/geonetwork
+
+
 ### Version 4
 
 * OpenAPI / Generate typescript client 
