@@ -38,6 +38,7 @@ See
 
 ### Version 4
 
+* https://github.com/geonetwork/core-geonetwork/issues/4727
 * OpenAPI / Generate typescript client 
 * Search / Boost series over member of a series
 * Home / Custom facet on home page (https://taskman.eionet.europa.eu/issues/118112). Requires custom translations loaded from db (https://github.com/geonetwork/core-geonetwork/pull/4756)
