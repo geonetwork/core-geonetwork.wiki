@@ -37,6 +37,6 @@ During this break you will be kindly asked to express your expectations and prio
   * Deutsche Telekom (Christoph Dittmann)
   * Service Public de Wallonie (Stéphane Ritzenthaler)
   * Astun Technology (Jo Cook)
-  * Harmonized North American Profile (HNAP) (David Blasby and Jody Garnett, Canada)
+  * Harmonized North American Profile (HNAP) (David Blasby and Jody Garnett, GeoCat Canada)
 * 15:30 : Session 5 : Plenary discussion on future collaboration opportunities
 * 17:00 : Wrap up of the day
