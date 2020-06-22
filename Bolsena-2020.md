@@ -10,18 +10,29 @@ Link to the event: [Bolsena Code Sprint 2020](https://wiki.osgeo.org/wiki/Bolsen
 * Jody: [14:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=29&hour=14&min=0&sec=0&p1=152&p2=16&p3=1091) Moving to Maven artifacts
 
 ## Agenda
+|Day	|Time	|Topic	|Chair	|Participants	|
+|---	|---	|---	|---	|---	|
+|Monday	|9:30-10:00	|Kick off   	|   	|   	|
+|   	|   	|   	|   	|   	|
+|   	|   	|   	|   	|   	|
+|   	|   	|   	|   	|   	|
+|Tuesday	|   	|   	|   	|   	|
+|   	|   	|   	|   	|   	|
+|   	|   	|   	|   	|   	|
+|   	|   	|   	|   	|   	|
+|Wednesday   	|   	|   	|   	|   	|
+|   	|   	|   	|   	|   	|
+|   	|   	|   	|   	|   	|
+|   	|   	|   	|   	|   	|
+|Thursday   	|   	|   	|   	|   	|
+|   	|   	|   	|   	|   	|
+|   	|   	|   	|   	|   	|
+|   	|   	|   	|   	|   	|
+|Friday   	|   	|   	|   	|   	|
+|   	|   	|   	|   	|   	|
+|   	|   	|   	|   	|   	|
+|   	|   	|   	|   	|   	|
 
-* Monday
- * TBD
- * Kickoff:
-
-* Tuesday
-
-* Wednesday
- 
-* Thursday
-
-* Friday
 
 ## Work items
 
