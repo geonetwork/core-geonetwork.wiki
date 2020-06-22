@@ -3,6 +3,8 @@
 Link to the event: [Bolsena Code Sprint 2020](https://wiki.osgeo.org/wiki/Bolsena_Code_Sprint_2020)
 
 * [Timezone Planner](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20200629&p1=152&p2=16&p3=1091)
+* 9:30 CEST: Australia/Europe
+* 14:00 CEST: Europe/America
 
 ## Presentations & discussions
 
@@ -39,6 +41,29 @@ Link to the event: [Bolsena Code Sprint 2020](https://wiki.osgeo.org/wiki/Bolsen
 * Switch build over to use of maven artifacts
 * Evaluate Java 11 compatibility
 * Date handling Improvement https://github.com/geonetwork/core-geonetwork/issues/1970
+
+### Build using maven artifacts
+
+A recent proposal to use osgeo nexus repository has highlighted several areas where our build system is non-standard and there are opportunities to improve.
+
+* Consistent use of maven `jar` and `zip` artifacts (rather than copying files between folders) will allow core-geonetwork artifacts and metadata101 schema plugins to be deployed to the nexus repository
+
+* Use of maven war overlay allows the `webbapp` war to be smoothly reused, rather than forked, for those maintaining a custom configuration.
+
+* A critical point of discussion in the use of `3.7` for the version number of `schema`, `schema-core` and the handling of transitive dependencies by schema plugins.
+
+* Jody will provide a presentations on these topics on Monday.
+
+
+The result of this activity should be build independence (checkout and build any directory), a faster development cycle for developers, and a better approach to managing schema plugins and custom WARs.
+
+### Evaluate Java 11 compatibility
+
+With master now making use of GeoTools 23.x we are no-longer blocked from pursuing Java 11 compatibility.
+
+* This activity will evaluate Java 11 compatibility, with the goal of determining how much work is required
+* The bulk of the work will be identifying dependencies that require updating or replacing
+* There are a couple dependencies we use that are no longer maintained (we have our own fork of saxxon) which are a priority to review
 
 ### OSGeoLive 14.0 update?
 
