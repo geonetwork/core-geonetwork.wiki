@@ -37,11 +37,12 @@ See
 * https://git.osgeo.org/gitea/osgeolive/OSGeoLive/src/branch/master/app-conf/geonetwork
 
 
-### Version 4
+### Version >4
 
 * https://github.com/geonetwork/core-geonetwork/issues/4727
-* OpenAPI / Generate typescript client 
-* Search / Boost series over member of a series
+* Upgrade javascript platform / Generate typescript client 
+* OGC API Records / Serving and Querying records as HTML, JSON and XML 
+* Search / Boost series over member of a series / Boost matches on keyword/title
 * Home / Custom facet on home page (https://taskman.eionet.europa.eu/issues/118112). Requires custom translations loaded from db (https://github.com/geonetwork/core-geonetwork/pull/4756)
 * Finalize Spring5/JPA2 migration
 
