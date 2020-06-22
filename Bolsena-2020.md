@@ -46,14 +46,13 @@ Ideas:
 
 A recent proposal to use osgeo nexus repository has highlighted several areas where our build system is non-standard and there are opportunities to improve.
 
-* Consistent use of maven `jar` and `zip` artifacts (rather than copying files between folders) will allow core-geonetwork artifacts and metadata101 schema plugins to be deployed to the nexus repository
+* Consistent use of maven `jar` and `zip` artifacts (rather than copying files between folders) will allow core-geonetwork artifacts and metadata101 schema plugins to be deployed to the nexus repository. See [#4701](https://github.com/geonetwork/core-geonetwork/pull/4701).
 
 * Use of maven war overlay allows the `webbapp` war to be smoothly reused, rather than forked, for those maintaining a custom configuration.
 
-* A critical point of discussion in the use of `3.7` for the version number of `schema`, `schema-core` and the handling of transitive dependencies by schema plugins.
+* A critical point of discussion in the use of `3.7` for the version number of `schema`, `schema-core` and the handling of transitive dependencies by schema plugins. See [discussion](https://github.com/metadata101/iso19139.ca.HNAP/commit/1106c51e95a0da28a6e7e95a411f42a1068b24ff#commitcomment-40002149).
 
 * Jody will provide a presentations on these topics on Monday.
-
 
 The result of this activity should be build independence (checkout and build any directory), a faster development cycle for developers, and a better approach to managing schema plugins and custom WARs.
 
