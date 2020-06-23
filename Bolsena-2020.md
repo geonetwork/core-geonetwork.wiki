@@ -8,7 +8,7 @@ Link to the event: [Bolsena Code Sprint 2020](https://wiki.osgeo.org/wiki/Bolsen
 
 ## Presentations & discussions
 
-* All: Kickoff
+* All: [9:30 CEST](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=29&hour=7&min=30&sec=0&p1=152&p2=16&p3=1091&iv=1800) Kickoff
 * Jody: [14:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=29&hour=14&min=0&sec=0&p1=152&p2=16&p3=1091) Moving to Maven artifacts
 
 ## Agenda
@@ -41,6 +41,7 @@ Link to the event: [Bolsena Code Sprint 2020](https://wiki.osgeo.org/wiki/Bolsen
 Ideas:
 
 * Date handling Improvement https://github.com/geonetwork/core-geonetwork/issues/1970
+* Roadmap and Financial Planning
 
 ### Build using maven artifacts
 
@@ -64,6 +65,8 @@ With master now making use of GeoTools 23.x we are no-longer blocked from pursui
 * The bulk of the work will be identifying dependencies that require updating or replacing
 * There are a couple dependencies we use that are no longer maintained (we have our own fork of saxxon) which are a priority to review
 
+The result of this activity is a plan of activities and dependencies to update.
+
 ### OSGeoLive 14.0 update?
 
 Anyone available to update the current version 3.2.1 before 2 July.
@@ -72,7 +75,7 @@ See
 * https://git.osgeo.org/gitea/osgeolive/OSGeoLive/src/branch/master/app-conf/geonetwork
 
 
-### Version 4
+### GeoNetwork Version 4
 
 * https://github.com/geonetwork/core-geonetwork/issues/4727
 * Upgrade javascript platform / Generate typescript client / Use landing-page URL inside SPA
