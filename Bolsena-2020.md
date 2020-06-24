@@ -2,6 +2,9 @@
 
 Link to the event: [Bolsena Code Sprint 2020](https://wiki.osgeo.org/wiki/Bolsena_Code_Sprint_2020)
 
+* hangout: https://meet.jit.si/BolsenaCodeSprint2020
+* discussion: https://gitter.im/OSGeo/Sprint
+
 * [Timezone Planner](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20200629&p1=152&p2=16&p3=286&p4=1091)
 
 |Timeslot 	| Melbourne	| Amsterdam 	| Halifax	| Vancouver	|
@@ -11,7 +14,7 @@ Link to the event: [Bolsena Code Sprint 2020](https://wiki.osgeo.org/wiki/Bolsen
 | [14:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=29&hour=14&min=0&sec=0&p1=152&p2=16&p3=286&p4=1091) | n/a        | 16:00 CEST | 11:00 ADT | 7:00 PDT |
 | [18:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=29&hour=18&min=0&sec=0&p1=152&p2=16&p3=286&p4=1091) | n/a        | 20:00 CEST | 15:00 ADT | 11:00 PDT |
 
-## Presentations & discussions
+## GeoNetwork Presentations & discussions
 
 Venue:
 
@@ -26,7 +29,8 @@ Presentation links:
 * Jeroen: Wednesday [7:30 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=7&day=2&hour=7&min=30&sec=0&p1=152&p2=16&p3=1091&iv=1800) Roadmap and resources
 * Jose: Friday [14:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=7&day=3&hour=14&min=0&sec=0&p1=152&p2=16&p3=1091): Sprint results and Social
 
-## Agenda
+## GeoNetwork Agenda
+
 |Day	|Time	|Topic	|Chair	|Participants	|
 |---	|---	|---	|---	|---	|
 |Monday	|   	|   	|   	|   	|
