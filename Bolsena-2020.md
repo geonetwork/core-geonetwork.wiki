@@ -42,7 +42,7 @@ Ideas:
 
 * Review priorities from user meeting
 * Date handling Improvement https://github.com/geonetwork/core-geonetwork/issues/1970
-* Roadmap and Financial Planning
+* GeoNetwork Version 5 Roadmap and Financial Planning - Jeroen identified this as a priority in the user meeting, addressing the sustainability of the project with upfront planning that includes financial and resource planning.
 
 ### Build using maven artifacts
 
@@ -66,7 +66,16 @@ With master now making use of GeoTools 23.x we are no-longer blocked from pursui
 * The bulk of the work will be identifying dependencies that require updating or replacing
 * There are a couple dependencies we use that are no longer maintained (we have our own fork of saxxon) which are a priority to review
 
-The result of this activity is a plan of activities and dependencies to update.
+The result of this activity is a plan of activities required, and dependencies to update, feeding into GeoNetwork Version 4 planning 
+
+### Record Status Change Breakout
+
+There are competing requirements for handling and tracking status changes events:
+
+* Ian: Picking up [4751](https://github.com/geonetwork/core-geonetwork/pull/4751) (from earlier [3703](https://github.com/geonetwork/core-geonetwork/pull/3703)) allowing restore of previous changes
+* Jody: Change log that includes status change deletes, UUID, and indication when children change
+
+This activity may result in a proposal.
 
 ### OSGeoLive 14.0 update?
 
@@ -75,8 +84,9 @@ See
 * https://docs.google.com/spreadsheets/d/1Q5BaEgQtgw4O1bXyeWMlM8XtAOhUgcjZ7Y2O0FZc2H0/edit#gid=430477653
 * https://git.osgeo.org/gitea/osgeolive/OSGeoLive/src/branch/master/app-conf/geonetwork
 
+This activity results in a recent version of GeoNetwork being included for OSGeoLive for outreach purposes.
 
-### GeoNetwork Version 4
+### GeoNetwork Version 4 
 
 * https://github.com/geonetwork/core-geonetwork/issues/4727
 * Upgrade javascript platform / Generate typescript client / Use landing-page URL inside SPA
@@ -84,4 +94,6 @@ See
 * Search / Boost series over member of a series / Boost matches on keyword/title
 * Home / Custom facet on home page (https://taskman.eionet.europa.eu/issues/118112). Requires custom translations loaded from db (https://github.com/geonetwork/core-geonetwork/pull/4756)
 * Finalize Spring5/JPA2 migration
+
+This activity explores the design decisions going into GeoNetwork version 4.0 planning and results in roadmap decisions.
 
