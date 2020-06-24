@@ -19,7 +19,7 @@ Link to the event: [Bolsena Code Sprint 2020](https://wiki.osgeo.org/wiki/Bolsen
 |Day	|Time	|Topic	|Chair	|Participants	|
 |---	|---	|---	|---	|---	|
 |Monday	|[9:30 CEST](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=29&hour=7&min=30&sec=0&p1=152&p2=16&p3=1091&iv=1800) - 10:00	|Kick off   	|   	|   	|
-|   	|   	|   	|   	|   	|
+|   	|[10:00 - 11:00]| [Combining OGC API Records & Landingpages with Angular](https://github.com/geonetwork/core-geonetwork/wiki/Combining-OARec,-Landingpages-with-Angular) | Paul van Genuchten |   	|
 |   	|   	|   	|   	|   	|
 |   	|[16:00 CEST](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=29&hour=14&min=0&sec=0&p1=152&p2=16&p3=1091) - 17:00 | Maven Build |   	|   	|
 |Tuesday	|   	|   	|   	|   	|
