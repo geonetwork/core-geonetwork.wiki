@@ -3,42 +3,49 @@
 Link to the event: [Bolsena Code Sprint 2020](https://wiki.osgeo.org/wiki/Bolsena_Code_Sprint_2020)
 
 * [Timezone Planner](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20200629&p1=152&p2=16&p3=286&p4=1091)
-* [7:30 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=29&hour=7&min=30&sec=0&p1=152&p2=16&p3=286&p4=1091): Australia 17:30 AEST / Europe 9:30 CEST
-* 
-* [14:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=29&hour=14&min=0&sec=0&p1=152&p2=16&p3=286&p4=1091): Europe 16:00 CEST / Halifax 11:00 ADT / Vancouver 7:00 PDT
-* [18:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=29&hour=18&min=0&sec=0&p1=152&p2=16&p3=286&p4=1091): 15:00 ADT Halifax / 7:00 
+
+|Timeslot 	| Melbourne	| Amsterdam 	| Halifax	| Vancouver	|
+|---		|---		|---		|---		|---		|
+| [7:30 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=29&hour=7&min=30&sec=0&p1=152&p2=16&p3=286&p4=1091) | 17:30 AEST | 9:30 CEST  | n/a       | 00:30 PDT |
+| [10:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=29&hour=10&min=0&sec=0&p1=152&p2=16&p3=286&p4=1091) | 20:00 AEST | 12:00 CEST |  7:00 ADT | n/a |
+| [14:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=29&hour=14&min=0&sec=0&p1=152&p2=16&p3=286&p4=1091) | n/a        | 16:00 CEST | 11:00 ADT | 7:00 PDT |
+| [18:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=29&hour=18&min=0&sec=0&p1=152&p2=16&p3=286&p4=1091) | n/a        | 20:00 CEST | 15:00 ADT | 11:00 PDT |
 
 ## Presentations & discussions
 
-* All: [9:30 CEST](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=29&hour=7&min=30&sec=0&p1=152&p2=16&p3=1091&iv=1800) GeoNetwork Kickoff
-* Jody: [14:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=29&hour=14&min=0&sec=0&p1=152&p2=16&p3=1091) Moving to Maven artifacts
-* Ian: [18:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=29&hour=18&min=0&sec=0&p1=152&p2=16&p3=286&p4=1091) Record Status Change Breakout
-* All: [9:30 CEST](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=7&day=2&hour=7&min=30&sec=0&p1=152&p2=16&p3=1091&iv=1800) Sprint results and Social
+* Jose: Monday [7:30 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=29&hour=7&min=30&sec=0&p1=152&p2=16&p3=1091&iv=1800) GeoNetwork Kickoff
+* Jody: Monday [14:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=29&hour=14&min=0&sec=0&p1=152&p2=16&p3=1091) Moving to Maven artifacts
+* Ian: Monday [18:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=29&hour=18&min=0&sec=0&p1=152&p2=16&p3=286&p4=1091) Record Status Change Breakout
+* Jeroen: Wednesday [7:30 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=7&day=2&hour=7&min=30&sec=0&p1=152&p2=16&p3=1091&iv=1800) Roadmap and resources
+* Jose: Friday [14:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=7&day=3&hour=14&min=0&sec=0&p1=152&p2=16&p3=1091): Sprint results and Social
 
 ## Agenda
 |Day	|Time	|Topic	|Chair	|Participants	|
 |---	|---	|---	|---	|---	|
-|Monday	|[9:30 CEST](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=29&hour=7&min=30&sec=0&p1=152&p2=16&p3=1091&iv=1800) - 10:00	|Kick off   	|   	|   	|
-|   	|[10:00 - 11:00]| [Combining OGC API Records & Landingpages with Angular](https://github.com/geonetwork/core-geonetwork/wiki/Combining-OARec,-Landingpages-with-Angular) | Paul van Genuchten |   	|
-|   	|   	|   	|   	|   	|
+|Monday	|   	|   	|   	|   	|
+|	|[7:30 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=29&hour=7&min=30&sec=0&p1=152&p2=16&p3=1091&iv=1800) - 8:00	| Kick off	| PSC  	| All |
+|   	|[10:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=29&hour=10&min=0&sec=0&p1=152&p2=16&p3=286&p4=1091) - 10:30   	| Combining OGC API Records & Landingpages with Angular](https://github.com/geonetwork/core-geonetwork/wiki/Combining-OARec,-Landingpages-with-Angular) | Paul van Genuchten |   	|
 |   	|[16:00 CEST](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=29&hour=14&min=0&sec=0&p1=152&p2=16&p3=1091) - 17:00 | Maven Build |   	|   	|
-|Tuesday	|   	|   	|   	|   	|
-|   	|   	|   	|   	|   	|
-|   	|   	|   	|   	|   	|
-|   	|[16:00 CEST](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=29&hour=14&min=0&sec=0&p1=152&p2=16&p3=1091) - 17:00 | Java 11 Compatibility |   	|   	|
+|   	|[18:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=29&hour=18&min=0&sec=0&p1=152&p2=16&p3=286&p4=1091) - 10:00 | Record Status Change Breakout	| Ian | Jody	|
+|Tuesday|   	|   	|   	|   	|
+|   	|[7:30 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=30&hour=7&min=30&sec=0&p1=152&p2=16&p3=1091&iv=1800) - 8:00	| available	|	|	|
+|   	|[10:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=309&hour=10&min=0&sec=0&p1=152&p2=16&p3=286&p4=1091) - 10:30   	| available  	|   	|   	|
+|   	|[16:00 CEST](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=30&hour=14&min=0&sec=0&p1=152&p2=16&p3=1091) - 17:00 | Java 11 Compatibility |	|	|
+|   	|[18:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=30&hour=18&min=0&sec=0&p1=152&p2=16&p3=286&p4=1091) - 10:00 | available	|	| Jody	|
 |Wednesday   	|   	|   	|   	|   	|
-|   	|   	|   	|   	|   	|
-|   	|   	|   	|   	|   	|
-|   	|   	|   	|   	|   	|
+|   	|[7:30 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=7&day=1&hour=7&min=30&sec=0&p1=152&p2=16&p3=1091&iv=1800) - 8:00	| available	|	|	|
+|   	|[10:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=7&day=19&hour=10&min=0&sec=0&p1=152&p2=16&p3=286&p4=1091) - 10:30   	| available  	|   	|   	|
+|   	|[16:00 CEST](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=7&day=1&hour=14&min=0&sec=0&p1=152&p2=16&p3=1091) - 17:00 | available |   	|   	|
+|   	|[18:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=7&day=1&hour=18&min=0&sec=0&p1=152&p2=16&p3=286&p4=1091) - 10:00 | available	| | 	|
 |Thursday   	|   	|   	|   	|   	|
 |   	|   	|   	|   	|   	|
 |   	|   	|   	|   	|   	|
 |   	|   	|   	|   	|   	|
 |Friday   	|   	|   	|   	|   	|
+|       | [14:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=7&day=3&hour=14&min=0&sec=0&p1=152&p2=16&p3=1091) | Sprint results and Social | GeoNetwork PSC | All |
 |   	|   	|   	|   	|   	|
 |   	|   	|   	|   	|   	|
 |   	|   	|   	|   	|   	|
-
 
 ## Work items
 
