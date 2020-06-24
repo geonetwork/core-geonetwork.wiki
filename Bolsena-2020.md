@@ -40,6 +40,7 @@ Link to the event: [Bolsena Code Sprint 2020](https://wiki.osgeo.org/wiki/Bolsen
 
 Ideas:
 
+* Review priorities from user meeting
 * Date handling Improvement https://github.com/geonetwork/core-geonetwork/issues/1970
 * Roadmap and Financial Planning
 
