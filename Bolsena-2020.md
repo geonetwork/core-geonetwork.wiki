@@ -23,30 +23,30 @@ Link to the event: [Bolsena Code Sprint 2020](https://wiki.osgeo.org/wiki/Bolsen
 |Day	|Time	|Topic	|Chair	|Participants	|
 |---	|---	|---	|---	|---	|
 |Monday	|   	|   	|   	|   	|
-|	|[7:30 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=29&hour=7&min=30&sec=0&p1=152&p2=16&p3=1091&iv=1800) - 8:00	| Kick off	| PSC  	| All |
-|   	|[10:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=29&hour=10&min=0&sec=0&p1=152&p2=16&p3=286&p4=1091) - 10:30   	| [Combining OGC API Records & Landingpages with Angular](https://github.com/geonetwork/core-geonetwork/wiki/Combining-OARec,-Landingpages-with-Angular) | Paul van Genuchten |   	|
-|   	|[14:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=29&hour=14&min=0&sec=0&p1=152&p2=16&p3=1091) - 17:00 | Maven Build |   	|   	|
-|   	|[18:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=29&hour=18&min=0&sec=0&p1=152&p2=16&p3=286&p4=1091) - 10:00 | Record Status Change Breakout	| Ian | Jody	|
+|	|[7:30-8:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=29&hour=7&min=30&sec=0&p1=152&p2=16&p3=1091&iv=1800) | Kick off	| PSC  	| All |
+|   	|[10:00-10:30 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=29&hour=10&min=0&sec=0&p1=152&p2=16&p3=286&p4=1091) | [Combining OGC API Records & Landingpages with Angular](https://github.com/geonetwork/core-geonetwork/wiki/Combining-OARec,-Landingpages-with-Angular) | Paul van Genuchten |   	|
+|   	|[14:00-15:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=29&hour=14&min=0&sec=0&p1=152&p2=16&p3=1091) | Maven Build |   	|   	|
+|   	|[18:00-19:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=29&hour=18&min=0&sec=0&p1=152&p2=16&p3=286&p4=1091) | Record Status Change Breakout	| Ian | Jody	|
 |Tuesday|   	|   	|   	|   	|
-|   	|[7:30 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=30&hour=7&min=30&sec=0&p1=152&p2=16&p3=1091&iv=1800) - 8:00	| available	|	|	|
-|   	|[10:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=309&hour=10&min=0&sec=0&p1=152&p2=16&p3=286&p4=1091) - 10:30   	| available  	|   	|   	|
-|   	|[14:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=30&hour=14&min=0&sec=0&p1=152&p2=16&p3=1091) - 17:00 | Java 11 Compatibility |	|	|
-|   	|[18:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=30&hour=18&min=0&sec=0&p1=152&p2=16&p3=286&p4=1091) - 10:00 | available	|	| Jody	|
+|   	|[7:30-8:30 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=30&hour=7&min=30&sec=0&p1=152&p2=16&p3=1091&iv=1800)	| available	|	|	|
+|   	|[10:00-10:30 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=309&hour=10&min=0&sec=0&p1=152&p2=16&p3=286&p4=1091) | available  	|   	|   	|
+|   	|[14:00-15:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=30&hour=14&min=0&sec=0&p1=152&p2=16&p3=1091) | Java 11 Compatibility |	|	|
+|   	|[18:00-19:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=30&hour=18&min=0&sec=0&p1=152&p2=16&p3=286&p4=1091)| available	|	| Jody	|
 |Wednesday   	|   	|   	|   	|   	|
-|   	|[7:30 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=7&day=1&hour=7&min=30&sec=0&p1=152&p2=16&p3=1091&iv=1800) - 8:00	| available	|	|	|
-|   	|[10:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=7&day=1&hour=10&min=0&sec=0&p1=152&p2=16&p3=286&p4=1091) - 10:30   	| available  	|   	|   	|
-|   	|[14:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=7&day=1&hour=14&min=0&sec=0&p1=152&p2=16&p3=1091) - 17:00 | available |   	|   	|
-|   	|[18:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=7&day=1&hour=18&min=0&sec=0&p1=152&p2=16&p3=286&p4=1091) - 10:00 | available	| | 	|
+|   	|[7:30-8:30 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=7&day=1&hour=7&min=30&sec=0&p1=152&p2=16&p3=1091&iv=1800) | available	|	|	|
+|   	|[10:00-10:30 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=7&day=1&hour=10&min=0&sec=0&p1=152&p2=16&p3=286&p4=1091) | available  	|   	|   	|
+|   	|[14:00-1500 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=7&day=1&hour=14&min=0&sec=0&p1=152&p2=16&p3=1091) - 15:00 | available |   	|   	|
+|   	|[18:00-19:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=7&day=1&hour=18&min=0&sec=0&p1=152&p2=16&p3=286&p4=1091) - 10:00 | available	| | 	|
 |Thursday   	|   	|   	|   	|   	|
-|   	|[7:30 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=7&day=2&hour=7&min=30&sec=0&p1=152&p2=16&p3=1091&iv=1800) - 8:00	| available	|	|	|
-|   	|[10:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=7&day=2&hour=10&min=0&sec=0&p1=152&p2=16&p3=286&p4=1091) - 10:30   	| available  	|   	|   	|
-|   	|[14:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=7&day=2&hour=14&min=0&sec=0&p1=152&p2=16&p3=1091) - 17:00 | available |   	|   	|
-|   	|[18:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=7&day=2&hour=18&min=0&sec=0&p1=152&p2=16&p3=286&p4=1091) - 10:00 | available	| | 	|
+|   	|[7:30-8:30 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=7&day=2&hour=7&min=30&sec=0&p1=152&p2=16&p3=1091&iv=1800) | available	|	|	|
+|   	|[10:00-10:30 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=7&day=2&hour=10&min=0&sec=0&p1=152&p2=16&p3=286&p4=1091) | available  	|   	|   	|
+|   	|[14:00-15:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=7&day=2&hour=14&min=0&sec=0&p1=152&p2=16&p3=1091) | available |   	|   	|
+|   	|[18:00-19:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=7&day=2&hour=18&min=0&sec=0&p1=152&p2=16&p3=286&p4=1091) | available	| | 	|
 |Friday   	|   	|   	|   	|   	|
-|   	|[7:30 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=7&day=2&hour=7&min=30&sec=0&p1=152&p2=16&p3=1091&iv=1800) - 8:00	| available	|	|	|
-|   	|[10:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=7&day=2&hour=10&min=0&sec=0&p1=152&p2=16&p3=286&p4=1091) - 10:30   	| available  	|   	|   	|
-|       | [14:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=7&day=3&hour=14&min=0&sec=0&p1=152&p2=16&p3=1091) - 15:00 UTC | Sprint results and Social | GeoNetwork PSC | All |
-|   	|[18:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=7&day=2&hour=18&min=0&sec=0&p1=152&p2=16&p3=286&p4=1091) - 10:00 | available	| | 	|
+|   	|[7:30-8:30 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=7&day=2&hour=7&min=30&sec=0&p1=152&p2=16&p3=1091&iv=1800) | available	|	|	|
+|   	|[10:00-10:30 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=7&day=2&hour=10&min=0&sec=0&p1=152&p2=16&p3=286&p4=1091) | available  	|   	|   	|
+|       | [14:00-15:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=7&day=3&hour=14&min=0&sec=0&p1=152&p2=16&p3=1091) | Sprint results and Social | GeoNetwork PSC | All |
+|   	|[18:00-19:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=7&day=2&hour=18&min=0&sec=0&p1=152&p2=16&p3=286&p4=1091) | available	| | 	|
 
 ## Work items
 
