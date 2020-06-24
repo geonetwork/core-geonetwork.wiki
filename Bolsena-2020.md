@@ -2,14 +2,18 @@
 
 Link to the event: [Bolsena Code Sprint 2020](https://wiki.osgeo.org/wiki/Bolsena_Code_Sprint_2020)
 
-* [Timezone Planner](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20200629&p1=152&p2=16&p3=1091)
-* 9:30 CEST: Australia/Europe
-* 14:00 CEST: Europe/America
+* [Timezone Planner](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20200629&p1=152&p2=16&p3=286&p4=1091)
+* [7:30 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=29&hour=7&min=30&sec=0&p1=152&p2=16&p3=286&p4=1091): Australia 17:30 AEST / Europe 9:30 CEST
+* 
+* [14:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=29&hour=14&min=0&sec=0&p1=152&p2=16&p3=286&p4=1091): Europe 16:00 CEST / Halifax 11:00 ADT / Vancouver 7:00 PDT
+* [18:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=29&hour=18&min=0&sec=0&p1=152&p2=16&p3=286&p4=1091): 15:00 ADT Halifax / 7:00 
 
 ## Presentations & discussions
 
-* All: [9:30 CEST](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=29&hour=7&min=30&sec=0&p1=152&p2=16&p3=1091&iv=1800) Kickoff
+* All: [9:30 CEST](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=29&hour=7&min=30&sec=0&p1=152&p2=16&p3=1091&iv=1800) GeoNetwork Kickoff
 * Jody: [14:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=29&hour=14&min=0&sec=0&p1=152&p2=16&p3=1091) Moving to Maven artifacts
+* Ian: [18:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=29&hour=18&min=0&sec=0&p1=152&p2=16&p3=286&p4=1091) Record Status Change Breakout
+* All: [9:30 CEST](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=7&day=2&hour=7&min=30&sec=0&p1=152&p2=16&p3=1091&iv=1800) Sprint results and Social
 
 ## Agenda
 |Day	|Time	|Topic	|Chair	|Participants	|
