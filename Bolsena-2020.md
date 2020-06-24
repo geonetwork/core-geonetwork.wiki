@@ -13,6 +13,13 @@ Link to the event: [Bolsena Code Sprint 2020](https://wiki.osgeo.org/wiki/Bolsen
 
 ## Presentations & discussions
 
+Venue:
+
+* video: https://meet.jit.si/GeoNetworkDeveloperSprint
+* discussion: https://gitter.im/geonetwork/core-geonetwork
+
+Presentation links:
+
 * Jose: Monday [7:30 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=29&hour=7&min=30&sec=0&p1=152&p2=16&p3=1091&iv=1800) GeoNetwork Kickoff
 * Jody: Monday [14:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=29&hour=14&min=0&sec=0&p1=152&p2=16&p3=1091) Moving to Maven artifacts
 * Ian: Monday [18:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=29&hour=18&min=0&sec=0&p1=152&p2=16&p3=286&p4=1091) Record Status Change Breakout
