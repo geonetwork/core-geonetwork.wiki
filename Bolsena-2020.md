@@ -4,6 +4,7 @@ Link to the event: [Bolsena Code Sprint 2020](https://wiki.osgeo.org/wiki/Bolsen
 
 * hangout: https://meet.jit.si/BolsenaCodeSprint2020
 * discussion: https://gitter.im/OSGeo/Sprint
+* slides: [Bolsena 2020 Online](https://docs.google.com/presentation/d/1Xcm2twSSZ0SmRCZKKWP_mtKCrv0ROrME7CPaxxfB-xo/edit?usp=sharing)
 
 * [Timezone Planner](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20200629&p1=152&p2=16&p3=286&p4=1091)
 
