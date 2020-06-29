@@ -4,7 +4,6 @@ Link to the event: [Bolsena Code Sprint 2020](https://wiki.osgeo.org/wiki/Bolsen
 
 * hangout: https://meet.jit.si/BolsenaCodeSprint2020
 * discussion: https://gitter.im/OSGeo/Sprint
-* slides: [Bolsena 2020 Online](https://docs.google.com/presentation/d/1Xcm2twSSZ0SmRCZKKWP_mtKCrv0ROrME7CPaxxfB-xo/edit?usp=sharing)
 
 * [Timezone Planner](https://www.timeanddate.com/worldclock/meetingtime.html?iso=20200629&p1=152&p2=16&p3=286&p4=1091)
 
@@ -121,3 +120,34 @@ This activity results in a recent version of GeoNetwork being included for OSGeo
 
 This activity explores the design decisions going into GeoNetwork version 4.0 planning and results in roadmap decisions.
 
+### geonetwork-ui
+
+* debriefing of first code sprint
+* discussion around remaining choices to do
+  - css framework
+  - javascript framework
+* Work on the project architecture
+  - schematics for Jest ?
+  - better Storybook integration
+    - input parameters for live components
+    - accessibility
+    - e2e test over storybook
+  - expose components as libraries ?
+  - routing
+  - lazyloading
+  - css customisation
+* Coding some components
+  - search input
+  - search results
+  - infinite scroll
+  - ...
+* Provide some web components (mini-apps)
+* Server Side Redering tests
+  - for metadata page (formatter)
+  - crawling
+* UI template for search page
+
+### micro-services
+
+* Reflexion about possible strategy
+* Roadmap
