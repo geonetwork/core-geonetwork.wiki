@@ -35,7 +35,6 @@ Presentation links:
 |---	|---	|---	|---	|---	|
 |Monday	|   	|   	|   	|   	|
 |	|[7:30-8:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=29&hour=7&min=30&sec=0&p1=152&p2=16&p3=1091&iv=1800) | Kick off	| PSC  	| All |
-|   	|[10:00-10:30 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=29&hour=10&min=0&sec=0&p1=152&p2=16&p3=286&p4=1091) | [Combining OGC API Records & Landingpages with Angular](https://github.com/geonetwork/core-geonetwork/wiki/Combining-OARec,-Landingpages-with-Angular) | Paul van Genuchten |   	|
 |	|[13:00-14:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=29&hour=13&min=00&sec=0&p1=152&p2=16&p3=1091&iv=1800) | Microservices	|   	|  |
 |   	|[14:00-15:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=29&hour=14&min=0&sec=0&p1=152&p2=16&p3=1091) | Maven Build |   	|   	|
 |   	|[18:00-19:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=6&day=29&hour=18&min=0&sec=0&p1=152&p2=16&p3=286&p4=1091) | Record Status Change Breakout	| Ian | Jody	|
