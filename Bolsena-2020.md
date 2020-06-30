@@ -46,7 +46,7 @@ Presentation links:
 |Wednesday   	|   	|   	|   	|   	|
 |   	|[7:30-8:30 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=7&day=1&hour=7&min=30&sec=0&p1=152&p2=16&p3=1091&iv=1800) | Roadmap and resources | Jeroen | GeoNetwork PSC |
 |   	|[10:00-10:30 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=7&day=1&hour=10&min=0&sec=0&p1=152&p2=16&p3=286&p4=1091) | available  	|   	|   	|
-|   	|[14:00-1500 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=7&day=1&hour=14&min=0&sec=0&p1=152&p2=16&p3=1091) | available | Build party  	| Jody  	| Juan, Jose, Francois 
+|   	|[14:00-1500 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=7&day=1&hour=14&min=0&sec=0&p1=152&p2=16&p3=1091) | Build party  	| Jody  	| Juan, Jose, Francois  |
 |   	|[18:00-19:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=7&day=1&hour=18&min=0&sec=0&p1=152&p2=16&p3=286&p4=1091) | available	| | 	|
 |Thursday   	|   	|   	|   	|   	|
 |   	|[7:30-8:30 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=7&day=2&hour=7&min=30&sec=0&p1=152&p2=16&p3=1091&iv=1800) | available	|	|	|
