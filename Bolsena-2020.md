@@ -54,7 +54,7 @@ Presentation links:
 |   	|[13:00-14:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=7&day=2&hour=14&min=0&sec=0&p1=152&p2=16&p3=1091) | Ui architecture | Florent |  	|
 |   	|[18:00-19:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=7&day=2&hour=18&min=0&sec=0&p1=152&p2=16&p3=286&p4=1091) | available	| | 	|
 |Friday   	|   	|   	|   	|   	|
-|   	|[7:30-8:30 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=7&day=2&hour=7&min=30&sec=0&p1=152&p2=16&p3=1091&iv=1800) | available	|	|	|
+|   	|[8:00-8:30 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=7&day=2&hour=0&min=0&sec=0&p1=152&p2=16&p3=1091&iv=1800) | Documentation review	|	|	|
 |   	|[10:00-10:30 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=7&day=2&hour=10&min=0&sec=0&p1=152&p2=16&p3=286&p4=1091) | available  	|   	|   	|
 |       | [14:00-15:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=7&day=3&hour=14&min=0&sec=0&p1=152&p2=16&p3=1091) | Sprint results and Social | GeoNetwork PSC | All |
 |   	|[18:00-19:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=7&day=2&hour=18&min=0&sec=0&p1=152&p2=16&p3=286&p4=1091) | available	| | 	|
