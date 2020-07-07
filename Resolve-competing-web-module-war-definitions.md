@@ -12,7 +12,7 @@
       <td>Ticket #</td><td>pending</td>
   </tr>
   <tr>
-      <td>Source code</td><td colspan="3"><a href="https://github.com/geonetwork/core-geonetwork/pull/4701">#4701</a></td>
+      <td>Source code</td><td colspan="3">pending</td>
   </tr>
   <tr>
       <td>Funding</td><td colspan="3">GeoCat, GeoNetwork Enterprise and professional services</td>
@@ -37,9 +37,15 @@ Initially proposed as a simple change to take advantage public OSGeo repository;
 
 The above limitations result in an unstable build environment.
 
+References:
+
+* [Bolsena 2020 Online](https://docs.google.com/presentation/d/1Xcm2twSSZ0SmRCZKKWP_mtKCrv0ROrME7CPaxxfB-xo/edit?usp=sharing) Slides
+
+* https://github.com/geonetwork/core-geonetwork/pull/4701
+
 ## Background
 
-For this discussion keep in mind the maven build life cycle (common steps in *bold*, default `war` stages described):
+For this discussion keep in mind the maven build life cycle (common steps in *italic*, default `war` stages described):
 
 * *validate*
 * initialize
@@ -71,10 +77,13 @@ References:
 
 * http://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html#Lifecycle_Reference
 * https://maven.apache.org/plugins/maven-war-plugin/index.html
+* http://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html
 
 ## Baseline web/pom.xml build process
 
 The `web` module has quite a complex build chain.
+
+See [web/README.md](https://github.com/jodygarnett/core-geonetwork/blob/artifact_unpack/web/README.md) for original research shown above.
 
 ### src folders
 
@@ -108,7 +117,7 @@ The `war` packaging for the module defines several `src` folders:
    * `geonetwork.css`
    * `modalbox.css`
 
-The build `generate `
+The build `generate`
 
 * `src/main/filters`
 
@@ -221,216 +230,32 @@ Observations:
   * `target/geonetwork` libs folder
   * as maven dependency
 
-## Schema Plugin Changes
+## Proposed web/pom.xml build process
 
-Example `pom.xml` making use of maven-assembly-plugin and core-geonetwork `project.version` number from parent:
-```
-<?xml version="1.0" encoding="UTF-8"?>
-<project xmlns="http://maven.apache.org/POM/4.0.0"
-         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+The `jetty-maven-plugin` defines web application using:
 
- <parent>
-    <artifactId>schemas</artifactId>
-    <groupId>org.geonetwork-opensource.schemas</groupId>
-    <version>3.11.0-SNAPSHOT</version>
-  </parent>
-  <modelVersion>4.0.0</modelVersion>
+* maven dependencies
+* `target/geonetwork`
+* `src/main/webapp`
+* `../web-ui/src/main/resources/`
+* `target/webapp`
+* `jett-context.xml`: used to prevent jetty scanning jars during startup
 
-  <artifactId>schema-iso19115-3.2018</artifactId>
-  <name>GeoNetwork schema plugin for ISO19115-3:2018 standard</name>
-  <description>
-    ISO/TC 211 industry standard for geospatial metadata providing information about the identification, the extent, the quality, the spatial and temporal aspects, the content, the spatial reference, the portrayal, distribution, and other properties of digital geographic data and services.
-  </description>
+* `target/schemas` - schema plugins updated by `mvn process-resources`
+* jars managed as dependencies
 
-  <dependencies>
-    <dependency>
-      <groupId>org.geonetwork-opensource.schemas</groupId>
-      <artifactId>schema-core</artifactId>
-      <version>${project.version}</version>
-    </dependency>
-  </dependencies>
+This approach:
 
-  <build>
-    <resources>
-      <resource>
-        <directory>src/main/config/translations</directory>
-        <targetPath>META-INF/catalog/locales</targetPath>
-      </resource>
-      <resource>
-        <directory>src/main/resources</directory>
-      </resource>
-    </resources>
-    <plugins>
-      <plugin>
-        <artifactId>maven-jar-plugin</artifactId>
-        <executions>
-          <execution>
-            <id>test-jar</id>
-            <goals>
-              <goal>test-jar</goal>
-            </goals>
-          </execution>
-        </executions>
-      </plugin>
-      <plugin>
-        <artifactId>maven-assembly-plugin</artifactId>
-        <executions>
-          <execution>
-            <id>plugin-assembly</id>
-            <phase>package</phase>
-            <goals><goal>single</goal></goals>
-            <inherited>false</inherited>
-            <configuration>
-             <appendAssemblyId>false</appendAssemblyId>
-             <descriptors>
-              <descriptor>src/assembly/schema-plugin.xml</descriptor>
-             </descriptors>
-            </configuration>
-          </execution>
-        </executions>
-      </plugin>
-    </plugins>
-  </build>
-</project>
-```
+* Completely defines the `war` using `src`, `target` and maven dependencies for jars.
+* Does not copy, or include, content across modules or directories.
+* Reservers `target/geonetwork` for the default use of `war` packaging and `jetty:run-war` testing.
 
-Example `schema-plugin.xml` to package plugins folder:
-```
-<assembly xmlns="http://maven.apache.org/ASSEMBLY/2.1.0"
-    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-    xsi:schemaLocation="http://maven.apache.org/ASSEMBLY/2.1.0 http://maven.apache.org/xsd/assembly-2.1.0.xsd">
-  <id>plugin</id>
-  <includeBaseDirectory>false</includeBaseDirectory>
-  <formats>
-    <format>zip</format>
-  </formats>
-  <fileSets>
-    <fileSet>
-      <directory>src/main/plugin/</directory>
-      <outputDirectory></outputDirectory>
-      <useDefaultExcludes>true</useDefaultExcludes>
-    </fileSet>
-  </fileSets>
-</assembly>
-```
-
-See 4701 [schemas/README.md](https://github.com/jodygarnett/core-geonetwork/blob/artifact_unpack/schemas/README.md) for step by step instructions.
-
-## Build changes
-
-As much as possible these build changes respect developers current workflow, using different maven plugins to accomplish the same goal (see [web/README.md](https://github.com/jodygarnett/core-geonetwork/blob/artifact_unpack/web/README.md) for details).
-
-```
-mvn jetty:run -Penv-dev
-```
-
-To pick up a change build your schema plugin using `mvn install` and update the running jetty application with:
-```
-mvn process-resources
-```
-
-A fallback option has been provided using the prior technique of copying files between folders:
-
-```
-mvn process-resources -DschemasCopy=true
-```
-
-To include additional schema plugins into `schemas/pom.xml`:
-
-```
-<profiles>
-  <profile>
-    <id>schema-iso19139.xyz</id>
-    <activation>
-    <file>
-      <exists>iso19139.xyz</exists>
-    </file>
-    </activation>
-    <modules>
-      <module>iso19139.xyz</module>
-    </modules>
-  </profile>
-</profiles>
-```
-
-To include additional schema plugin in `web/pom.xml`:
-
-```
-<profile>
-   <id>schema-iso19115-xyz</id>
-   <activation>
-     <property><name>schemasCopy</name><value>!true</value></property>
-     <file><exists>../schemas/iso19115-3.2018</exists></file>
-   </activation>
-   <dependencies>
-     <dependency>
-       <groupId>org.geonetwork-opensource.schemas</groupId>
-       <artifactId>schema-iso19139.xyz</artifactId>
-       <version>${project.version}</version>
-     </dependency>
-   </dependencies>
-   <build>
-     <plugins>
-       <plugin>
-         <groupId>org.apache.maven.plugins</groupId>
-         <artifactId>maven-dependency-plugin</artifactId>
-         <executions>
-           <execution>
-             <id>iso19115-xyz-resources</id>
-             <phase>process-resources</phase>
-             <goals><goal>unpack</goal></goals>
-             <configuration>
-               <encoding>UTF-8</encoding>
-               <artifactItems>
-                 <artifactItem>
-                   <groupId>org.geonetwork-opensource.schemas</groupId>
-                   <artifactId>schema-iso19115-xyz</artifactId>
-                   <type>zip</type>
-                   <overWrite>false</overWrite>
-                   <outputDirectory>${schema-plugins.dir}</outputDirectory>
-                 </artifactItem>
-               </artifactItems>
-               </artifactItems>
-             </configuration>
-           </execution>
-         </executions>
-       </plugin>
-     </plugins>
-   </build>
- </profile>
-```
-
-This approach automatically builds the associated plugin if the folder `iso19139.xyz` is present, use of `add-schema.sh` automates this change, see 4701 [schemas/README.md](https://github.com/jodygarnett/core-geonetwork/blob/artifact_unpack/schemas/README.md). 
-
-As a result of this proposal *there is no requirement to build metadata101 plugins as part of a local core-geonetwork build*. Automatic activation is provided to preserve current developer workflow, if building a metadata101 module in isolation use of `mvn jetty:run -Pschema-iso19115-xyz` can be used to try it out.
 # Proposal Type:
 
 * Type: Improvement to existing feature
 * Module: schema plugins, metadata101, webapp, root
 
 # Voting History
-
-This activity was covered by the Bolsena 2020 code sprint, see [Bolsena 2020 Online](https://docs.google.com/presentation/d/1Xcm2twSSZ0SmRCZKKWP_mtKCrv0ROrME7CPaxxfB-xo/edit?usp=sharing) slides for discussion and decisions.
-
-* Decision on version numbering:
-
-  * geonetwork: major/minor/revision format
-  * “3.10.4-SNAPSHOT”
-
-* Decision on schema-plugin version:
-  
-  * Change: Use geonetwork version above
-  * Resolves transitive instability
-
-* Decision on schema-plugin packaging:
-
-  * publish both `jar` and `zip` to osgeo repository
-
-* Decision on `metadata101/iso19115-3.2018`
-
-  * Fold into core-geonetwork
-  * aside: Can be handled as separate pull request
 
 * Vote Proposed: TBA
 
@@ -439,9 +264,5 @@ This activity was covered by the Bolsena 2020 code sprint, see [Bolsena 2020 Onl
 
 # Participants
 
-* @jodygarentt, @josegar74, @ianwallen, @davidblasby, @@fxprunayre, @Paul
+* @jodygarentt
 
-References:
-
-* https://github.com/metadata101/iso19139.ca.HNAP/commit/1106c51e95a0da28a6e7e95a411f42a1068b24ff
-* [Bolsena 2020 Online](https://docs.google.com/presentation/d/1Xcm2twSSZ0SmRCZKKWP_mtKCrv0ROrME7CPaxxfB-xo/edit?usp=sharing) Slides
