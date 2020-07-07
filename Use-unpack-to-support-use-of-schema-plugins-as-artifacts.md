@@ -129,6 +129,95 @@ Example `schema-plugin.xml` to package plugins folder:
 </assembly>
 ```
 
+See 4701 [schemas/README.md](https://github.com/jodygarnett/core-geonetwork/blob/artifact_unpack/schemas/README.md) for step by step instructions.
+
+## Build changes
+
+As much as possible these build changes respect developers current workflow, using different maven plugins to accomplish the same goal (see [web/README.md](https://github.com/jodygarnett/core-geonetwork/blob/artifact_unpack/web/README.md) for details).
+
+```
+mvn jetty:run -Penv-dev
+```
+
+To pick up a change build your schema plugin using `mvn install` and update the running jetty application with:
+```
+mvn process-resources
+```
+
+A fallback option has been provided using the prior technique of copying files between folders:
+
+```
+mvn process-resources -DschemasCopy=true
+```
+
+To include additional schema plugins into `schemas/pom.xml`:
+
+```
+<profiles>
+  <profile>
+    <id>schema-iso19139.xyz</id>
+    <activation>
+    <file>
+      <exists>iso19139.xyz</exists>
+    </file>
+    </activation>
+    <modules>
+      <module>iso19139.xyz</module>
+    </modules>
+  </profile>
+</profiles>
+```
+
+To include additional schema plugin in `web/pom.xml`:
+
+```
+<profile>
+   <id>schema-iso19115-xyz</id>
+   <activation>
+     <property><name>schemasCopy</name><value>!true</value></property>
+     <file><exists>../schemas/iso19115-3.2018</exists></file>
+   </activation>
+   <dependencies>
+     <dependency>
+       <groupId>org.geonetwork-opensource.schemas</groupId>
+       <artifactId>schema-iso19139.xyz</artifactId>
+       <version>${project.version}</version>
+     </dependency>
+   </dependencies>
+   <build>
+     <plugins>
+       <plugin>
+         <groupId>org.apache.maven.plugins</groupId>
+         <artifactId>maven-dependency-plugin</artifactId>
+         <executions>
+           <execution>
+             <id>iso19115-xyz-resources</id>
+             <phase>process-resources</phase>
+             <goals><goal>unpack</goal></goals>
+             <configuration>
+               <encoding>UTF-8</encoding>
+               <artifactItems>
+                 <artifactItem>
+                   <groupId>org.geonetwork-opensource.schemas</groupId>
+                   <artifactId>schema-iso19115-xyz</artifactId>
+                   <type>zip</type>
+                   <overWrite>false</overWrite>
+                   <outputDirectory>${schema-plugins.dir}</outputDirectory>
+                 </artifactItem>
+               </artifactItems>
+               </artifactItems>
+             </configuration>
+           </execution>
+         </executions>
+       </plugin>
+     </plugins>
+   </build>
+ </profile>
+```
+
+This approach automatically builds the associated plugin if the folder `iso19139.xyz` is present, use of `add-schema.sh` automates this change, see 4701 [schemas/README.md](https://github.com/jodygarnett/core-geonetwork/blob/artifact_unpack/schemas/README.md). 
+
+As a result of this proposal *there is no requirement to build metadata101 plugins as part of a local core-geonetwork build*. Automatic activation is provided to preserve current developer workflow, if building a metadata101 module in isolation use of `mvn jetty:run -Pschema-iso19115-xyz` can be used to try it out.
 # Proposal Type:
 
 * Type: Improvement to existing feature
