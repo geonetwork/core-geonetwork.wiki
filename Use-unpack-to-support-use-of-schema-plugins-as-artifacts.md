@@ -9,10 +9,10 @@
   </tr>
   <tr>
       <td>Resources</td><td></td>
-      <td>Ticket #</td><td>https://github.com/geonetwork/core-geonetwork/issues/4724</td>
+      <td>Ticket #</td><td><a href="https://github.com/geonetwork/core-geonetwork/issues/4724">#4724</a></td>
   </tr>
   <tr>
-      <td>Source code</td><td colspan="3">https://github.com/jodygarnett/core-geonetwork/tree/artifact_unpack</td>
+      <td>Source code</td><td colspan="3"><a href="https://github.com/jodygarnett/core-geonetwork/tree/artifact_unpack">github.com/jodygarnett/core-geonetwork/tree/artifact_unpack</a></td>
   </tr>
   <tr>
       <td>Funding</td><td colspan="3">GeoCat, GeoNetwork Enterprise and professional services</td>
@@ -21,7 +21,9 @@
 
 # Overview
 
-Build change to package up both the plugin classes (as a `jar`) and resources (as a `zip`).
+Build change to package up both the plugin classes (as a `jar`) and resources (as a `zip`). To prevent conflict schema-plugin version numbering changed to match core-geonetwork. Build system changed to unpack the `zip` artifacts, rather than copy content between folders.
+
+# Technical Details:
 
 Initially proposed as a simple change to take advantage public OSGeo repository; this change has shown several limitations of the core-geonetwork build system for schema-plugins:
 
@@ -31,19 +33,41 @@ Initially proposed as a simple change to take advantage public OSGeo repository;
 
 * web app contains competing build configurations (for both `war:war` and `jetty:run`) on the management of schema-plugins leading to build instability
 
-* `add-schema.sh` 
-
-
-# Technical Details:
+* `add-schema.sh` changes required 
 
 # Proposal Type:
-* Type: 
-* Module:
+
+* Type: Improvement to existing feature
+* Module: schema plugins, metadata101, webapp, root
 
 # Voting History
- * Vote Proposed: TBA
+
+This activity was covered by the Bolsena 2020 code sprint, see [Bolsena 2020 Online](https://docs.google.com/presentation/d/1Xcm2twSSZ0SmRCZKKWP_mtKCrv0ROrME7CPaxxfB-xo/edit?usp=sharing) slides for discussion and decisions.
+
+* Decision on version numbering:
+
+  * geonetwork: major/minor/revision format
+  * “3.10.4-SNAPSHOT”
+
+* Decision on schema-plugin version:
+  
+  * Change: Use geonetwork version above
+  * Resolves transitive instability
+
+* Decision on schema-plugin packaging:
+
+  * publish both `jar` and `zip` to osgeo repository
+
+* Decision on `metadata101/iso19115-3.2018`
+
+  * Fold into core-geonetwork
+  * aside: Can be handled as separate pull request
+
+* Vote Proposed: TBA
+
   *
   *
 
 # Participants
- * All
+
+ * Jody, Jose, David, Ian, ...
