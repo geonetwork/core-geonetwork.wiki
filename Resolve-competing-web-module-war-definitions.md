@@ -258,17 +258,15 @@ Observations:
 * `target/data/config/schema_plugins`
 * `target/schemas` - schema plugins updated by `mvn process-resources`
 * `target/webapp` - generated webapp contents
-* jars managed as dependencies
-
-What is not included:
-
-* `target/geonetwork`
 
 This approach:
 
-* Completely defines the `war` using `src`, `target` and maven dependencies for jars.
-* Does not copy, or include, content across modules or directories.
-* Reservers `target/geonetwork` for the default use of `war` packaging and `jetty:run-war` testing.
+* jars managed as maven dependencies
+* Defines the `war` using `src`, `target` and maven dependencies for jars.
+* Expect `jetty:run` to make use of above `war` configuration above
+* Any required content is staged into a `target` folder by process-resources
+* Any `war` and `jetty` configuration avoid use of folders across modules or directories.
+* Reserver `target/geonetwork` for the default use of `war` packaging (and `jetty:run-war` testing)
 
 # Proposal Type:
 
