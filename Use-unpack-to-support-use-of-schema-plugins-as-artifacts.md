@@ -70,4 +70,9 @@ This activity was covered by the Bolsena 2020 code sprint, see [Bolsena 2020 Onl
 
 # Participants
 
- * Jody, Jose, David, Ian, ...
+* @jodygarentt, @josegar74, @ianwallen, @davidblasby, @@fxprunayre, @Paul
+
+References:
+
+* https://github.com/metadata101/iso19139.ca.HNAP/commit/1106c51e95a0da28a6e7e95a411f42a1068b24ff
+* [Bolsena 2020 Online](https://docs.google.com/presentation/d/1Xcm2twSSZ0SmRCZKKWP_mtKCrv0ROrME7CPaxxfB-xo/edit?usp=sharing) Slides
