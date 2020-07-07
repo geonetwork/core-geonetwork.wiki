@@ -12,7 +12,7 @@
       <td>Ticket #</td><td><a href="https://github.com/geonetwork/core-geonetwork/issues/4724">#4724</a></td>
   </tr>
   <tr>
-      <td>Source code</td><td colspan="3"><a href="https://github.com/jodygarnett/core-geonetwork/tree/artifact_unpack">github.com/jodygarnett/core-geonetwork/tree/artifact_unpack</a></td>
+      <td>Source code</td><td colspan="3"><a href="https://github.com/geonetwork/core-geonetwork/pull/4701">#4701</a></td>
   </tr>
   <tr>
       <td>Funding</td><td colspan="3">GeoCat, GeoNetwork Enterprise and professional services</td>
