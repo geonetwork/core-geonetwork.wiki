@@ -33,7 +33,7 @@ Initially proposed as a simple change to take advantage public OSGeo repository;
 
 * web app contains competing build configurations (for both `war:war` and `jetty:run`) on the management of schema-plugins leading to build instability
 
-* `add-schema.sh` changes required 
+The above limitations result in an unstable build environment.
 
 # Proposal Type:
 
