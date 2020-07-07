@@ -53,6 +53,9 @@ Example `pom.xml` making use of maven-assembly-plugin and core-geonetwork `proje
 
   <artifactId>schema-iso19115-3.2018</artifactId>
   <name>GeoNetwork schema plugin for ISO19115-3:2018 standard</name>
+  <description>
+    ISO/TC 211 industry standard for geospatial metadata providing information about the identification, the extent, the quality, the spatial and temporal aspects, the content, the spatial reference, the portrayal, distribution, and other properties of digital geographic data and services.
+  </description>
 
   <dependencies>
     <dependency>
@@ -63,7 +66,6 @@ Example `pom.xml` making use of maven-assembly-plugin and core-geonetwork `proje
   </dependencies>
 
   <build>
-
     <resources>
       <resource>
         <directory>src/main/config/translations</directory>
@@ -73,12 +75,9 @@ Example `pom.xml` making use of maven-assembly-plugin and core-geonetwork `proje
         <directory>src/main/resources</directory>
       </resource>
     </resources>
-
     <plugins>
-
       <plugin>
         <artifactId>maven-jar-plugin</artifactId>
-        <version>2.5</version>
         <executions>
           <execution>
             <id>test-jar</id>
@@ -88,7 +87,6 @@ Example `pom.xml` making use of maven-assembly-plugin and core-geonetwork `proje
           </execution>
         </executions>
       </plugin>
-
       <plugin>
         <artifactId>maven-assembly-plugin</artifactId>
         <executions>
@@ -106,7 +104,6 @@ Example `pom.xml` making use of maven-assembly-plugin and core-geonetwork `proje
           </execution>
         </executions>
       </plugin>
-
     </plugins>
   </build>
 </project>
