@@ -230,19 +230,39 @@ Observations:
   * `target/geonetwork` libs folder
   * as maven dependency
 
-## Proposed web/pom.xml build process
+## Proposed build process
 
-The `jetty-maven-plugin` defines web application using:
+### migrate
 
-* maven dependencies
-* `target/geonetwork`
+`migrate`: package database migration in a separate module
+
+* `src/main/java`
+* `src/main/resources`
+
+### web
+
+`web`:
+
+* `src/assembly` - custom war assembly to include license and avoid accidentally packaging contents
+* `src/main/filters` - site specific presets used to modify `src/main/webapp` contents
+* `src/main/java`
+* `src/main/resources`
 * `src/main/webapp`
-* `../web-ui/src/main/resources/`
-* `target/webapp`
-* `jett-context.xml`: used to prevent jetty scanning jars during startup
-
+* `src/main/data`
+* `src/webapp`
+* `test/java/org/fao/geonet/Start.jar`
+* `test/resources/jetty-context.xml`
+* `target/classes`
+* `target/doc`
+* `target/data/`
+* `target/data/config/schema_plugins`
 * `target/schemas` - schema plugins updated by `mvn process-resources`
+* `target/webapp` - generated webapp contents
 * jars managed as dependencies
+
+What is not included:
+
+* `target/geonetwork`
 
 This approach:
 
