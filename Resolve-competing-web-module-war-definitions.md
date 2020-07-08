@@ -79,6 +79,50 @@ References:
 * https://maven.apache.org/plugins/maven-war-plugin/index.html
 * http://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html
 
+## Proposed build process
+
+### migrate
+
+`migrate`: package database migration in a separate module
+
+* `src/main/java`
+* `src/main/resources`
+
+### web
+
+`web`:
+
+* `src/assembly` - custom war assembly to include license and avoid accidentally packaging contents
+* `src/main/filters` - site specific presets used to modify `src/main/webapp` contents
+* `src/main/java`
+* `src/main/resources`
+* `src/main/webapp`
+* `src/main/data`
+* `src/webapp`
+* `test/java/org/fao/geonet/Start.java`
+* `test/resources/jetty-context.xml`
+* `target/classes`
+* `target/doc`
+* `target/data/`
+* `target/data/config/schema_plugins`
+* `target/schemas` - schema plugins updated by `mvn process-resources`
+* `target/webapp` - generated webapp contents
+
+This approach:
+
+* jars managed as maven dependencies
+* Defines the `war` using `src`, `target` and maven dependencies for jars
+* Expect `jetty:run` to make use of above `war` configuration above
+* Any required content is staged into a `target` folder by process-resources
+* Any `war` and `jetty` configuration avoids the use of folders across modules or directories.
+* Reserver `target/geonetwork` for the default use of `war` packaging (and `jetty:run-war` testing)
+
+Discussion:
+
+* Use of web context to replace filters, have multiple jetty-context.xml files to test different dev, prod, inspire
+* The `gn` database is created in the current directory, can this move to `target` folder?
+
+
 ## Baseline web/pom.xml build process
 
 The `web` module has quite a complex build chain.
@@ -330,49 +374,6 @@ Observations:
         </configuration>
       </plugin>
 ```
-
-## Proposed build process
-
-### migrate
-
-`migrate`: package database migration in a separate module
-
-* `src/main/java`
-* `src/main/resources`
-
-### web
-
-`web`:
-
-* `src/assembly` - custom war assembly to include license and avoid accidentally packaging contents
-* `src/main/filters` - site specific presets used to modify `src/main/webapp` contents
-* `src/main/java`
-* `src/main/resources`
-* `src/main/webapp`
-* `src/main/data`
-* `src/webapp`
-* `test/java/org/fao/geonet/Start.java`
-* `test/resources/jetty-context.xml`
-* `target/classes`
-* `target/doc`
-* `target/data/`
-* `target/data/config/schema_plugins`
-* `target/schemas` - schema plugins updated by `mvn process-resources`
-* `target/webapp` - generated webapp contents
-
-This approach:
-
-* jars managed as maven dependencies
-* Defines the `war` using `src`, `target` and maven dependencies for jars
-* Expect `jetty:run` to make use of above `war` configuration above
-* Any required content is staged into a `target` folder by process-resources
-* Any `war` and `jetty` configuration avoids the use of folders across modules or directories.
-* Reserver `target/geonetwork` for the default use of `war` packaging (and `jetty:run-war` testing)
-
-Discussion:
-
-* Use of web context to replace filters, have multiple jetty-context.xml files to test different dev, prod, inspire
-* The `gn` database is created in the current directory, can this move to `target` folder?
 
 # Proposal Type:
 
