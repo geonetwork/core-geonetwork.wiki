@@ -35,6 +35,8 @@ Initially proposed as a simple change to take advantage public OSGeo repository;
 
 * web app build copies contents folder to folder, rather than make use of schema plugin artifact `zip` and `jar`.
 
+  * The web app `war` and `jetty` configurations actually directly watch some folders across module boundaries (sidestepping the distinction between copying folder content or unpacking `zip` contents). This duplication gives some uncertainty when a change is noticed, and how to reliability pick up a change.
+
 * web app contains competing build configurations (for both `war:war` and `jetty:run`) on the management of schema-plugins leading to build instability
 
 * See "baseline" heading further down this page for a detailed review of the current build system
@@ -114,7 +116,7 @@ This approach:
 
 Discussion:
 
-* This proposal has the advantage of clearly supporting the two distinct workflows enjoyed by geonetwork developers. It is however has a duplication and there may be some frustration as a result.
+* This proposal has the advantage of clearly supporting the two distinct workflows enjoyed by geonetwork developers. It should represent a slight improvement for developers as `process-resources` would no longer be required to pick up changes. However there is a duplication of effort, and there may be some frustration as a result. If this frustration is too great the result would be unmaintainable. 
 
 ### web
 
