@@ -121,7 +121,7 @@ Discussion:
 
 * Use of web context to replace filters, have multiple jetty-context.xml files to test different dev, prod, inspire
 * The `gn` database is created in the current directory, can this move to `target` folder?
-
+* Is it desirable to keep `data geonetwork` and `gn` database? Avoid resetting when using `mvn clean`, or make a `reset`.
 
 ## Baseline web/pom.xml build process
 
