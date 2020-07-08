@@ -265,7 +265,7 @@ This approach:
 * Defines the `war` using `src`, `target` and maven dependencies for jars
 * Expect `jetty:run` to make use of above `war` configuration above
 * Any required content is staged into a `target` folder by process-resources
-* Any `war` and `jetty` configuration avoid use of folders across modules or directories.
+* Any `war` and `jetty` configuration avoids the use of folders across modules or directories.
 * Reserver `target/geonetwork` for the default use of `war` packaging (and `jetty:run-war` testing)
 
 Discussion:
