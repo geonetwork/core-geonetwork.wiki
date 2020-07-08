@@ -257,6 +257,22 @@ Where content is collected from:
   These appear to be a safety measure to avoid including files produced when `src/main/webapp`
   is used as a live directory by `jetty` below.
 
+Observations:
+
+* ⚠️ The handling of `sql` is very unusual 
+
+* The processing (using `filters`) of `webResources` appears to duplicate functionality that should be controlled by web container.
+  
+  * Some work put into making the application configurable should remove the need to make custom wars for different environments.
+  * If needed for local testing a jetty context for each of these configurations would be a clean approach
+
+* ⚠️ Working with the data directory in `src/main/webapp` results in lots of strange workarounds:
+  
+  * Excludes in the war definition to avoid packaging "running" content
+  * Not quite documented process to "reset" your environment if you want a clean start
+
+* ⚠️ : war definition including content form web-ui and schema plugins directly, while `process-resource` includes the same content
+
 ```
       <plugin>
         <artifactId>maven-war-plugin</artifactId>
@@ -342,15 +358,16 @@ Observations:
 
 * This configuration has been setup to use the "live" `src/main/webapp` location and pick up any changes each time `mvn process-resources` is called above.
 
-* schemas plugin folders are included twice:
+* ⚠️ schemas plugin folders are included twice:
   
   * in `target/geonetwork` via war definition 
   * in `src/main/webapp/` via process-resource copy
   
-* jars are included twice:
+* ⚠️ jars are included twice:
   
   * `target/geonetwork` libs folder
   * as maven dependency
+  * example: An error starting up (where `domain` jar has a conflict between jar included in libs and included by maven)
 
 ```
       <plugin>
