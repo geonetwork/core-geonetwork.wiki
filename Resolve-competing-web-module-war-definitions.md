@@ -250,7 +250,7 @@ Observations:
 * `src/main/webapp`
 * `src/main/data`
 * `src/webapp`
-* `test/java/org/fao/geonet/Start.jar`
+* `test/java/org/fao/geonet/Start.java`
 * `test/resources/jetty-context.xml`
 * `target/classes`
 * `target/doc`
@@ -262,11 +262,15 @@ Observations:
 This approach:
 
 * jars managed as maven dependencies
-* Defines the `war` using `src`, `target` and maven dependencies for jars.
+* Defines the `war` using `src`, `target` and maven dependencies for jars
 * Expect `jetty:run` to make use of above `war` configuration above
 * Any required content is staged into a `target` folder by process-resources
 * Any `war` and `jetty` configuration avoid use of folders across modules or directories.
 * Reserver `target/geonetwork` for the default use of `war` packaging (and `jetty:run-war` testing)
+
+Discussion:
+
+* Use of web context to replace filters, have multiple jetty-context.xml files to test different dev, prod, inspire
 
 # Proposal Type:
 
