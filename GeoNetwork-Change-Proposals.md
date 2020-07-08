@@ -44,6 +44,14 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 	</tr>
 	<tr>
 		<td><a href="
+https://github.com/geonetwork/core-geonetwork/wiki/Resolve-competing-web-module-war-definitions">Resolve competing web module war definitions</a></td>
+		<td>2020-07-7</td>
+		<td>All active versions</td>
+		<td>Jody Garnett</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td><a href="
 https://github.com/geonetwork/core-geonetwork/wiki/Use-unpack-to-support-use-of-schema-plugins-as-artifacts">Use unpack to support use of schema plugins as artifacts</a></td>
 		<td>2020-05-20</td>
 		<td>All active versions</td>
