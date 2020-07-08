@@ -372,6 +372,7 @@ This approach:
 Discussion:
 
 * Use of web context to replace filters, have multiple jetty-context.xml files to test different dev, prod, inspire
+* The `gn` database is created in the current directory, can this move to `target` folder?
 
 # Proposal Type:
 
