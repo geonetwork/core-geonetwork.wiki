@@ -83,8 +83,6 @@ References:
 
 The `web` module has quite a complex build chain.
 
-See [web/README.md](https://github.com/jodygarnett/core-geonetwork/blob/artifact_unpack/web/README.md) for original research shown above.
-
 ### src folders
 
 The `war` packaging for the module defines several `src` folders:
