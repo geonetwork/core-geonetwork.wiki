@@ -66,7 +66,7 @@ This approach:
 
 Discussion:
 
-* Use of web context to replace filters, have multiple jetty-context.xml files to test different dev, prod, inspire
+* Consider use of web context to replace use of filters, have multiple jetty-context.xml files to test different dev, prod, inspire
 * The `gn` database is created in the current directory, can this move to `target` folder?
 * Is it desirable to keep `data geonetwork` and `gn` database? Avoid resetting when using `mvn clean`, or make a `reset`.
 
@@ -97,10 +97,38 @@ Discussion:
 * `target/schemas` - schema plugins updated by `mvn process-resources`
 * `target/webapp` - generated webapp contents
 
+## Proposal: Distinct war and jetty staging
+
+This approach:
+
+* Focuses on locking down the `war` definition using *unpack* to extract distinct dependencies `zip` artifacts managed by maven (with no copying between folders).
+  
+  * Use of distinct `target` folders will be similar layout to previous proposal.
+  * Use of a custom war artifact, if required, to produce exactly what we want.
+  * There is an opportunity to use `jetty:run-war` to test the war build chain. While this would respond to `mvn process-resources`, it would not be intended for interactive development.
+
+* Allow the `jetty` configuration to work across folders
+  
+  * In this workflow `web-ui` resources, and schema plugins folders would be used directly, no `process-resources` required.
+  * Care taken to only use the maven dependencies to take advantage of jetty ability to watch the maven reactor and notice `mvn install` being used.
+  * If this approach works using `jetty:run` would be quicker and just focused on rapid development, there would not be any need to use `process-resources` (just update files directly for html, javascript and xslt, or use mvn install for java files).
+
+Discussion:
+
+* This proposal has the advantage of clearly supporting the two distinct workflows enjoyed by geonetwork developers. It is however has a duplication and there may be some frustration as a result.
+
 ## Baseline web/pom.xml build process
 
-The `web` module has quite a complex build chain.
+The `web` module has quite a complex build chain supporting:
 
+* `war` creation of a `geonetwork.war` that includes schema plugins, a default data directory, and some environment specific customizations
+
+* `jetty:run` supporting something like:
+  
+  * immediate recognition of changes to html files and javascript files
+  * delayed recognition of changes to XSLT files (using `mvn process-resources`)
+  * creation of `gn` h2 database in the `web` folder
+  * direct use of `data directory` in `src/main/webapp`
 
 ### Background on Build Life Cycle
 
