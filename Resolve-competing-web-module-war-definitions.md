@@ -205,6 +205,76 @@ Where content is collected from:
   These appear to be a safety measure to avoid including files produced when `src/main/webapp`
   is used as a live directory by `jetty` below.
 
+```
+      <plugin>
+        <artifactId>maven-war-plugin</artifactId>
+        <configuration>
+          <archive>
+            <manifest>
+              <addDefaultImplementationEntries>true</addDefaultImplementationEntries>
+            </manifest>
+            <manifestEntries>
+              <Implementation-Build>${git.commit.id}</Implementation-Build>
+            </manifestEntries>
+          </archive>
+          <archiveClasses>true</archiveClasses>
+          <!-- Filter resources according to current profile properties
+              (see src/main/filters) and copy them to the webapp -->
+          <webResources>
+            <resource>
+              <directory>${project.basedir}/../schemas</directory>
+              <includes>
+                <include>**/src/main/plugin/*</include>
+              </includes>
+              <targetPath>WEB-INF/data/config/schema_plugins</targetPath>
+            </resource>
+            <resource>
+              <directory>${project.basedir}/../web-ui/src/main/resources</directory>
+            </resource>
+            <resource>
+              <directory>${build.webapp.resources}</directory>
+            </resource>
+          </webResources>
+          <!-- <packagingExcludes>WEB-INF/data/**</packagingExcludes> -->
+          <packagingExcludes>
+            xml/schemas/**,
+            WEB-INF/data/*.db,
+            WEB-INF/data/index/**,
+            WEB-INF/data/data/backup/**,
+            WEB-INF/data/data/resources/htmlcache/**,
+            catalog/lib/style/bootstrap/docs/**,
+            catalog/lib/style/bootstrap/fonts/**,
+            catalog/lib/style/bootstrap/grunt/**,
+            catalog/lib/style/bootstrap/test-infra/**,
+            catalog/lib/style/font-awesome/css/**,
+            catalog/lib/style/font-awesome/src/**,
+            catalog/lib/style/font-awesome/scss/**,
+            catalog/lib/style/font-awesome/*.json,
+            catalog/lib/style/font-awesome/Gemfile*,
+            catalog/lib/style/font-awesome/.*,
+            catalog/lib/style/font-awesome/*.txt,
+            catalog/lib/style/font-awesome/*.md,
+            catalog/lib/style/bootstrap/*.json,
+            catalog/lib/style/bootstrap/Gemfile*,
+            catalog/lib/style/bootstrap/.*,
+            catalog/lib/style/bootstrap/*.txt,
+            catalog/lib/style/bootstrap/*.md,
+            catalog/lib/bootstrap-table/*.json,
+            catalog/lib/bootstrap-table/Gemfile*,
+            catalog/lib/bootstrap-table/.*,
+            catalog/lib/bootstrap-table/*.txt,
+            catalog/lib/bootstrap-table/*.md,
+            catalog/lib/bootstrap-table/docs/**
+          </packagingExcludes>
+          <!--          <warSourceDirectory>src/main/geonetwork</warSourceDirectory> -->
+          <webXml>${build.webapp.resources}/WEB-INF/web.xml</webXml>
+          <attachClasses>true</attachClasses>
+          <warName>${application.name}</warName>
+          <webappDirectory>${project.build.directory}/geonetwork</webappDirectory>
+        </configuration>
+      </plugin>
+```
+
 ### jetty
 
 The `jetty-maven-plugin` defines web application using:
@@ -229,6 +299,39 @@ Observations:
   
   * `target/geonetwork` libs folder
   * as maven dependency
+
+```
+      <plugin>
+        <groupId>org.eclipse.jetty</groupId>
+        <artifactId>jetty-maven-plugin</artifactId>
+        <configuration>
+          <contextXml>${basedir}/jetty-context.xml</contextXml>
+          <webAppSourceDirectory>${project.build.directory}/geonetwork</webAppSourceDirectory>
+          <webApp>
+            <contextPath>/${application.name}</contextPath>
+            <descriptor>${project.build.directory}/WEB-INF/web.xml</descriptor>
+            <baseResource implementation="org.eclipse.jetty.util.resource.ResourceCollection">
+              <resourcesAsCSV>
+                ${project.basedir}/src/main/webapp,
+                ${rootProjectDir}/web-ui/src/main/resources/,
+                ${build.webapp.resources}
+              </resourcesAsCSV>
+            </baseResource>
+          </webApp>
+          <systemProperties>
+            <systemProperty>
+              <name>org.eclipse.jetty.server.Request.maxFormContentSize</name>
+              <value>5000000</value>
+            </systemProperty>
+          </systemProperties>
+          <httpConnector>
+            <port>${jetty.port}</port>
+          </httpConnector>
+          <stopKey>JETTY_TOP</stopKey>
+          <stopPort>${jetty.stop.port}</stopPort>
+        </configuration>
+      </plugin>
+```
 
 ## Proposed build process
 
