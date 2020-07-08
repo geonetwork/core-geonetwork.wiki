@@ -57,11 +57,12 @@ This approach:
   * Expect `jetty:run` to make use of above `war` configuration above
 
 * Any required content is staged into a distinct `target` folder by `process-resources`
+
 * The `war` and `jetty` configuration avoids the use of folders across modules or directories.
   
   * Discussion: An argument can be made for `jetty` to make use of folders across module boundaries to avoid the need for `process-resources`
 
-* Reserver `target/geonetwork` for the default use of `war` packaging (and `jetty:run-war` testing)
+* Reserver `target/geonetwork` for the default use of `war` packaging (and `jetty:run-war` testing) and never use it directly
 
 Discussion:
 
@@ -71,14 +72,14 @@ Discussion:
 
 ### migrate
 
-`migrate`: package database migration in a separate module
+`migrate` module: a new module to package database migration
 
 * `src/main/java`
 * `src/main/resources`
 
 ### web
 
-`web`:
+`web` module:
 
 * `src/assembly` - custom war assembly to include license and avoid accidentally packaging contents
 * `src/main/filters` - site specific presets used to modify `src/main/webapp` contents
