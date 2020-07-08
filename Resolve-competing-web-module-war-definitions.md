@@ -87,17 +87,16 @@ Discussion:
 * `src/main/resources`
 * `src/main/webapp`
 * `src/main/data`
-* `src/webapp`
+* `src/main/webapp-resources`
 * `test/java/org/fao/geonet/Start.java`
 * `test/resources/jetty-context.xml`
 * `target/classes`
 * `target/doc`
-* `target/data/`
-* `target/data/config/schema_plugins`
+* `data_directory/data/` - working data directory for jetty run
 * `target/schemas` - schema plugins updated by `mvn process-resources`
-* `target/webapp` - generated webapp contents
+* `target/generated-webapp` - generated webapp contents
 
-## Proposal: Distinct war and jetty staging
+## Proposal: Refactor and setup distinct war and jetty staging
 
 This approach:
 
@@ -116,6 +115,40 @@ This approach:
 Discussion:
 
 * This proposal has the advantage of clearly supporting the two distinct workflows enjoyed by geonetwork developers. It is however has a duplication and there may be some frustration as a result.
+
+### web
+
+The `war` configuration uses:
+
+* `src/assembly` - custom war assembly to include license and avoid accidentally packaging contents
+* `src/main/filters`
+* `src/main/java`
+* `src/main/resources`
+* `src/main/webapp`
+* `src/main/data`
+* `src/main/webapp-resources`
+* `target/classes`
+* `target/doc` - optional include docs in build
+* `target/schemas` - schema plugins updated by `mvn process-resources`
+* `target/generated-webapp` - generated webapp contents
+* `target/geonetwork/WEB-INF/lib/` - `gn-web` jar and dependencies staged here
+
+The `jetty` configuration uses:
+
+* `src/main/filters`
+* `src/main/java`
+* `src/main/resources`
+* `src/main/webapp`
+* `src/main/data`
+* `src/main/webapp-resources`
+* `test/java/org/fao/geonet/Start.java`
+* `test/resources/jetty-context.xml` - these dev settings (assume inspire or prod not needed here)
+* `target/classes`
+* `target/doc`
+* `data_directory/data/` - created from src/main/data for use by jetty
+* `../web-ui/src/main/resources` - direct use of web-ui files
+* `../schemas/../**/plugin/` - direct use of schema plugins folders
+* `target/generated-webapp` - generated webapp contents
 
 ## Baseline web/pom.xml build process
 
