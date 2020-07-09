@@ -38,7 +38,7 @@ The above limitations result in an unstable build environment.
 ## Schema Plugin Changes
 
 Example `pom.xml` making use of maven-assembly-plugin and core-geonetwork `project.version` number from parent:
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <project xmlns="http://maven.apache.org/POM/4.0.0"
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -110,7 +110,7 @@ Example `pom.xml` making use of maven-assembly-plugin and core-geonetwork `proje
 ```
 
 Example `schema-plugin.xml` to package plugins folder:
-```
+```xml
 <assembly xmlns="http://maven.apache.org/ASSEMBLY/2.1.0"
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xsi:schemaLocation="http://maven.apache.org/ASSEMBLY/2.1.0 http://maven.apache.org/xsd/assembly-2.1.0.xsd">
@@ -152,7 +152,7 @@ mvn process-resources -DschemasCopy=true
 
 To include additional schema plugins into `schemas/pom.xml`:
 
-```
+```xml
 <profiles>
   <profile>
     <id>schema-iso19139.xyz</id>
@@ -170,7 +170,7 @@ To include additional schema plugins into `schemas/pom.xml`:
 
 To include additional schema plugin in `web/pom.xml`:
 
-```
+```xml
 <profile>
    <id>schema-iso19115-xyz</id>
    <activation>
