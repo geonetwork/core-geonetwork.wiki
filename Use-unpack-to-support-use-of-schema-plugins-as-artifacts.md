@@ -253,7 +253,7 @@ This activity was covered by the Bolsena 2020 code sprint, see [Bolsena 2020 Onl
 
 # Participants
 
-* @jodygarentt, @josegar74, @ianwallen, @davidblasby, @@fxprunayre, @Paul
+* @jodygarentt, @josegar74, @ianwallen, @davidblasby, @fxprunayre, @Paul
 
 References:
 
