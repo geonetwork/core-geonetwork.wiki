@@ -79,9 +79,11 @@ For each dependency we need to look at how it is failing in Java 11, and if a ne
 
 Dependencies have some common failings:
 
-* Use of some internal `com.sun` classes or api.
+* Use of some internal `com.sun` classes or API.
   
   This can occur when a dependency is using reflection to access a codec or other api directly for greater control, rather than making use of a more limited public api.
+
+  When running often only the first warning is reported, use `--illegal-access=warn` to report more.
   
   Mitigation: Check if an official API is now available, this is often the case for reflection on the `Unsafe` class for improved memory management control. As an alternative look for an open source project that performs a similar function.
 
@@ -105,6 +107,12 @@ Key dependency upgrades:
 ](https://github.com/geonetwork/core-geonetwork/pull/4827)
 
 Dependencies to review from `jdeps` audit:
+
+* Require Oracle JDK Java 9: this is the last release that includes something we need
+
+  ```
+  jdeps --jdk-internals -R *.jar
+  ```
 
 * [ ] 
 
