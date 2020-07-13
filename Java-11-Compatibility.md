@@ -128,15 +128,12 @@ rm jaxb-runtime-2.4.0-b180830.0438.jar
 jdeps --jdk-internals -R *.jar
 ```
 
-* Java 8: fails due to a bug in Jed's
+* Java 8: fails due to a bug in jdeps
 
   ```
   jdeps -jdkinternals -R . *.jar
   Exception in thread "main" java.lang.InternalError: Missing message: warn.skipped.entry
   ```
-
-  Removing jaxb-runtime-2.4.0-b180830.0438.jar fixed it.
-
 * Java 9: OpenJDK 9 and Oracle JDK 9.0.4
 
   ```
@@ -157,8 +154,8 @@ jdeps --jdk-internals -R *.jar
   
   Java no longer includes activation component, we need an explicit dependency to even test.
 
-
 #### Split packages
+
 
 ```
 split package: com.sun.activation.registries [jrt:/java.activation, activation-1.1.1.jar]
