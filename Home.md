@@ -16,10 +16,11 @@ Welcome to the core-geonetwork wiki!
 
 ## Coming events 
 
-* [[Bolsena 2020]] - Remote sprint
+* TBD
 
 ## Past events 
 
+* [[Bolsena 2020]] - work from home edition!
 * [[GeoNetwork online user meeting 23 June 2020]]
 * [[GeoNetwork client app building blocks codesprint 1st and 2nd June 2020]]
 * [[GeoNetwork 3.99.0 codesprint April 2020]]
