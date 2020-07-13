@@ -93,10 +93,21 @@ Dependencies have some common failings:
 
   More seriously this can occur when the API is no longer part of Java, either because Java Enterprise Edition content has now moved to the Eclipse Foundation Jakarta project, or because functionality has been dropped from the Java ecosystem completely.
 
+  Example: `java.xml.bind` is no longer included in Java 11, and must be added as a dependency:
+  
+  ```
+        <dependency>
+            <groupId>javax.xml.bind</groupId>
+            <artifactId>jaxb-api</artifactId>
+            <version>${jaxb.api.version}</version>
+        </dependency>
+  ```
+
+  Reference: https://www.dariawan.com/tutorials/java/using-jaxb-java-11/
+
 * Split package error preventing the jar from being loaded
   
   This occurs when a jar tries to publish a class into a package that is already used by another jar. As an example many of our xml libraries try to create additional classes in `javax.xml` package and fail to load as a result.
-
   Mitigation: Ideally upgrade to a newer official version, or if we have to recompile our own fork (refactoring the code to use a unique package).
 
 Key dependency upgrades:
@@ -108,10 +119,18 @@ Key dependency upgrades:
 
 Dependencies to review from `jdeps` audit:
 
-* Require Oracle JDK Java 9: this is the last release that includes something we need
+* Java 8: fails due to a bug in jdeps
+
+  ```
+  jdeps -apionly -R . *.jar
+  Exception in thread "main" java.lang.InternalError: Missing message: warn.skipped.entry
+  ```
+
+* Java 9: OpenJDK 9 and Oracle JDK 9.0.4
 
   ```
   jdeps --jdk-internals -R *.jar
+  Exception in thread "main" java.lang.module.FindException: Module com.sun.istack.runtime not found, required by com.sun.xml.bind
   ```
 
 * [ ] 
