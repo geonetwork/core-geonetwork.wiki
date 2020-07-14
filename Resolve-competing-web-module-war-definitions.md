@@ -49,58 +49,13 @@ References:
 
 * https://github.com/geonetwork/core-geonetwork/pull/4701
 
-## Proposal: Refactor into distinct modules and src folders
+## Proposal: Refactor into distance modules and setup distinct war and jetty staging
 
 This approach:
-
-* jars managed as maven dependencies (to prevent conflict between jetty and `libs` folder)
-
-  * Defines the `war` using `src`, `target` and maven dependencies for jars
-  * Expect `jetty:run` to make use of above `war` configuration above
 
 * Any required content is staged into a distinct `target` folder by `process-resources`
 
-* The `war` and `jetty` configuration avoids the use of folders across modules or directories.
-  
-  * Discussion: An argument can be made for `jetty` to make use of folders across module boundaries to avoid the need for `process-resources`
-
 * Reserver `target/geonetwork` for the default use of `war` packaging (and `jetty:run-war` testing) and never use it directly
-
-Discussion:
-
-* Consider use of web context to replace use of filters, have multiple jetty-context.xml files to test different dev, prod, inspire
-* The `gn` database is created in the current directory, can this move to `target` folder?
-* Is it desirable to keep `data geonetwork` and `gn` database? Avoid resetting when using `mvn clean`, or make a `reset`.
-
-### migrate
-
-`migrate` module: a new module to package database migration
-
-* `src/main/java`
-* `src/main/resources`
-
-### web
-
-`web` module:
-
-* `src/assembly` - custom war assembly to include license and avoid accidentally packaging contents
-* `src/main/filters` - site specific presets used to modify `src/main/webapp` contents
-* `src/main/java`
-* `src/main/resources`
-* `src/main/webapp`
-* `src/main/data`
-* `src/main/webResources`
-* `test/java/org/fao/geonet/Start.java`
-* `test/resources/jetty-context.xml`
-* `target/classes`
-* `target/doc`
-* `data_directory/data/` - working data directory for jetty run
-* `target/schemas` - schema plugins updated by `mvn process-resources`
-* `target/generated-webapp` - generated webapp contents
-
-## Proposal: Refactor and setup distinct war and jetty staging
-
-This approach:
 
 * Focuses on locking down the `war` definition using *unpack* to extract distinct dependencies `zip` artifacts managed by maven (with no copying between folders).
   
@@ -116,11 +71,38 @@ This approach:
 
 Discussion:
 
-* This proposal has the advantage of clearly supporting the two distinct workflows enjoyed by geonetwork developers. It should represent a slight improvement for developers as `process-resources` would no longer be required to pick up changes. However there is a duplication of effort, and there may be some frustration as a result. If this frustration is too great the result would be unmaintainable. 
+* This proposal has the advantage of clearly supporting the two distinct workflows enjoyed by geonetwork developers.
+  
+  This represent an improvement for developers as `process-resources` is no longer be required to pick up changes. However there is a duplication of effort, and there may be some frustration testing the `war` bundle as a result.
+
+* Consider use of web context to replace use of filters, have multiple `jetty-context.xml` files to test different `dev`, `prod`, `inspire`.
+  
+  The use of `jetty:run` is primarily used with `dev` environment. The `dev` and `prod` filters are used to produce distinct `wars`.
+
+* Q: The `gn` database is created in the current directory, can this move to `target` folder?
+  
+  A: The only reason to keep in sources can be to avoid loosing the info with `mvn clean`, but maybe then can be configured a profile to externalize the data directory?
+  
+* Q: Is it desirable to keep `data geonetwork` and `gn` database?
+  
+  A: Yes, see above.
+
+### migrate
+
+`migrate` module: a new module to package database migration into `jar` and `zip` artifacts.
+
+* `src/main/java`
+* `src/main/resources`
+
+### web-ui
+
+Care needed to ensure `zip` artifact produced:
+
+* `src/main/resources`
 
 ### web
 
-The `package-resources` and `compile` stage use:
+The `package-resources` and `compile` stages use:
 
 * `src/main/filters`
 * `src/main/java`
@@ -157,7 +139,7 @@ The `jetty` configuration uses:
 * `../web-ui/src/main/resources` - direct use of web-ui files
 * `../schemas/../**/plugin/` - direct use of schema plugins folders
 
-## Baseline web/pom.xml build process
+# Baseline GeoNetwork 3.10 web/pom.xml build process
 
 The `web` module has quite a complex build chain supporting:
 
@@ -473,7 +455,7 @@ Observations:
 
 # Proposal Type:
 
-* Type: Improvement to existing feature
+* Type: Build system
 * Module: schema plugins, metadata101, webapp, root
 
 # Voting History
