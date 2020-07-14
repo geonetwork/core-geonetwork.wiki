@@ -61,8 +61,8 @@ This approach:
 
 * Focuses on locking down the `war` definition using *unpack* to extract distinct dependencies `zip` artifacts managed by maven (with no copying between folders).
   
-  * Use of distinct `target` folders will be similar layout to previous proposal.
-  * Use of a custom war artifact, if required, to produce exactly what we want.
+  * Use of distinct `target` folders
+  * Use of a custom war assembly, if required, to produce exactly the war we want.
   * There is an opportunity to use `jetty:run-war` to test the war build chain. While this would respond to `mvn process-resources`, it would not be intended for interactive development.
 
 * Allow the `jetty` configuration to work across folders
