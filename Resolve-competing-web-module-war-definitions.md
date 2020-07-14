@@ -464,10 +464,23 @@ Observations:
 
 # Voting History
 
-* Vote Proposed: TBA
+Vote Proposed: 14 July 2020
 
-  *
-  *
+[Project Steering Committee](https://geonetwork-opensource.org/manuals/trunk/en/overview/authors.html) (voting):
+
+* [ ] Emanuele Tajariol
+* [ ] Florent Gravin
+* [ ] Francois Prunayre
+* [ ] Jeroen Ticheler
+* [ ] Jesse Eichar
+* [ ] Jose Garcia
+* [ ] Paul van Genuchten
+* [ ] Simon Pigot
+* [ ] Jo Cook
+
+Community support (non-voting):
+
+* @jodygarentt (initial proposal)
 
 # Participants
 
