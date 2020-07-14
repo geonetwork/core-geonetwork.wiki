@@ -129,6 +129,7 @@ The `war` configuration uses:
 * `target/doc`
 * `target/schemas` - schema plugins updated by `mvn process-resources`
 * `target/webGenerated`
+* `target/migrate` - unpacked content from migrate module 
 * `target/geonetwork/WEB-INF/lib/` - `gn-web` jar and dependencies staged here
 
 The `jetty` configuration uses:
@@ -141,6 +142,7 @@ The `jetty` configuration uses:
 * `target/classes`
 * `data_directory/data/` - created from src/main/data for use by jetty
 * `../web-ui/src/main/resources` - direct use of web-ui files
+* `../migrate/src/main/resources` - direct use of sql files
 * `../schemas/../**/plugin/` - direct use of schema plugins folders
 
 # Baseline GeoNetwork 3.10 web/pom.xml build process
