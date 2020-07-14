@@ -49,7 +49,7 @@ References:
 
 * https://github.com/geonetwork/core-geonetwork/pull/4701
 
-## Proposal: Refactor into distance modules and setup distinct war and jetty staging
+## Proposal: Refactor into distinct modules and setup seperate war and jetty staging
 
 This approach:
 
