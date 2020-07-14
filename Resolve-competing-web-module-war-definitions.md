@@ -89,7 +89,7 @@ Discussion:
 * `src/main/resources`
 * `src/main/webapp`
 * `src/main/data`
-* `src/main/webapp-resources`
+* `src/main/webResources`
 * `test/java/org/fao/geonet/Start.java`
 * `test/resources/jetty-context.xml`
 * `target/classes`
@@ -120,37 +120,42 @@ Discussion:
 
 ### web
 
-The `war` configuration uses:
+The `package-resources` and `compile` stage use:
 
-* `src/assembly` - custom war assembly to include license and avoid accidentally packaging contents
 * `src/main/filters`
 * `src/main/java`
 * `src/main/resources`
 * `src/main/webapp`
 * `src/main/data`
-* `src/main/webapp-resources`
+* `src/main/webResources`
 * `target/classes`
-* `target/doc` - optional include docs in build
+* `target/doc` - copied docs
 * `target/schemas` - schema plugins updated by `mvn process-resources`
-* `target/generated-webapp` - generated webapp contents
+* `target/webGenerated` - generated webapp contents from `filters` and `webResources`
+
+The `war` configuration uses:
+
+* `src/assembly` - custom war assembly to include license and avoid accidentally packaging contents
+* `src/main/resources`
+* `src/main/webapp`
+* `src/main/data`
+* `target/classes`
+* `target/doc`
+* `target/schemas` - schema plugins updated by `mvn process-resources`
+* `target/webGenerated`
 * `target/geonetwork/WEB-INF/lib/` - `gn-web` jar and dependencies staged here
 
 The `jetty` configuration uses:
 
-* `src/main/filters`
-* `src/main/java`
 * `src/main/resources`
 * `src/main/webapp`
-* `src/main/data`
-* `src/main/webapp-resources`
 * `test/java/org/fao/geonet/Start.java`
 * `test/resources/jetty-context.xml` - these dev settings (assume inspire or prod not needed here)
+* `test/webGenerated` - generated webapp contents from  `filters/dev-env.properties` and `webResources`
 * `target/classes`
-* `target/doc`
 * `data_directory/data/` - created from src/main/data for use by jetty
 * `../web-ui/src/main/resources` - direct use of web-ui files
 * `../schemas/../**/plugin/` - direct use of schema plugins folders
-* `target/generated-webapp` - generated webapp contents
 
 ## Baseline web/pom.xml build process
 
