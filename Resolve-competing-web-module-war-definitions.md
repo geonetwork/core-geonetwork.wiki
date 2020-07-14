@@ -55,7 +55,9 @@ This approach:
 
 * Any required content is staged into a distinct `target` folder by `process-resources`
 
-* Reserver `target/geonetwork` for the default use of `war` packaging (and `jetty:run-war` testing) and never use it directly
+* Respect that `target/geonetwork` is reserved for use by the war plugin (and `jetty:run-war` testing) and never stage content here directly
+
+* Make `jetty:run` a new folder for `data_directory` not in `src` (which is static) or `target` (which is subject to `mvn clean`).
 
 * Focuses on locking down the `war` definition using *unpack* to extract distinct dependencies `zip` artifacts managed by maven (with no copying between folders).
   
@@ -77,7 +79,9 @@ Discussion:
 
 * Consider use of web context to replace use of filters, have multiple `jetty-context.xml` files to test different `dev`, `prod`, `inspire`.
   
-  The use of `jetty:run` is primarily used with `dev` environment. The `dev` and `prod` filters are used to produce distinct `wars`.
+  The use of `jetty:run` is primarily used with `dev` filter. The `war:war` makes use of `prod` and `inspire` filters are used to produce distinct `war` bundles.
+  
+  This is a larger discussion, offering greater control to administrators, and will need to be the subject of its own proposal.
 
 * Q: The `gn` database is created in the current directory, can this move to `target` folder?
   
