@@ -170,6 +170,11 @@ jdeps --jdk-internals -R *.jar
 
 #### Split packages
 
+The following issues are critical and prevent geonetwork from starting up:
+
+* Expect many issue to be resolved by taking control of our war generation and preventing the accidental inclusion of jars like `javaee-api-7.0.jar` that should be provided by the application server
+
+* Remaining jars will require upgrade, replace or fork evaluation
 
 ```
 split package: com.sun.activation.registries [jrt:/java.activation, activation-1.1.1.jar]
@@ -236,7 +241,9 @@ ant-1.6.5.jar -> JDK removed internal API
    org.apache.tools.ant.taskdefs.email.UUMailer       -> sun.misc.UUEncoder                                 JDK internal API (JDK removed internal API)
 ```
 
-``
+* What is the ant jar being included in the war for? Is this an accident...
+
+```
 camel-core-2.14.4.jar -> jdk.unsupported
    org.apache.camel.com.googlecode.concurrentlinkedhashmap.ConcurrentHashMapV8 -> sun.misc.Unsafe                                    JDK internal API (jdk.unsupported)
    org.apache.camel.com.googlecode.concurrentlinkedhashmap.ConcurrentHashMapV8$1 -> sun.misc.Unsafe                                    JDK internal API (jdk.unsupported)
@@ -252,10 +259,18 @@ dom4j-1.6.1.jar -> JDK removed internal API
    org.dom4j.datatype.SchemaParser                    -> org.relaxng.datatype.ValidationContext             JDK internal API (JDK removed internal API)
 ```
 
+* https://camel.apache.org/
+* upgrade required to camel 3.x
+* https://camel.apache.org/manual/latest/camel-3-migration-guide.html
+
+
 ```
 ehcache-core-2.6.2.jar -> jdk.unsupported
    net.sf.ehcache.pool.sizeof.UnsafeSizeOf            -> sun.misc.Unsafe                                    JDK internal API (jdk.unsupported)
 ```
+
+* https://github.com/ehcache/ehcache3/issues/2671
+* One feature (byte-based sizing) appears to require using eccache as an unnamed module, with some restrictions relaxed to allow eccache to walk the object graph violating module encapsulation `--add-opens ${module}/${package}=ALL-UNNAMED`
 
 ```
 groovy-all-2.3.11.jar -> java.desktop
@@ -268,6 +283,9 @@ groovy-all-2.3.11.jar -> jdk.unsupported
    groovy.ui.ConsoleApplet                            -> sun.java2d.pipe.Region                             JDK internal API (java.desktop)
 ```
 
+* activate `java.desktop` and `jdk.unsupported`
+* live with these warnings
+
 ```
 guava-18.0.jar -> jdk.unsupported
    com.google.common.cache.Striped64                  -> sun.misc.Unsafe                                    JDK internal API (jdk.unsupported)
@@ -276,6 +294,10 @@ guava-18.0.jar -> jdk.unsupported
    com.google.common.primitives.UnsignedBytes$LexicographicalComparatorHolder$UnsafeComparator -> sun.misc.Unsafe                                    JDK internal API (jdk.unsupported)
    com.google.common.primitives.UnsignedBytes$LexicographicalComparatorHolder$UnsafeComparator$1 -> sun.misc.Unsafe                                    JDK internal API (jdk.unsupported)
 ```
+
+* enable `jdk.unsupported`
+* live with these warnings
+* can consider upgrading to .... `guava-29.0.jar`!
 
 ```
 hadoop-core-1.0.0.jar -> java.base
@@ -289,6 +311,11 @@ hadoop-core-1.0.0.jar -> java.security.jgss
    org.apache.hadoop.security.SecurityUtil            -> sun.security.krb5.PrincipalName                    JDK internal API (java.security.jgss)
    org.apache.hadoop.security.authentication.client.KerberosAuthenticator$1 -> sun.security.jgss.GSSUtil                          JDK internal API (java.security.jgss)
 ```
+
+* What are we doing with Hadoop?
+* Java 11 support is available as a snapshot
+* https://cwiki.apache.org/confluence/display/HADOOP/Hadoop+Java+Versions
+
 
 ```
 jai_codec-1.1.3.jar -> JDK removed internal API
@@ -335,6 +362,7 @@ jai_core-1.1.3.jar -> java.desktop
    javax.media.jai.RasterAccessor                     -> sun.awt.image.BytePackedRaster                     JDK internal API (java.desktop)
 ```
 * live with these warnings
+* support ImageN development!
 
 ```
 jai_imageio-1.1.jar -> java.base
@@ -343,12 +371,17 @@ jai_imageio-1.1.jar -> java.base
 ```
 
 * live with these warnings
+* this codec is not used
 
 
 ```
 jcs-1.3.jar -> JDK removed internal API
    org.apache.jcs.utils.servlet.BasicHttpAuthenticator -> sun.misc.BASE64Decoder                             JDK internal API (JDK removed internal API)
 ```
+
+* http://commons.apache.org/proper/commons-jcs/
+* https://commons.apache.org/proper/commons-jcs/UpgradingFrom13.html
+* A public api for Base64Decoder is available
 
 ```
 je-4.0.92.jar -> jdk.jconsole
