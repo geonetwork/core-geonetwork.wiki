@@ -248,8 +248,21 @@ camel-core-2.14.4.jar -> jdk.unsupported
    org.apache.camel.com.googlecode.concurrentlinkedhashmap.ConcurrentHashMapV8 -> sun.misc.Unsafe                                    JDK internal API (jdk.unsupported)
    org.apache.camel.com.googlecode.concurrentlinkedhashmap.ConcurrentHashMapV8$1 -> sun.misc.Unsafe                                    JDK internal API (jdk.unsupported)
    org.apache.camel.com.googlecode.concurrentlinkedhashmap.ConcurrentHashMapV8$TreeBin -> sun.misc.Unsafe                                    JDK internal API (jdk.unsupported)
+```
+
+* https://camel.apache.org/
+* upgrade required to camel 3.x
+* https://camel.apache.org/manual/latest/camel-3-migration-guide.html
+
+
+```
 core-3.11.0-SNAPSHOT.jar -> java.base
    org.fao.geonet.kernel.url.UrlChecker               -> sun.net.ftp.FtpLoginException                      JDK internal API (java.base)
+```
+
+* geonetwork core issue to fix
+
+```
 dom4j-1.6.1.jar -> JDK removed internal API
    org.dom4j.datatype.DatatypeAttribute               -> org.relaxng.datatype.DatatypeException             JDK internal API (JDK removed internal API)
    org.dom4j.datatype.DatatypeAttribute               -> org.relaxng.datatype.ValidationContext             JDK internal API (JDK removed internal API)
@@ -259,9 +272,8 @@ dom4j-1.6.1.jar -> JDK removed internal API
    org.dom4j.datatype.SchemaParser                    -> org.relaxng.datatype.ValidationContext             JDK internal API (JDK removed internal API)
 ```
 
-* https://camel.apache.org/
-* upgrade required to camel 3.x
-* https://camel.apache.org/manual/latest/camel-3-migration-guide.html
+* requires upgrade to 2.2 (not yet released)
+* https://github.com/dom4j/dom4j/issues/50
 
 
 ```
@@ -271,6 +283,8 @@ ehcache-core-2.6.2.jar -> jdk.unsupported
 
 * https://github.com/ehcache/ehcache3/issues/2671
 * One feature (byte-based sizing) appears to require using eccache as an unnamed module, with some restrictions relaxed to allow eccache to walk the object graph violating module encapsulation `--add-opens ${module}/${package}=ALL-UNNAMED`
+* aside: GeoServer uses 2.10.3 without any reported problems
+
 
 ```
 groovy-all-2.3.11.jar -> java.desktop
