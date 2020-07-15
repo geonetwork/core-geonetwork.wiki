@@ -31,6 +31,25 @@ With this in mind there are two long-term-support releases:
 
 Aside: We were initially concerned that Java 8 would no longer be supported, but an industry response lead by Red Hat, Eclipse Foundation and others is continuing to make OpenJDK 8 available to their customers and for Windows and macOS at http://adoptopenjdk.net.  
 
+Approach:
+
+1. Identify dependencies with issues running in Java 11.
+
+   For each dependency determine if it can be:
+   
+   * upgraded: As an example upgrading to Spring 5 is required to work in a Java 11 environment
+   * replaced: For old jars where no updated is available we will need to find a replacement or fork the source code.
+   * ignored: As an example jai_core produces warnings in the log (due to use of javax namespace) but is able to function
+   
+   The most common fatal error is `split-package` where for example three jars try to add classes to the `org.xml.sax.helpers` package.
+
+3. Review geonetwork codebase for issues running in Java 11:
+   
+   * Use of api such as jaxb that is no longer provided can be addressed with an explicit dependency on the open source project
+   * Use of a JRE module that is off-by-default can be "activated" via JVM parameter used to startup jetty or tomcat.
+   * Warnings on the user of internal API is the most common issue, this can be difficult to track down when such access occurs via reflection
+   * Use of JRE internal api that is no longer available (such as `sun.misc.URLClassPath`) needs to be changed to public api
+
 # Technical Details
 
 ## 2018 Initial Research
