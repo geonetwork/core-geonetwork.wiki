@@ -131,9 +131,7 @@ The following key dependencies require some work to upgrade and have been broken
 * [x] [Upgrade for JPA 2 
 ](https://github.com/geonetwork/core-geonetwork/pull/4827)
 
-### Dependency audit
-
-Dependencies to review from `jdeps` audit:
+How to run `jdeps` static analysis on a war:
 
 ```
 unzip web-app-3.11.0-20200629.221942.war
@@ -231,8 +229,38 @@ split package: org.xml.sax [jrt:/java.xml, xml-apis-1.4.01.jar, xmlParserAPIs-2.
 split package: org.xml.sax.ext [jrt:/java.xml, xml-apis-1.4.01.jar, xmlParserAPIs-2.6.2.jar]
 split package: org.xml.sax.helpers [jrt:/java.xml, xml-apis-1.4.01.jar, xmlParserAPIs-2.6.2.jar]
 ```
+#### GeoNetwork Internal API Use
 
-#### Internal API Use
+The following either produce warnings at runtime, or prevent startup if the class in question is no longer available:
+
+```
+core-3.11.0-SNAPSHOT.jar -> java.base
+   org.fao.geonet.kernel.url.UrlChecker               -> sun.net.ftp.FtpLoginException                      JDK internal API (java.base)
+```
+
+* geonetwork core issue to fix
+* See [UrlChecker](https://github.com/geonetwork/core-geonetwork/blob/master/core/src/main/java/org/fao/geonet/kernel/url/UrlChecker.java#L111)
+
+  ```java
+    private LinkStatus getFTPStatus(String url) throws IOException {
+        LinkStatus linkStatus = new LinkStatus();
+        linkStatus.setFailing(false);
+        try {
+            URLConnection con = new URL(url).openConnection();
+            con.setConnectTimeout(10000);
+            con.setReadTimeout(10000);
+            con.getInputStream().close();
+            linkStatus.setStatusValue("OK");
+            linkStatus.setStatusInfo("new URL(url).openStream() success.");
+        } catch (FtpLoginException e) {
+            linkStatus.setStatusValue("Need username/password");
+            linkStatus.setStatusInfo("new URL(url).openStream() need username/password.");
+        }
+        return linkStatus;
+    }  
+  ```
+
+#### Dependencies Internal API Use
 
 The following either produce warnings at runtime, or prevent startup if the class in question is no longer available:
 
@@ -253,14 +281,6 @@ camel-core-2.14.4.jar -> jdk.unsupported
 * https://camel.apache.org/
 * upgrade required to camel 3.x
 * https://camel.apache.org/manual/latest/camel-3-migration-guide.html
-
-
-```
-core-3.11.0-SNAPSHOT.jar -> java.base
-   org.fao.geonet.kernel.url.UrlChecker               -> sun.net.ftp.FtpLoginException                      JDK internal API (java.base)
-```
-
-* geonetwork core issue to fix
 
 ```
 dom4j-1.6.1.jar -> JDK removed internal API
