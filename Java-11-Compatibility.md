@@ -70,23 +70,16 @@ Results:
    * Missing javax classes (and probably even more missing/moved core JDK classes
    * Warnings on use of reflection "All illegal access operations will be denied in a future release"
 
-Requirements:
+Summary of sprint results:
 
-* [ ] Replace Spring with latest version: from 3.2.0 to 5
-* [ ] Locate and replace all imports referencing missing JDK API
-* [ ] Replace other dependencies that may be struggling with JDK 11
-* [ ] Check all reflection
-
-Assessment:
-
+* Need to replace Spring with latest version: from 3.2.0 to 5
+* Locate and replace all imports referencing missing JDK API
+* Replace other dependencies that may be struggling with JDK 11
+* Check all reflection
 * A new release of GeoTools is needed: Java 9 introduced a restriction on Service Registry (used by the GeoTools library to coordinate plugins) a new release of GeoTools will be required before GeoNetwork can run on Java 11
-
 * With some care releases of GeoNetwork should be compatible with both Java 8 and Java 11.
 
 ## 2020 Follow-up Research
-
-Progress:
-
 
 As part of [[https://github.com/geonetwork/core-geonetwork/wiki/Bolsena-2020]]:
 
@@ -131,8 +124,10 @@ Dependencies have some common failings:
 
 #### Key dependency upgrades
 
+The following key dependencies require some work to upgrade and have been broken out as specific acvtivities.
+
 * [x] [Migrate to GeoTools 23.0](https://github.com/geonetwork/core-geonetwork/pull/4488):addresses the GeoTools blocker found in 2018 activity
-* [ ] Upgrade to Spring 5
+* [x] Upgrade to Spring 5
 * [x] [Upgrade for JPA 2 
 ](https://github.com/geonetwork/core-geonetwork/pull/4827)
 
@@ -239,6 +234,9 @@ The following either produce warnings at runtime, or prevent startup if the clas
 ```
 ant-1.6.5.jar -> JDK removed internal API
    org.apache.tools.ant.taskdefs.email.UUMailer       -> sun.misc.UUEncoder                                 JDK internal API (JDK removed internal API)
+```
+
+``
 camel-core-2.14.4.jar -> jdk.unsupported
    org.apache.camel.com.googlecode.concurrentlinkedhashmap.ConcurrentHashMapV8 -> sun.misc.Unsafe                                    JDK internal API (jdk.unsupported)
    org.apache.camel.com.googlecode.concurrentlinkedhashmap.ConcurrentHashMapV8$1 -> sun.misc.Unsafe                                    JDK internal API (jdk.unsupported)
@@ -252,8 +250,14 @@ dom4j-1.6.1.jar -> JDK removed internal API
    org.dom4j.datatype.DatatypeElement                 -> org.relaxng.datatype.ValidationContext             JDK internal API (JDK removed internal API)
    org.dom4j.datatype.SchemaParser                    -> org.relaxng.datatype.DatatypeException             JDK internal API (JDK removed internal API)
    org.dom4j.datatype.SchemaParser                    -> org.relaxng.datatype.ValidationContext             JDK internal API (JDK removed internal API)
+```
+
+```
 ehcache-core-2.6.2.jar -> jdk.unsupported
    net.sf.ehcache.pool.sizeof.UnsafeSizeOf            -> sun.misc.Unsafe                                    JDK internal API (jdk.unsupported)
+```
+
+```
 groovy-all-2.3.11.jar -> java.desktop
 groovy-all-2.3.11.jar -> jdk.unsupported
    groovy.json.internal.FastStringUtils               -> sun.misc.Unsafe                                    JDK internal API (jdk.unsupported)
@@ -262,12 +266,18 @@ groovy-all-2.3.11.jar -> jdk.unsupported
    groovy.ui.ConsoleApplet                            -> java.awt.peer.ComponentPeer                        JDK internal API (java.desktop)
    groovy.ui.ConsoleApplet                            -> sun.awt.CausedFocusEvent$Cause                     JDK internal API (java.desktop)
    groovy.ui.ConsoleApplet                            -> sun.java2d.pipe.Region                             JDK internal API (java.desktop)
+```
+
+```
 guava-18.0.jar -> jdk.unsupported
    com.google.common.cache.Striped64                  -> sun.misc.Unsafe                                    JDK internal API (jdk.unsupported)
    com.google.common.cache.Striped64$1                -> sun.misc.Unsafe                                    JDK internal API (jdk.unsupported)
    com.google.common.cache.Striped64$Cell             -> sun.misc.Unsafe                                    JDK internal API (jdk.unsupported)
    com.google.common.primitives.UnsignedBytes$LexicographicalComparatorHolder$UnsafeComparator -> sun.misc.Unsafe                                    JDK internal API (jdk.unsupported)
    com.google.common.primitives.UnsignedBytes$LexicographicalComparatorHolder$UnsafeComparator$1 -> sun.misc.Unsafe                                    JDK internal API (jdk.unsupported)
+```
+
+```
 hadoop-core-1.0.0.jar -> java.base
 hadoop-core-1.0.0.jar -> java.security.jgss
    org.apache.hadoop.net.NetUtils$QualifiedHostResolver -> sun.net.dns.ResolverConfiguration                  JDK internal API (java.base)
@@ -278,6 +288,9 @@ hadoop-core-1.0.0.jar -> java.security.jgss
    org.apache.hadoop.security.SecurityUtil            -> sun.security.krb5.Credentials                      JDK internal API (java.security.jgss)
    org.apache.hadoop.security.SecurityUtil            -> sun.security.krb5.PrincipalName                    JDK internal API (java.security.jgss)
    org.apache.hadoop.security.authentication.client.KerberosAuthenticator$1 -> sun.security.jgss.GSSUtil                          JDK internal API (java.security.jgss)
+```
+
+```
 jai_codec-1.1.3.jar -> JDK removed internal API
 jai_codec-1.1.3.jar -> java.base
    com.sun.media.jai.codecimpl.JPEGImage              -> com.sun.image.codec.jpeg.ImageFormatException      JDK internal API (JDK removed internal API)
@@ -298,6 +311,13 @@ jai_codec-1.1.3.jar -> java.base
    com.sun.media.jai.codecimpl.fpx.FPXImage           -> com.sun.image.codec.jpeg.JPEGCodec                 JDK internal API (JDK removed internal API)
    com.sun.media.jai.codecimpl.fpx.FPXImage           -> com.sun.image.codec.jpeg.JPEGDecodeParam           JDK internal API (JDK removed internal API)
    com.sun.media.jai.codecimpl.fpx.FPXImage           -> com.sun.image.codec.jpeg.JPEGImageDecoder          JDK internal API (JDK removed internal API)
+```
+
+* evaluation: live with these warnings
+* FPX format no longer used in industry
+* JPEG and TIFF formats now provided by JRE
+
+```
 jai_core-1.1.3.jar -> JDK removed internal API
 jai_core-1.1.3.jar -> java.desktop
    com.sun.media.jai.opimage.IIPResolutionOpImage     -> com.sun.image.codec.jpeg.JPEGCodec                 JDK internal API (JDK removed internal API)
@@ -313,16 +333,32 @@ jai_core-1.1.3.jar -> java.desktop
    com.sun.media.jai.tilecodec.JPEGTileEncoder        -> com.sun.image.codec.jpeg.JPEGQTable                JDK internal API (JDK removed internal API)
    com.sun.media.jai.tilecodec.JPEGTileEncoder        -> sun.awt.image.codec.JPEGParam                      JDK internal API (JDK removed internal API)
    javax.media.jai.RasterAccessor                     -> sun.awt.image.BytePackedRaster                     JDK internal API (java.desktop)
+```
+* live with these warnings
+
+```
 jai_imageio-1.1.jar -> java.base
    com.sun.media.imageioimpl.plugins.pnm.PNMImageReader -> sun.security.action.GetPropertyAction              JDK internal API (java.base)
    com.sun.media.imageioimpl.plugins.pnm.PNMImageWriter -> sun.security.action.GetPropertyAction              JDK internal API (java.base)
+```
+
+* live with these warnings
+
+
+```
 jcs-1.3.jar -> JDK removed internal API
    org.apache.jcs.utils.servlet.BasicHttpAuthenticator -> sun.misc.BASE64Decoder                             JDK internal API (JDK removed internal API)
+```
+
+```
 je-4.0.92.jar -> jdk.jconsole
    com.sleepycat.je.jmx.plugin.Stats$GraphFrame       -> sun.tools.jconsole.Plotter                         JDK internal API (jdk.jconsole)
    com.sleepycat.je.jmx.plugin.Stats$GraphFrame       -> sun.tools.jconsole.Plotter$Unit                    JDK internal API (jdk.jconsole)
    com.sleepycat.je.jmx.plugin.Stats$GraphFrame       -> sun.tools.jconsole.PlotterPanel                    JDK internal API (jdk.jconsole)
    com.sleepycat.je.jmx.plugin.Stats$GraphFrame       -> sun.tools.jconsole.TimeComboBox                    JDK internal API (jdk.jconsole)
+```
+
+```
 jsp-2.1-6.1.14.jar -> JDK removed internal API
 jsp-2.1-6.1.14.jar -> java.xml
    com.sun.appserv.ClassLoaderUtil                    -> sun.misc.URLClassPath                              JDK internal API (JDK removed internal API)
@@ -337,12 +373,25 @@ jsp-2.1-6.1.14.jar -> java.xml
    org.apache.taglibs.standard.tag.common.xml.JSTLXPathImpl -> com.sun.org.apache.xpath.internal.jaxp.JAXPVariableStack JDK internal API (java.xml)
    org.apache.taglibs.standard.tag.common.xml.JSTLXPathImpl -> com.sun.org.apache.xpath.internal.objects.XNodeSet JDK internal API (java.xml)
    org.apache.taglibs.standard.tag.common.xml.JSTLXPathImpl -> com.sun.org.apache.xpath.internal.objects.XObject  JDK internal API (java.xml)
+```
+
+* this should not be included in the war
+* https://github.com/geonetwork/core-geonetwork/issues/1912
+
+
+```
 leveldb-0.2.jar -> java.base
    org.iq80.leveldb.util.ByteBufferSupport            -> sun.nio.ch.FileChannelImpl                         JDK internal API (java.base)
+```
+
+```
 metrics-core-3.0.2.jar -> jdk.unsupported
    com.codahale.metrics.Striped64                     -> sun.misc.Unsafe                                    JDK internal API (jdk.unsupported)
    com.codahale.metrics.Striped64$1                   -> sun.misc.Unsafe                                    JDK internal API (jdk.unsupported)
    com.codahale.metrics.Striped64$Cell                -> sun.misc.Unsafe                                    JDK internal API (jdk.unsupported)
+```
+
+```
 scala-library-2.9.1.jar -> jdk.unsupported
    scala.concurrent.forkjoin.ForkJoinPool             -> sun.misc.Unsafe                                    JDK internal API (jdk.unsupported)
    scala.concurrent.forkjoin.ForkJoinPool$1           -> sun.misc.Unsafe                                    JDK internal API (jdk.unsupported)
@@ -352,17 +401,34 @@ scala-library-2.9.1.jar -> jdk.unsupported
    scala.concurrent.forkjoin.ForkJoinWorkerThread$1   -> sun.misc.Unsafe                                    JDK internal API (jdk.unsupported)
    scala.concurrent.forkjoin.LinkedTransferQueue      -> sun.misc.Unsafe                                    JDK internal API (jdk.unsupported)
    scala.concurrent.forkjoin.LinkedTransferQueue$1    -> sun.misc.Unsafe                                    JDK internal API (jdk.unsupported)
+```
+
+* what is scala used for?
+
+```
 soap-2.3.1.jar -> java.base
    org.apache.soap.util.net.SSLUtils                  -> sun.net.www.protocol.http.HttpURLConnection        JDK internal API (java.base)
+```
+* Upgrade to Jakarta dependency
+* Use provided scope if this is expected to be included by tomcat or jetty
+
+```
 spring-core-4.3.0.RELEASE.jar -> jdk.unsupported
    org.springframework.objenesis.instantiator.sun.UnsafeFactoryInstantiator -> sun.misc.Unsafe                                    JDK internal API (jdk.unsupported)
+```
+* upgrade to spring 5
+
+```
 xom-1.1.jar -> java.xml
    nu.xom.JDK15XML1_0Parser                           -> com.sun.org.apache.xerces.internal.parsers.DTDConfiguration JDK internal API (java.xml)
    nu.xom.JDK15XML1_0Parser                           -> com.sun.org.apache.xerces.internal.parsers.SAXParser JDK internal API (java.xml)
    nu.xom.JDK15XML1_0Parser                           -> com.sun.org.apache.xerces.internal.util.SecurityManager JDK internal API (java.xml)
-   nu.xom.JDK15XML1_0Parser                           -> com.sun.org.apache.xerces.internal.xni.parser.XMLParserConfiguration JDK internal API (java.xml)
+   nu.xom.JDK15XML1_0Parser                           -> com.sun.org.apache.xerces.internal.xni.parser.XMLParserConfiguration JDK internal API 
+(java.xml)
 ```
 
+* http://www.xom.nu
+* version 1.3.5 should work according to release notes
 
 # Proposal Type: 
 
