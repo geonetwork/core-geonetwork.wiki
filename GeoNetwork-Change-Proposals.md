@@ -43,10 +43,17 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<th>Status</th>
 	</tr>
 	<tr>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Java-11-Compatibility">Java 11 Compatibility</a></td>
+		<td>2020-07-7</td>
+		<td>4.0.0</td>
+		<td>María Arias de Reyna, Jody Garnett</td>
+		<td>In progress</td>
+	</tr>
+	<tr>
 		<td><a href="
 https://github.com/geonetwork/core-geonetwork/wiki/Resolve-competing-web-module-war-definitions">Resolve competing web module war definitions</a></td>
 		<td>2020-07-7</td>
-		<td>All active versions</td>
+		<td>3.12.0</td>
 		<td>Jody Garnett</td>
 		<td></td>
 	</tr>
@@ -54,17 +61,9 @@ https://github.com/geonetwork/core-geonetwork/wiki/Resolve-competing-web-module-
 		<td><a href="
 https://github.com/geonetwork/core-geonetwork/wiki/Use-unpack-to-support-use-of-schema-plugins-as-artifacts">Use unpack to support use of schema plugins as artifacts</a></td>
 		<td>2020-05-20</td>
-		<td>All active versions</td>
+		<td>3.12.0</td>
 		<td>Jody Garnett</td>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/issues/4724">In progress</a></td>
-	</tr>
-	<tr>
-		<td><a href="
-https://github.com/geonetwork/core-geonetwork/wiki/Host-Geonetwork-artifacts-on-repo.osgeo.org-(Nexus-Artifactory-Repo)">Host Geonetwork artifacts on repo.osgeo.org</a></td>
-		<td>2020-04-21</td>
-		<td>All active versions</td>
-		<td>Marco Lechner, Jody Garnett</td>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/issues/4618">In progress</a></td>
 	</tr>
 	<tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/community-module">Community module</a></td>
@@ -94,7 +93,7 @@ https://github.com/geonetwork/core-geonetwork/wiki/Host-Geonetwork-artifacts-on-
 		<td>Landry Breuil</td>
 		<td>In Progress</td>
 	</tr>
-<tr>   
+        <tr>   
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Use-iso19110-in-GetFeatureinfo-response-visualisation">Use featurecatalog to improve featureinfo visualisation</a></td>
 		<td>2017-05-19</td>
 		<td>3.4.0</td>
@@ -130,6 +129,28 @@ https://github.com/geonetwork/core-geonetwork/wiki/Host-Geonetwork-artifacts-on-
 	</tr>
 </table>
 
+
+<a name="a3.12.0release"/>
+
+## 3.12.0 release
+
+<table>
+	<tr>
+		<th>Proposal</th>
+		<th>Date</th>
+		<th>Target version</th>
+		<th>Author(s)</th>
+		<th>Status</th>
+	</tr>
+	<tr>
+		<td><a href="
+https://github.com/geonetwork/core-geonetwork/wiki/Host-Geonetwork-artifacts-on-repo.osgeo.org-(Nexus-Artifactory-Repo)">Host Geonetwork artifacts on repo.osgeo.org</a></td>
+		<td>2020-04-21</td>
+		<td>All active versions</td>
+		<td>Marco Lechner, Jody Garnett</td>
+		<td>Motion passed</td>
+	</tr>
+</table>
 
 <a name="a3.10.0release"/>
 
