@@ -148,7 +148,7 @@ https://github.com/geonetwork/core-geonetwork/wiki/Host-Geonetwork-artifacts-on-
 		<td>2020-04-21</td>
 		<td>All active versions</td>
 		<td>Marco Lechner, Jody Garnett</td>
-		<td>Motion passed</td>
+		<td>Motion passed - Done</td>
 	</tr>
 </table>
 
