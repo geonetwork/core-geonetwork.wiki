@@ -475,7 +475,7 @@ Vote Proposed: 14 July 2020
 * [ ] Francois Prunayre
 * [ ] Jeroen Ticheler
 * [ ] Jesse Eichar
-* [ ] Jose Garcia
+* [x] Jose Garcia
 * [ ] Paul van Genuchten
 * [ ] Simon Pigot
 * [ ] Jo Cook
