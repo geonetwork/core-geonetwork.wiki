@@ -77,6 +77,17 @@ Discussion:
   
   This represent an improvement for developers as `process-resources` is no longer be required to pick up changes. However there is a duplication of effort, and there may be some frustration testing the `war` bundle as a result.
 
+  Example:
+
+  1. If you were using `jetty:run` and `process-resources` to try out a schematron rule change
+  2. And then packaged a war for a customer
+  3. You would of missed out including your rule change in the war
+
+  To fix:
+
+  4. Use `mvn install` to package the schema plugin into `jar` and `zip` files in the local maven repository
+  5. And then package war for customer (it will pick up the rule change which is provided by schema plugin `zip` artifact)
+
 * Consider use of web context to replace use of filters, have multiple `jetty-context.xml` files to test different `dev`, `prod`, `inspire`.
   
   The use of `jetty:run` is primarily used with `dev` filter. The `war:war` makes use of `prod` and `inspire` filters are used to produce distinct `war` bundles.
@@ -90,6 +101,10 @@ Discussion:
 * Q: Is it desirable to keep `data geonetwork` and `gn` database?
   
   A: Yes, see above.
+
+* How to handle schema plugins `sch` files being compiled into `xslt` files when GeoNetwork first starts up?
+  
+  If `jetty:run` is using schema plugin directly to ideally generate `xlsx` into a different location to avoid both the risk of accidental commit and accidentally including these files is generated war.
 
 ### migrate
 
