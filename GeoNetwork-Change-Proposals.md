@@ -58,14 +58,6 @@ https://github.com/geonetwork/core-geonetwork/wiki/Resolve-competing-web-module-
 		<td></td>
 	</tr>
 	<tr>
-		<td><a href="
-https://github.com/geonetwork/core-geonetwork/wiki/Use-unpack-to-support-use-of-schema-plugins-as-artifacts">Use unpack to support use of schema plugins as artifacts</a></td>
-		<td>2020-05-20</td>
-		<td>3.12.0</td>
-		<td>Jody Garnett</td>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/issues/4724">In progress</a></td>
-	</tr>
-	<tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/community-module">Community module</a></td>
 		<td>2014-06-23</td>
 		<td>future</td>
@@ -149,6 +141,14 @@ https://github.com/geonetwork/core-geonetwork/wiki/Host-Geonetwork-artifacts-on-
 		<td>All active versions</td>
 		<td>Marco Lechner, Jody Garnett</td>
 		<td>Motion passed - Done</td>
+	</tr>
+	<tr>
+		<td><a href="
+https://github.com/geonetwork/core-geonetwork/wiki/Use-unpack-to-support-use-of-schema-plugins-as-artifacts">Use unpack to support use of schema plugins as artifacts</a></td>
+		<td>2020-05-20</td>
+		<td>3.12.0</td>
+		<td>Jody Garnett</td>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/issues/4724">In progress</a></td>
 	</tr>
 </table>
 
