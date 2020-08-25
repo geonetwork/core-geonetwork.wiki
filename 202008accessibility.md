@@ -26,3 +26,7 @@ Sorry I can't make it editable for some reason!
 * Create GitHub issues for the problems
 * Fix them :-) 
 
+# Accessibility Pull Requests (with the prefix `[a11y]`)
+* [a11y] Combine GN logo and name in one link in the top menu (https://github.com/geonetwork/core-geonetwork/pull/4950)
+* [a11y] Improved accessibility of map panels (https://github.com/geonetwork/core-geonetwork/pull/4941)
+* [a11y] Improvements to the accessibility of the user feedback options and screens (https://github.com/geonetwork/core-geonetwork/pull/4937)
