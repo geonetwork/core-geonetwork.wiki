@@ -1,6 +1,6 @@
 # When & Where?
 
-* 12th to 16th October (or a couple of days
+* 12th to 16th October (or a couple of days depending on your availability)
 * The sprint will be remote but some of us on **Tuesday/Wednesday** (Olivier, Florent, Christophe, Francois) join at the farm (https://latitferme.bio/), 321, Route de la Mollière, Saint-Pierre-de-Genebroz, Chambéry, Savoie, Auvergne-Rhône-Alpes, France
 
 
