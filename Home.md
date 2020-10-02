@@ -16,7 +16,7 @@ Welcome to the core-geonetwork wiki!
 
 ## Coming events 
 
-* [[GeoNetwork UI & microservices codesprint October 2020]]
+* [[GeoNetwork UI and microservices codesprint October 2020]]
 
 ## Past events 
 
