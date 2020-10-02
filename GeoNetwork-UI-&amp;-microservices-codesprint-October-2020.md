@@ -18,7 +18,6 @@
 
 # Agenda
 
-## Sprint goals
 
 * https://github.com/geonetwork/geonetwork-microservices
 * https://github.com/geonetwork/geonetwork-ui
