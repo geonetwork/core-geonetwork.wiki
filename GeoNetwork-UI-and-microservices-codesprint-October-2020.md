@@ -10,6 +10,7 @@
 * Florent - Tuesday, Wednesday
 * Olivier - Tuesday, Wednesday
 * Christophe - Tuesday, Wednesday
+* Michel - 
 * ?
 
 # Sponsors
