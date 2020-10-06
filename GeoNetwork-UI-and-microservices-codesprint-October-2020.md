@@ -20,5 +20,7 @@
 # Agenda
 
 
+![](https://github.com/geonetwork/geonetwork-microservices/raw/main/doc/img/gnmicroservices.svg)
+
 * https://github.com/geonetwork/geonetwork-microservices
 * https://github.com/geonetwork/geonetwork-ui
