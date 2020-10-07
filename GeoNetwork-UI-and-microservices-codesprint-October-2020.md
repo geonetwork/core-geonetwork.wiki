@@ -39,7 +39,6 @@ The focus here is to design the organization of the infrastructure (gateway, con
 The roadmap will be defined in:
 https://github.com/geonetwork/geonetwork-microservices/projects/1
 
-
 ## GeoNetwork UI
 
 Current objective here is to be able to embed easily GeoNetwork in third party application using WebComponents.
@@ -63,5 +62,17 @@ Questions:
 The roadmap is defined in:
 https://github.com/geonetwork/geonetwork-ui/wiki/Roadmap
 
+## GeoNetwork UI2
 
+When splitting in microservices, e.g. Public UI, Editor, Admin, Harvesting, Login/personal profile. We want to share common layout aspects between applications. Some applications are based on clientside Angular, some on serverside html generation. Can we adopt a templating technology which can run on client and serverside? 
 
+Technologies
+- Angular applications
+- Generic error pages 403,404,500, html representation should include geonetwork header/footer. 
+- html-representation of OpenAPI-Records (aka landing pages / no-js interface)
+
+Technology options
+- Embed Angular widgets in a serverside rendered html page including header-footer
+- Serverside Angular
+- Duplicate header/footer
+- ...
