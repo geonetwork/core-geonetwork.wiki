@@ -74,5 +74,5 @@ Rendered components
 Technology options
 - Embed Angular widgets in a serverside rendered html page including header-footer
 - Serverside Angular
-- Duplicate header/footer
+- xslt/jsp/freemarker
 - ...
