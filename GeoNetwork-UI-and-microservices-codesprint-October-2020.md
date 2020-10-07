@@ -66,9 +66,9 @@ https://github.com/geonetwork/geonetwork-ui/wiki/Roadmap
 
 When splitting in microservices, e.g. Public UI, Editor, Admin, Harvesting, Login/personal profile. We want to share common layout aspects between applications. Some applications are based on clientside Angular, some on serverside html generation. Can we adopt a templating technology which can run on client and serverside? 
 
-Technologies
+Rendered components
 - Angular applications
-- Generic error pages 403,404,500, html representation should include geonetwork header/footer. 
+- Generic error pages 403,404,500
 - html-representation of OpenAPI-Records (aka landing pages / no-js interface)
 
 Technology options
