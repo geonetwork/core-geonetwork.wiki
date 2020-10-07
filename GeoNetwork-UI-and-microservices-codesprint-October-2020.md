@@ -12,6 +12,7 @@
 * Christophe - Tuesday, Wednesday
 * Michel - Tuesday, Wednesday
 * Jose - Tuesday, Wednesday
+* ...
 
 # Sponsors
 
