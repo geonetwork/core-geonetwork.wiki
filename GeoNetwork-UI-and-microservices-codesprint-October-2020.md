@@ -17,6 +17,7 @@
 # Sponsors
 
 * EEA https://sdi.eea.europa.eu/
+* Ifremer https://sextant.ifremer.fr/
 
 # Agenda
 
