@@ -34,8 +34,8 @@ The overall idea:
 
 The focus here is to design the organization of the infrastructure (gateway, config), make the project easy to work with (docker container?) and focus on some of the main components:
 * Infrastructure components & docker - Gabriel
-* Searching app (Elasticsearch endpoint + OGC API Record endpoint) - Jose, Christophe, Francois, Paul
 * Authorizing app - Christophe, Gabriel
+* Searching app (Elasticsearch endpoint + OGC API Record endpoint) - Jose, Christophe, Francois, Paul
 * Lower priority
   * Formatting app (relates to OGC API records)
   * Indexing app
