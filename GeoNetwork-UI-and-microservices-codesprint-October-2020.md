@@ -54,6 +54,8 @@ Current objective here is to be able to embed easily GeoNetwork in third party a
 
 The work planned is:
 * Global requirements (i18n) - Olivier, Florent
+* XSRF
+* CSS size
 * Mockup of the following UC - Michel
 * UC - Olivier, Florent
   * UC 1 / Simple list of records
@@ -61,7 +63,7 @@ The work planned is:
   * UC 3 / Category entry page (one facet/one icon/one number <> list of records)
 
 Questions:
-* Can webcomponent create a popup over the entire page?
+* Can webcomponent create a popup over the entire page? Yes
 * How to make 2 webcomponent interacts (eg. facet list/record list)
 
 The roadmap is defined in:
