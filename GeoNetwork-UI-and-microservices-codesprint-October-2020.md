@@ -98,7 +98,7 @@ Michel, Olivier and Florent made progress on the https://github.com/geonetwork/g
 * Creating webcomponents to embed a simple list of results and simple aggregation with numbers in third party apps.
 
 
-
+Thanks to all contributors and to EEA & Ifremer sponsoring the event. 
 
  
 
