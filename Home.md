@@ -16,10 +16,10 @@ Welcome to the core-geonetwork wiki!
 
 ## Coming events 
 
-* [[GeoNetwork UI and microservices codesprint October 2020]]
-
 ## Past events 
 
+
+* [[GeoNetwork UI and microservices codesprint October 2020]]
 * [[Bolsena 2020]] - work from home edition!
 * [[GeoNetwork online user meeting 23 June 2020]]
 * [[GeoNetwork client app building blocks codesprint 1st and 2nd June 2020]]
