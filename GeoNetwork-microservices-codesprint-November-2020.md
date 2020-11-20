@@ -34,9 +34,8 @@ To start it with all services, use docker-compose and then start the search serv
 Tasks:
 
 * Security / Add edit/view groups in JWT and add it in [ElasticSearchProxy](https://github.com/geonetwork/geonetwork-microservices/blob/main/modules/library/common-search/src/main/java/org/fao/geonet/common/search/ElasticSearchProxy.java#L122-L123) - Christophe
-* OGC API records
-
- 
+* OGC API records - Jose & Francois
+* Tests
 
 
  
