@@ -38,5 +38,9 @@ Tasks:
 * Tests
 
 
+
+# Summary
+
+See https://github.com/geonetwork/geonetwork-microservices/pull/23
  
 
