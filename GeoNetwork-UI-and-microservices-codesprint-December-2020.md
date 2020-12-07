@@ -8,7 +8,9 @@
 * Francois - full week
 * Florent - 2 days
 * Laure-Hélène - 2 days
-* ...
+* Jose 
+* Paul 
+* Michel 
 
 # Sponsors
 
