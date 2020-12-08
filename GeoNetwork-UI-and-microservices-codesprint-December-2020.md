@@ -59,6 +59,11 @@ Use cases:
 
 * Discussion on current status?
 
+
+## Tasks
+
+* GN4 Add API Languages https://github.com/geonetwork/core-geonetwork/blob/master/domain/src/main/java/org/fao/geonet/domain/Language.java
+
 # Summary
  
 
