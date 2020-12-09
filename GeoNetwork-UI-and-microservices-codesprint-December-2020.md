@@ -60,9 +60,11 @@ Use cases:
 ## GN-Cloud
 
 * Discussion on current status?
+* Clean up exception and use multilingual error
+* Fix log in tests (make travis fails)
+ 
 
-
-## Tasks
+## GN4 Tasks
 
 * GN4 Add API Languages https://github.com/geonetwork/core-geonetwork/blob/master/domain/src/main/java/org/fao/geonet/domain/Language.java
 
