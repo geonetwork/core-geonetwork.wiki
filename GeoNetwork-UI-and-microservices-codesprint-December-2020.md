@@ -79,13 +79,19 @@ Use cases:
 
 * Discussion on current status? 
   * https://github.com/geonetwork/geonetwork-ui/discussions
+* Tasks
+ * Web components / gn-results-list / Fix duplicates on results and make it work if more than one component in a page ie. support multiple search states (Florent)
+ * Web components / gn-results-list / Listen to attribute change and trigger events?
+ * CSS variables / illustrate with a examples ?
+ * - to be defined based on discussion - ...
 
 
 ## GN-Cloud
 
 * Discussion on current status?
-* Clean up exception and use multilingual error
-* Fix log in tests (make travis fails)
+* Tasks
+ * Clean up exception and use multilingual error
+ * Fix log in tests (make travis fails)
  
 
 ## GN4 Tasks
