@@ -92,6 +92,7 @@ Use cases:
 * Tasks
   * Clean up exception and use multilingual error
   * Fix log in tests (make travis fails)
+  * HATEOAS ?
  
 
 ## GN4 Tasks
