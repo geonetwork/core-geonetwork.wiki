@@ -8,9 +8,9 @@
 * Francois - full week
 * Florent - 2 days
 * Laure-Hélène - 2 days
-* Jose 
-* Paul 
-* Michel 
+* Jose - about 2 days
+* Paul - about 2 days
+* Michel - about 2 days
 
 # Sponsors
 
@@ -18,24 +18,32 @@
 
 # Agenda
 
-The main idea of this sprint is to define a common approach for UI apps.
+The main idea of this sprint is to define a common approach for UI apps and set up the building blocks to have a consistent experience when using GN-UI and GN-Cloud.
 
 We have 2 types of apps:
-* GN-UI - JS based 
-* API producing HTML page - mainly OGC-API record focusing on landing page for catalogue(+portals) (named collections) and records (named items).
+* GN-UI - JS app https://github.com/geonetwork/geonetwork-ui 
+* API producing HTML page - mainly OGC-API record focusing on landing page for catalogue(+portals) (named collections) and records (named items). https://github.com/geonetwork/geonetwork-microservices/pull/23
 
 
 ## Can we share resources?
 
 Templates that can be used in services producing HTML (eg. OGC API Record) and GN-UI components (https://github.com/geonetwork/geonetwork-microservices/issues/17) 
 
-* How to share HTML?
-* How to share styles? or tailwind rules?
+* Can we share HTML? 
+  * What to share? https://github.com/geonetwork/geonetwork-ui/blob/master/apps/search/src/index.html
+   * Header
+   * Top toolbar
+   * Footer
+  * How?
+* How to share styles or tailwind rules?
 * How to share translations? (https://github.com/geonetwork/geonetwork-microservices/issues/25)
   * Common translation key scheme
   * Transifex setup?
 
+## Themes
+
 Can we create a theme? How?
+
 Theme is composed of:
 * Header
 * Footer
@@ -43,6 +51,19 @@ Theme is composed of:
 
 Resources:
 * https://github.com/geonetwork/geonetwork-microservices/blob/ogcapirecords/modules/library/common-view/src/main/resources/xslt/core/themes/default/theme.xsl
+
+
+## UI Configuration
+
+GN-UI will allow developers to more easily create custom apps.
+Anyway, with portals and custom UI config in v3 and 4, quite some projects are using it to easily customized the main app.
+
+* Should we reuse part/all of GN UI config in GN-UI main app?
+   * + can allow adoption of GN-UI of simple UI at early stage 
+   * + will help transitionning from GN to GN-UI
+   * - GN UI config is maybe not perfect - and we can improve
+
+
 
 ## How to use GN-UI in GN-Cloud?
 
@@ -56,6 +77,8 @@ Use cases:
 ## GN-UI
 
 * Discussion on current status? 
+  * https://github.com/geonetwork/geonetwork-ui/discussions
+
 
 ## GN-Cloud
 
