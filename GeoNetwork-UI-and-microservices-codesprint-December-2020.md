@@ -32,6 +32,8 @@ Templates that can be used in services producing HTML (eg. OGC API Record) and G
 * How to share HTML?
 * How to share styles? or tailwind rules?
 * How to share translations? (https://github.com/geonetwork/geonetwork-microservices/issues/25)
+ * Common translation key scheme
+ * Transifex setup?
 
 Can we create a theme? How?
 Theme is composed of:
