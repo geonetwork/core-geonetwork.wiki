@@ -58,10 +58,10 @@ Resources:
 GN-UI will allow developers to more easily create custom apps.
 Anyway, with portals and custom UI config in v3 and 4, quite some projects are using it to easily customized the main app.
 
-* Should we reuse part/all of GN UI config in GN-UI main app?
-   * `+` can allow adoption of GN-UI of simple UI at early stage 
+* Should we reuse part/all of GN UI config in GN-UI main app? (we already use the facet config)
+   * `+` can allow adoption of GN-UI for simple use case at early stage 
    * `+` will help transitionning from GN to GN-UI
-   * `-` GN UI config is maybe not perfect - and we can improve
+   * `-` GN UI config is maybe not perfect - "too complicated", "too many things", "not enough"
    * If we use it, webcomponents should also be configurable directly with simple parameter
 
 
