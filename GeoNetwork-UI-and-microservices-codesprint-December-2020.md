@@ -40,7 +40,7 @@ Templates that can be used in services producing HTML (eg. OGC API Record) and G
    * Top toolbar
    * Footer
   * How?
-* How to share styles or tailwind rules?
+* How to share styles or tailwind rules? Icons (currently using SVG path)?
 * How to share translations? (https://github.com/geonetwork/geonetwork-microservices/issues/25)
   * Common translation key scheme
   * Transifex setup?
