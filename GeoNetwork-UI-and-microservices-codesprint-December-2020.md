@@ -90,11 +90,22 @@ Use cases:
 ## GN-Cloud
 
 * Discussion on current status?
-* Tasks
-  * Clean up exception and use multilingual error
-  * Fix log in tests (make travis fails)
-  * HATEOAS ?
- 
+
+### OGC API
+
+* Clean up exception and use multilingual error
+* HATEOAS ?
+
+
+### Logging
+
+Fix log in tests (make travis fails)
+
+* Setup log level for tests. It looks like adding `@SpringBootTest` in AuthenticationTest + test/resources/bootstrap.yml with `logging.level.*=ERROR` set up log for spring boot test but it is probably not needed. Check how to init spring test only. application.properties does not look to be taken in account
+* Check how to use https://projectlombok.org/features/log
+* In ElasticSearchProxy use it for logging in HandleRequest in debug mode ES request sent, status code and errors. Same for auth?
+* Write a short guideline in README if any recommendations needed
+
 
 ## GN4 Tasks
 
