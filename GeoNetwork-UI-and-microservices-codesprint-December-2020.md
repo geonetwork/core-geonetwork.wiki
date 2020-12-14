@@ -6,9 +6,10 @@
 # Who?
 
 * Francois - full week
+* Jose - about 2 days
+* Pierre - 2 days
 * Florent - 2 days
 * Laure-Hélène - 2 days
-* Jose - about 2 days
 * Paul - about 2 days
 * Michel - about 2 days
 
