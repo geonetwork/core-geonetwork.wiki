@@ -5,8 +5,10 @@
 
 # Who?
 
+Monday-Tuesday
 * Francois - full week
 * Jose - about 2 days
+Wednesday-Thursday
 * Pierre - 2 days
 * Florent - 2 days
 * Laure-Hélène - 2 days
