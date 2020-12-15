@@ -30,9 +30,9 @@ We have 2 types of apps:
 * API producing HTML page - mainly OGC-API record focusing on landing page for catalogue(+portals) (named collections) and records (named items). https://github.com/geonetwork/geonetwork-microservices/pull/23
 
 
-## Can we share resources?
+## Can we share resources in both app?
 
-Templates that can be used in services producing HTML (eg. OGC API Record) and GN-UI components (https://github.com/geonetwork/geonetwork-microservices/issues/17) 
+Templates that can be used in services producing HTML (eg. OGC API Record) and GN-UI components (https://github.com/geonetwork/geonetwork-microservices/issues/17). It is required to share design rule to make user experience consistent. 
 
 * Can we share HTML? 
   * What to share? https://github.com/geonetwork/geonetwork-ui/blob/master/apps/search/src/index.html
@@ -42,17 +42,20 @@ Templates that can be used in services producing HTML (eg. OGC API Record) and G
   * How?
 * How to share styles or tailwind rules? Icons (currently using SVG path)?
 * How to share translations? (https://github.com/geonetwork/geonetwork-microservices/issues/25)
-  * Common translation key scheme
-  * Transifex setup?
+  * Common translation key scheme eg. signin.button.label, facet.action.negative, search.page.action.next ....
+  * Transifex? If yes which project is the ref? GN-UI with a JSON file and GN-Cloud has a mechanism to convert translations as .properties ?
+
 
 ## Themes
 
 Can we create a theme? How?
 
-Theme is composed of:
+In GeoNetwork 3/4, there is some kind of skin/theme which is composed of:
 * Header
 * Footer
 * CSS variables?
+
+Is this something to keep and improve?
 
 Resources:
 * https://github.com/geonetwork/geonetwork-microservices/blob/ogcapirecords/modules/library/common-view/src/main/resources/xslt/core/themes/default/theme.xsl
@@ -61,7 +64,7 @@ Resources:
 ## UI Configuration
 
 GN-UI will allow developers to more easily create custom apps.
-Anyway, with portals and custom UI config in v3 and 4, quite some projects are using it to easily customized the main app.
+BTW, with portals and custom UI config in v3 and 4, quite some projects are using it to easily customized the main app.
 
 * Should we reuse part/all of GN UI config in GN-UI main app? (we already use the facet config)
    * `+` can allow adoption of GN-UI for simple use case at early stage 
@@ -73,11 +76,16 @@ Anyway, with portals and custom UI config in v3 and 4, quite some projects are u
 
 ## How to use GN-UI in GN-Cloud?
 
-Service producing HTML may want to embed GN-UI component. How to do? 
+Service producing HTML may want to embed GN-UI component. 
 
 Use cases:
+
 * in the landing page a component rendering the bounding box of the record in a map, the data (eg. WMS) of the record in a map => Create a record-data-viewer component ?
 * in results, display humanized date based on UI configuration?
+
+How to do? 
+
+* Specific build? How to init component?
 
 
 ## GN-UI
@@ -85,9 +93,12 @@ Use cases:
 * Discussion on current status? 
    * https://github.com/geonetwork/geonetwork-ui/discussions
 * Tasks
-  * Web components / gn-results-list / Fix duplicates on results and make it work if more than one component in a page ie. support multiple search states (Florent)
-  * Web components / gn-results-list / Listen to attribute change and trigger events?
-  * CSS variables / illustrate with a examples ?
+  * Web components / gn-results-list / Fix duplicates on results (Florent) https://apps.titellus.net/eea-test/forest/fiseabout.html _search is called twice.
+  * Web components / gn-results-list / Add support for more than one component in the same page ie. support multiple search states (Florent)
+  * Web components / gn-results-list / Listen to attribute change and trigger component refresh - eg. change number of record, filter
+  * Facet / Make it work on search app (Laure Hélène) 
+  * If GN4 does not have a default UI config (https://apps.titellus.net/geonetwork/srv/api/ui/srv), web component partially initialized - error logged in console
+  * CSS variables / illustrate with examples ?
   * - to be defined based on discussion - ...
 
 
@@ -97,8 +108,10 @@ Use cases:
 
 ### OGC API
 
+* Logging
 * Clean up exception and use multilingual error
 * HATEOAS ?
+* Model for index document
 
 
 ### Logging
