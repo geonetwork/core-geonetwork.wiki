@@ -30,6 +30,19 @@ We have 2 types of apps:
 * GN-Cloud API producing HTML page - mainly OGC-API record focusing on landing page for catalogue(+portals) (named collections) and records (named items). https://github.com/geonetwork/geonetwork-microservices/pull/23
 
 
+This situation is quite similar with current apps - the angularjs app and the formatters producing HTML (+ the "no JS" UI).
+Formatters, if JS is loaded can have some dynamic elements eg. related resources, humanize dates
+Formatters link to the AngularJS app "access to the portal" and some predefined search eg. click on keyword. See https://apps.titellus.net/geonetwork/srv/api/records/64b34cd9-05b4-4e18-8e7b-15394d3fdb5c
+
+Currently what is shared:
+* CSS config from admin
+* UI config from admin
+* HTML is not, header and footer limited in formatters
+
+Can we improve that situation and navigation from one to another?
+Is permalink for a record, the formatter (ie. the OGC API Record landing page)? or the JS app.
+
+
 ## Can we share resources in both app?
 
 Templates that can be used in services producing HTML (eg. OGC API Record) and GN-UI components (https://github.com/geonetwork/geonetwork-microservices/issues/17). It is required to share design rule to make user experience consistent. 
@@ -37,12 +50,12 @@ Templates that can be used in services producing HTML (eg. OGC API Record) and G
 * Can we share HTML? 
   * What to share? https://github.com/geonetwork/geonetwork-ui/blob/master/apps/search/src/index.html
    * Header
-   * Top toolbar
    * Footer
+   * Top toolbar?
   * How?
 * How to share styles or tailwind rules? Icons (currently using SVG path)?
 * How to share translations? (https://github.com/geonetwork/geonetwork-microservices/issues/25)
-  * Common translation key scheme eg. signin.button.label, facet.action.negative, search.page.action.next ....
+  * Common translation key scheme eg. signin.button.label, facet.action.allExceptThis, search.page.action.next ....
   * Transifex? If yes which project is the ref? GN-UI with a JSON file and GN-Cloud has a mechanism to convert translations as .properties ?
 
 
@@ -50,7 +63,7 @@ Templates that can be used in services producing HTML (eg. OGC API Record) and G
 
 Can we create a theme? How?
 
-In GeoNetwork 3/4, there is some kind of skin/theme which is composed of:
+In GeoNetwork 3 and 4, there is some kind of skin/theme which is composed of:
 * Header
 * Footer
 * CSS variables?
@@ -58,12 +71,13 @@ In GeoNetwork 3/4, there is some kind of skin/theme which is composed of:
 Is this something to keep and improve?
 
 Resources:
+* https://tailwindcss.com/docs/theme
 * https://github.com/geonetwork/geonetwork-microservices/blob/ogcapirecords/modules/library/common-view/src/main/resources/xslt/core/themes/default/theme.xsl
 
 
 ## UI Configuration
 
-GN-UI will allow developers to more easily create custom apps.
+GN-UI will allow developers to more easily create custom apps with components, "a sort of GeoNetwork Lego".
 BTW, with portals and custom UI config in v3 and 4, quite some projects are using it to easily customized the main app.
 
 * Should we reuse part/all of GN UI config in GN-UI main app? (we already use the facet config)
@@ -85,18 +99,18 @@ Use cases:
 
 How to do? 
 
-* Specific build? How to init component?
+* Specific build? How to init component? Do we have to use only WebComponents?
 
 
 ## GN-UI
 
 * Discussion on current status? 
-   * https://github.com/geonetwork/geonetwork-ui/discussions
+   * https://github.com/geonetwork/geonetwork-ui/discussions (datafeeder form, basic components)
 * Tasks
   * Web components / gn-results-list / Fix duplicates on results (Florent) https://apps.titellus.net/eea-test/forest/fiseabout.html _search is called twice.
   * Web components / gn-results-list / Add support for more than one component in the same page ie. support multiple search states (Florent)
-  * Web components / gn-results-list / Listen to attribute change and trigger component refresh - eg. change number of record, filter
-  * Facet / Make it work on search app (Laure Hélène) 
+  * Web components / gn-results-list / Listen to attribute change and trigger component refresh - eg. change number of records, filter 
+  * Facet / Make it work on search app? (Laure Hélène) https://apps.titellus.net/catalog/gn-ui/search/
   * If GN4 does not have a default UI config (https://apps.titellus.net/geonetwork/srv/api/ui/srv), web component partially initialized - error logged in console
   * CSS variables / illustrate with examples ?
   * - to be defined based on discussion - ...
@@ -108,10 +122,10 @@ How to do?
 
 ### OGC API
 
-* Logging
 * Clean up exception and use multilingual error
-* HATEOAS ?
+* HATEOAS or not ?
 * Model for index document
+* Logging
 
 
 ### Logging
@@ -126,7 +140,7 @@ Fix log in tests (make travis fails)
 
 ## GN4 Tasks
 
-* GN4 Add API Languages https://github.com/geonetwork/core-geonetwork/blob/master/domain/src/main/java/org/fao/geonet/domain/Language.java
+* GN4 Add API Languages https://github.com/geonetwork/core-geonetwork/blob/master/domain/src/main/java/org/fao/geonet/domain/Language.java. UI language config should come from the Language table to avoid to define 2 to 3 letters code mapping in UI config.
 
 # Summary
  
