@@ -104,6 +104,7 @@ How to do?
 
 ## GN-UI
 
+* EEA next use case https://forest.eea.europa.eu/datacatalogue?
 * Discussion on current status? 
    * https://github.com/geonetwork/geonetwork-ui/discussions (datafeeder form, basic components)
 * Tasks
@@ -114,6 +115,7 @@ How to do?
   * If GN4 does not have a default UI config (https://apps.titellus.net/geonetwork/srv/api/ui/srv), web component partially initialized - error logged in console
   * CSS variables / illustrate with examples ?
   * - to be defined based on discussion - ...
+
 
 
 ## GN-Cloud
