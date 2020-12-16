@@ -27,7 +27,7 @@ The main idea of this sprint is to define a common approach for UI apps and set 
 
 We have 2 types of apps:
 * GN-UI - JS app https://github.com/geonetwork/geonetwork-ui 
-* API producing HTML page - mainly OGC-API record focusing on landing page for catalogue(+portals) (named collections) and records (named items). https://github.com/geonetwork/geonetwork-microservices/pull/23
+* GN-Cloud API producing HTML page - mainly OGC-API record focusing on landing page for catalogue(+portals) (named collections) and records (named items). https://github.com/geonetwork/geonetwork-microservices/pull/23
 
 
 ## Can we share resources in both app?
