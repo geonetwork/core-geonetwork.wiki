@@ -112,10 +112,17 @@ How to do?
   * Web components / gn-results-list / Add support for more than one component in the same page ie. support multiple search states (Florent)
   * Web components / gn-results-list / Listen to attribute change and trigger component refresh - eg. change number of records, filter 
   * Facet / Make it work on search app? (Laure Hélène) https://apps.titellus.net/catalog/gn-ui/search/
+  * Search / Fix translations
   * If GN4 does not have a default UI config (https://apps.titellus.net/geonetwork/srv/api/ui/srv), web component partially initialized - error logged in console
   * CSS variables / illustrate with examples ?
   * - to be defined based on discussion - ...
 
+
+New questions:
+* i18n / Loading multiple files
+* i18n / Duplicated keys on extraction
+* i18n / Organize in transifex
+* i18n / Clean up keys eg. app.context.name
 
 
 ## GN-Cloud
