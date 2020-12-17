@@ -1,4 +1,6 @@
-# Introducing new translation keys
+Below are some guidelines on how to work with translations when setting up new components in the scope of GeoNetwork.
+
+## Introducing new translation keys
 
 Decision to add a new key or use an existing one is a careful process. We try and maintain a balance between being specific enough and not overloading translators with many similar keys. A key should be specific enough so a **developer** can identify to what component it refers. Consider that transifex does not display the keys, but only the translated value in the default language (english).
 
@@ -8,7 +10,7 @@ Translation files are using the transifex json format and do not include any log
 
 We recommend not to use html tags inside translation values. Use of parameters is allowed, e.g. 'We found {{num}} result(s)'.
 
-# Updating translation keys
+## Updating translation keys
 
 **Updating keys should be minimized at all times** 
 
@@ -21,21 +23,21 @@ Other considerations:
 - Consider that Transifex does not support branches, patch releases should be able to benefit from upcoming minor releases.
 - Before removal, the code needs to be scanned on any occurrences of that key. 
 
-# Capitals and punctuation
+## Capitals and punctuation
 
 Translation values should include Capitals and Punctuation. Because these aspects may vary over languages (LTR/RTL).
 
 - Do not use CSS to Capitalize first letter of a translated string
 - Do not add punctuation in code, eg {{'title'|translate}}:
 
-# Language codes
+## Language codes
 
 Some of the standards used within GeoNetwork heavily depend on [3-letter ISO language codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes), in Transifex and on the web the [2 and 5 letter codes](https://www.w3.org/International/articles/language-tags/index.en) are more common maintained by IANA, W3C. For GeoNetwork we maintain the following conventions:
 
 - A mapping between 3 letter and 2-5 letter code should be available
 - We prefer to use the 2 letter code, unless introduction of the sub language is requested and maintained by a substantial community.
 
-# Working to a single language configuration and uniform language assignment
+## Working to a single language configuration and uniform language assignment
 
 New components should adopt a central language configuration. A component can however add the possibility to override that configuration by the end user. Current language is determined in this order
 
@@ -47,4 +49,15 @@ New components should adopt a central language configuration. A component can ho
 
 Some older services still use /srv/{lang}/service convention to request a language (using the 3 letter code), this should be considered similar as the ?l={lang} parameter (using 2-5 letter code).
 
+## Fall back mechanisms when translations are missing or not complete
+
+In general 2 cases of fall-back exist:
+
+### A language file in the requested language is not available. 
+
+This case should **not** cause a ajax request returning 404 file not found. Instead call a service locating the file, and if it does not exit, returns an empty document. Better approach is to grab all relevant language files and merge it into a single file to limit the number of requests.
+
+### A translation for the requested key in the current language is empty or not found
+
+Optimal approach is to fall-back to a configurable second (or third) language which is likely to have the key. If configuration is not an option, English is the most like candidate as a fall back language. Since we're using non-readably keys from version 4+, displaying the untranslated key is **not** an option anymore. Would be optimal if the application can log a warning to the logs about the missing translation. A client application would need to preload the current language and fall-back language(s) in order to be able to fall-back.
 
