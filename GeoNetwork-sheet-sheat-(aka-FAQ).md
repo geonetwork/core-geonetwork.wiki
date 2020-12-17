@@ -54,6 +54,20 @@ These days browsers prevent javascript to make cross domain requests if the remo
 
 These days browsers prevent inclusion of http resources in a https website. Many OGC services run on http and fail to be loaded when running GeoNetwork on https. Check if the service is also available on https. 
 
+## Search engine does not list my records
+
+Some things to check (use of the search engine tools is very useful here):
+
+- check if the site is available remotely
+- verify that the record landing pages are not throwing an error (/srv/api/records/{uuid})
+- register the sitemap (/srv/api/sitemap) at the search engines (to make search engines are aware that records exist)
+- check robots.txt to see if crawling is not blocked for some reason
+- Consider that search engines may use weeks or months to crawl and include the full catalogue content
+
+## [Google dataset search](https://datasetsearch.research.google.com) does not list my records
+
+Verify google search console to check for structured data parsing issues. And or use [structured data testing tool](https://search.google.com/structured-data/testing-tool).
+
 # Development
 
 ## Apply schema changes without restarting the application
@@ -71,7 +85,7 @@ mvn process-resources -DschemasCopy=true
 
 If you run GeoNetwork in a profile which added a custom schema plugin, add -Pprofile to the statement.
 
-### Java 11 and 8 on your machine
+## Java 11 and 8 on your machine
 
 Indicate mvn which java to use (should be 8)
 
@@ -79,7 +93,7 @@ Indicate mvn which java to use (should be 8)
 export JAVA_HOME=/Library/Java/JavaVirtualMachines/adoptopenjdk-8.jdk/Contents/Home
 ```
 
-### Customizing GeoNetwork locally with docker
+## Customizing GeoNetwork locally with docker
 
 Consider this setup i incidentally use to get started quickly without hassles
 
