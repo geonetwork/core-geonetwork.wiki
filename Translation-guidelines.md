@@ -4,6 +4,10 @@ Decision to add a new key or use an existing one is a careful process. We try an
 
 For future versions of the software (4+) we are leaving the aspect that keys should be human readable (the software will fall back to the english translation, not the key itself).
 
+Translation files are using the transifex json format and do not include any logics which may impact the functionality of the application. Unfortunately this is not the case for a substantial part of the current codebase, but should be considered for any upcoming developments
+
+We recommend not to use html tags inside translation values. Use of parameters is allowed, e.g. 'We found {{num}} result(s)'.
+
 # Updating translation keys
 
 **Updating keys should be minimized at all times** 
@@ -23,3 +27,11 @@ Translation values should include Capitals and Punctuation. Because these aspect
 
 - Do not use CSS to Capitalize first letter of a translated string
 - Do not add punctuation in code, eg {{'title'|translate}}:
+
+# Language codes
+
+Some of the standards used within GeoNetwork heavily depend on [3-letter ISO language codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes), in Transifex and on the web the [2 and 5 letter codes](https://www.w3.org/International/articles/language-tags/index.en) are more common maintained by IANA, W3C. For GeoNetwork we maintain the following conventions:
+
+- A mapping between 3 letter and 2-or-5 letter code should be available
+- We prefer to use the 2 letter code, unless introduction of the sub language is requested and maintained by a substantial community.
+
