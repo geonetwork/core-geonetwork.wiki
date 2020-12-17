@@ -1,10 +1,14 @@
 Below are some guidelines on how to work with translations when setting up new components in the scope of GeoNetwork.
 
+## Transifex
+
+We use [transifex](https://www.transifex.com/geonetwork/core-geonetwork/dashboard/) for our translations. Any component should at least load the [core](https://www.transifex.com/geonetwork/core-geonetwork/core) translations with the most common terms. On top of that a component may load [search](https://www.transifex.com/geonetwork/core-geonetwork/search), [editor](https://www.transifex.com/geonetwork/core-geonetwork/editor) or [admin](https://www.transifex.com/geonetwork/core-geonetwork/admin). Finally components can add a targeted translation file for their component only. Targeted translations exist for example for [schema-plugins](https://www.transifex.com/geonetwork/core-geonetwork/annexes--standards--iso19139--index).  
+
 ## Introducing new translation keys
 
-Decision to add a new key or use an existing one is a careful process. We try and maintain a balance between being specific enough and not overloading translators with many similar keys. A key should be specific enough so a **developer** can identify to what component it refers. Consider that transifex does not display the keys, but only the translated value in the default language (english).
+Decision to add a new key or use an existing one is a careful process. We try and maintain a balance between being specific enough and not overloading translators with many similar translations. A key should be specific enough so a **developer** can identify to what component it refers. Consider that transifex does not display keys, but only the translated value in the default language (english).
 
-For future versions of the software (4+) we are leaving the aspect that keys should be human readable (the software will fall back to the english translation, not the key itself).
+For future versions of the software (4+) we are leaving the aspect behind that keys should be human readable (the software will fall back to the english translation, not the key itself).
 
 Translation files are using the transifex json format and do not include any logics which may impact the functionality of the application. Unfortunately this is not the case for a substantial part of the current codebase, but should be considered for any upcoming developments
 
