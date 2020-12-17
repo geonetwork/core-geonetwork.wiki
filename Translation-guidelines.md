@@ -63,5 +63,5 @@ This case should **not** cause a ajax request returning 404 file not found. Inst
 
 ### A translation for the requested key in the current language is empty or not found
 
-Optimal approach is to fall-back to a configurable second (or third) language which is likely to have the key. If configuration is not an option, English is the most like candidate as a fall back language. Since we're using non-readably keys from version 4+, displaying the untranslated key is **not** an option anymore. Would be optimal if the application can log a warning to the logs about the missing translation. A client application would need to preload the current language and fall-back language(s) in order to be able to fall-back.
+Optimal approach is to fall-back to a configurable second (or third) language which is likely to have the key. If configuration is not an option, English is the most like candidate as a fall back language. Since we're not using human-friendly keys from version 4+, displaying the untranslated key is **not** an option anymore. It would be optimal if the application can log a warning to the logs about the missing translation. A client application would need to preload the current language and fall-back language(s) in order to be able to fall-back.
 
