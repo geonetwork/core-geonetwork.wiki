@@ -10,4 +10,6 @@
 
 [[GN3 public implementations]]
 
+[[GeoNetwork cheat sheet]]
+
 [GeoNetwork website (external)](http://geonetwork-opensource.org/)
