@@ -12,9 +12,10 @@ Procedure to update a key is:
 - duplicate the key for upcoming minor versions (4.1, 4.2)
 - remove the duplicated key in next major release (3.0, 4.0, 5.0)
 
-Consider that a key needs to be translated again. 
-Consider that Transifex does not support branches, patch releases should be able to benefit from upcoming minor releases.
-Before removal, the code needs to be scanned on any occurrences of that key. 
+Other considerations:
+- Consider that a key needs to be translated again. 
+- Consider that Transifex does not support branches, patch releases should be able to benefit from upcoming minor releases.
+- Before removal, the code needs to be scanned on any occurrences of that key. 
 
 # Capitals and punctuation
 
