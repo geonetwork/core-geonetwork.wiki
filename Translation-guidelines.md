@@ -35,3 +35,16 @@ Some of the standards used within GeoNetwork heavily depend on [3-letter ISO lan
 - A mapping between 3 letter and 2-or-5 letter code should be available
 - We prefer to use the 2 letter code, unless introduction of the sub language is requested and maintained by a substantial community.
 
+# Working to a single language configuration and uniform language assignment
+
+New components should adopt a central language configuration. A component can however add the possibility to override that configuration by the end user. Current language is determined in this order
+
+- A central configuration indicates which languages are available, which is the default one and if it should override the request language
+- An explicit ?l=fr can be added to any request to override the language
+- A user can set a language override in its user session 
+- Language is set by the language header in the web request to the first requested language matching one of the available languages, 
+- In other cases the default language is returned
+
+Some older services still use /srv/{lang}/service convention to request a language (using the 3 letter code), this should be considered similar as the ?l={lang} parameter (using 2-5 letter code.
+
+
