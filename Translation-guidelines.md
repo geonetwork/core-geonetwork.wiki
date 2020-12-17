@@ -13,7 +13,7 @@ Procedure to update a key is:
 - remove the duplicated key in next major release (3.0, 4.0, 5.0)
 
 Other considerations:
-- Consider that a key needs to be translated again. 
+- Consider that a new key needs to be translated again (but transifex will suggest similar translated values). 
 - Consider that Transifex does not support branches, patch releases should be able to benefit from upcoming minor releases.
 - Before removal, the code needs to be scanned on any occurrences of that key. 
 
