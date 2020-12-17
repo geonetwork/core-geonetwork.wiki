@@ -100,6 +100,7 @@ Consider this setup i incidentally use to get started quickly without hassles
 Download the software to a local folder, unzip the war, run a basic tomcat docker image and point the tomcat web folder to a mounted volume having the local geonetwork files. You can change the files and restart the docker to see instant changes.
 
 ```
-docker run --rm -p 81:8080 -v /dev/urandom:/dev/random -v /Users/geocat/docker/gn-e/geonetwork:/usr/local/tomcat/webapps/ROOT tomcat:8.5
+docker run --rm -p 80:8080 -v /tmp/geonetwork:/usr/local/tomcat/webapps/ROOT tomcat:8.5
 ```
 
+Service will be available at http://localhost
