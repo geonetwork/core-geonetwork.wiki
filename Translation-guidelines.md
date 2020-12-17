@@ -32,7 +32,7 @@ Translation values should include Capitals and Punctuation. Because these aspect
 
 Some of the standards used within GeoNetwork heavily depend on [3-letter ISO language codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes), in Transifex and on the web the [2 and 5 letter codes](https://www.w3.org/International/articles/language-tags/index.en) are more common maintained by IANA, W3C. For GeoNetwork we maintain the following conventions:
 
-- A mapping between 3 letter and 2-or-5 letter code should be available
+- A mapping between 3 letter and 2-5 letter code should be available
 - We prefer to use the 2 letter code, unless introduction of the sub language is requested and maintained by a substantial community.
 
 # Working to a single language configuration and uniform language assignment
@@ -45,6 +45,6 @@ New components should adopt a central language configuration. A component can ho
 - Language is set by the language header in the web request to the first requested language matching one of the available languages, 
 - In other cases the default language is returned
 
-Some older services still use /srv/{lang}/service convention to request a language (using the 3 letter code), this should be considered similar as the ?l={lang} parameter (using 2-5 letter code.
+Some older services still use /srv/{lang}/service convention to request a language (using the 3 letter code), this should be considered similar as the ?l={lang} parameter (using 2-5 letter code).
 
 
