@@ -1,28 +1,26 @@
-# Some nice-to-knows when setting up and debugging geonetwork
+# Installation & Configuration
 
-## Installation & Configuration
+## Javascript errors after update / Analyse javascript errors
 
-### Javascript errors after update / Analyse javascript errors
+Analyse by running GeoNetwork in a debug mode to see if issues are caused by any cache or analyse the problem in the uncompiled sources. Add .../catalog.search **?debug** #catalog... to the url. GeoNetwork will then load with non-compiled scripts. Find the exact line an error occurs (F12/ctrl-cmd-i webpanel) and report this line in a github issue report. Problems with javascript cache? Clear the cache css-js in Admin > Tools (or/and use anonymous tab).
 
-Run in debug mode to see if issues are caused by any cache or analyse the problem in uncompiled sources. Add .../catalog.search**?debug**#... to the url. GeoNetwork will load with non-compiled scripts. Find the exact line an error occurs (F12/ctrl-cmd-i webpanel) and report this line in a github issue report. Problems with javascript cache? Clear the cache css-js in Admin > Tools (and your browser, use anonymous tab).
-
-### Updated the application but I still see old schema plugins
+## Updated the application but I still see old schema plugins
 
 By default schema-plugins are duplicated in remote data folder. Remove them from the data folder and restart the application
 
-### Running your GeoNetwork database outside the default database schema of the user
+## Running your GeoNetwork database outside the default database schema of the user
 
-GeoNetwork assumes use of the default database schema of the user. You can jdbc to look in an alternative postgres schema by adding ?currentschema to the jdbc connection. But you also need to indicate spring/hibernate to use the alternative schema, there is a commented  parameter in [WEB_INF/config-spring-geonetwork.xml](https://github.com/geonetwork/core-geonetwork/blob/981f0f5dca8af062d4ef651ec6859de0c9ef48c5/web/src/main/webResources/WEB-INF/config-spring-geonetwork.xml#L120) to manage about this.
+GeoNetwork assumes use of the default database schema of the user. You can tell jdbc to look in an alternative postgres schema by adding ?currentSchema=example to the jdbc connection. But you also need to indicate spring/hibernate to use the alternative schema, there is a commented  parameter in [WEB_INF/config-spring-geonetwork.xml](https://github.com/geonetwork/core-geonetwork/blob/981f0f5dca8af062d4ef651ec6859de0c9ef48c5/web/src/main/webResources/WEB-INF/config-spring-geonetwork.xml#L120) to manage about this.
 
 ```
 jdbc:postgresql://localhost:5432/tst?currentSchema=app1,public
 ```
 
-### GeoNetwork logs don't include a sensible error
+## GeoNetwork logs don't include a sensible error
 
-Increase log level (admin > settings) to debug. Don't forget to turn it back to PROD when ready. Some error details, like xsl transformation error details, are not logged to geonetwork.log, you need to verify catalina.out to find it. Don't forget to rotate (remove) your logs. We had various break downs due to full disks due to log files.
+Increase the log level (admin > settings) to DEBUG. Don't forget to turn it back to PROD when ready. Some error details, like xsl transformation error details, are not logged to geonetwork.log, you need to verify catalina.out to find it. Don't forget to rotate (remove) your logs. 
 
-### PKIX errors, certificate not trusted
+## PKIX errors, certificate not trusted
 
 GeoNetwork sends out web requests while harvesting, requesting maps, validating url's, etc. These requests incidentally fail with PKIX error, certificate not trusted. Java technology maintains a list of certificates it trusts. Many authentic certificates are not on that list. You have to install the certificate manually. Download the certificate from the server and deploy it to the java trust store (in jre/lib/security/cacerts)
 
@@ -30,7 +28,7 @@ GeoNetwork sends out web requests while harvesting, requesting maps, validating 
 sudo keytool -importcert -keystore jre/lib/security/cacerts -storepass changeit -file ../example.cer
 ```
 
-### How can I access the default H2 database directly?
+## How can I access the default H2 database directly?
 Do not run with H2 in production or on docker. H2 database is created on the folder from which you started GeoNetwork. You can access the database from console
 
 ```
@@ -44,13 +42,21 @@ jdbc:h2:~/path/to/db
 
 Sometimes requires to stop GeoNetwork first, if the connection is locked. 
 
-### Deploy GeoNetwork at ROOT
+## Deploy GeoNetwork at ROOT
 
 Deploying GeoNetwork on root makes a lot of sense, search engines will automatically locate robots.txt, sitemap.xml, opensearch description, favicon.ico etc. Also Don't ever use /geonetwork/ is your url. Url's should not have product names. Most basic approach in tomcat is to rename the /geonetwork folder in /tomcat/webapps to /ROOT.
 
-## Development
+## CORS (my map doesn't load)
 
-### Apply schema changes without restarting the application
+These days browsers prevent javascript to make cross domain requests if the remote server does not advertise to allow that. Many OGC services unfortunately don't advertise such a CORS header. GeoNetwork does contain a webproxy to bypass this behaviour (not recommended). All requests are routed via the GeoNetwork server. Use of the proxy is limited to url's mentioned in any of the records. You need to run record analysis at intervals to cache these url's, so the proxy is aware of them. 
+
+## Mixed content (my map doesn't load, part 2)
+
+These days browsers prevent inclusion of http resources in a https website. Many OGC services run on http and fail to be loaded when running GeoNetwork on https. Check if the service is also available on https. 
+
+# Development
+
+## Apply schema changes without restarting the application
 
 Run GeoNetwork locally using embedded jetty container with:
 
