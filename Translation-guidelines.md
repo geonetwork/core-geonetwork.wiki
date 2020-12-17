@@ -2,7 +2,7 @@ Below are some guidelines on how to work with translations when setting up new c
 
 ## Transifex
 
-We use [transifex](https://www.transifex.com/geonetwork/core-geonetwork/dashboard/) for our translations. Any component should at least load the [core](https://www.transifex.com/geonetwork/core-geonetwork/core) translations with the most common terms. On top of that a component may load [search](https://www.transifex.com/geonetwork/core-geonetwork/search), [editor](https://www.transifex.com/geonetwork/core-geonetwork/editor) or [admin](https://www.transifex.com/geonetwork/core-geonetwork/admin). Finally components can add a targeted translation file for their component only. Targeted translations exist for example for [schema-plugins](https://www.transifex.com/geonetwork/core-geonetwork/annexes--standards--iso19139--index).  
+We use [transifex](https://www.transifex.com/geonetwork/core-geonetwork/dashboard/) for our translations. Any component should at least load the [core](https://www.transifex.com/geonetwork/core-geonetwork/core) translations with the most common terms. On top of that a component may load [search](https://www.transifex.com/geonetwork/core-geonetwork/search), [editor](https://www.transifex.com/geonetwork/core-geonetwork/editor) or [admin](https://www.transifex.com/geonetwork/core-geonetwork/admin). Finally components can add a targeted translation file for their component only. Targeted translations exist for example for [schema-plugins](https://github.com/metadata101/iso19139.ca.HNAP/blob/3.10.x/src/main/config/translations/en-schema-iso19139.ca.HNAP.json).  
 
 ## Introducing new translation keys
 
