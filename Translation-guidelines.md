@@ -65,3 +65,6 @@ This case should **not** cause a ajax request returning 404 file not found. Inst
 
 Optimal approach is to fall-back to a configurable second (or third) language which is likely to have the key. If configuration is not an option, English is the most like candidate as a fall back language. Since we're not using human-friendly keys from version 4+, displaying the untranslated key is **not** an option anymore. It would be optimal if the application can log a warning to the logs about the missing translation. A client application would need to preload the current language and fall-back language(s) in order to be able to fall-back.
 
+## Technical errors should not be translated
+
+A user should be enabled to copy-paste a technical error as-is into a search engine. If the message is translated, (s)he will probably not find the most relevant matches.
