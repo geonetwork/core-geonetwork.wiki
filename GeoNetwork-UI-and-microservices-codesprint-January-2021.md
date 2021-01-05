@@ -13,6 +13,7 @@
 
 GN-UI - JS app https://github.com/geonetwork/geonetwork-ui 
 
+- [ ] Refactor ES types
 - [ ] Search / Multiple search in the same page
 - [ ] Search / Multiple search in the same page / Demo web component page with 2 search result list component (eg. one about forest, one about marine)
 - [ ] WC / Search results list / Filter / Check that lucene expression can be use and add an additional full text search attribute
