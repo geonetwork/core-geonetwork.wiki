@@ -1,6 +1,6 @@
 # When & Where?
 
-* 14th to 18th November
+* 14th to 18th December
 * The sprint will be remote
 
 # Who?
@@ -153,4 +153,28 @@ Fix log in tests (make travis fails)
 
 # Summary
  
+
+* Facet improvements
+
+With this experiment, we also identified area of improvements for web components :
+* 2 identical web components in the same page are sharing a state - this needs improvement to be able to scope web components to a particular search. It complexifies the packaging as it looks like we need to pack all the components used in the same page in the same component.
+* Web components are configured using attributes in the element eg. filter=”forest”. Those attributes can be manipulated by host page and the 
+web component has to listen to those changes and adapt its state
+
+
+
+The second topic aims to improve the catalogue availability and tackle major issues for the future of GeoNetwork. The main topic this month was the implementation of OGC API Records which is the successor of CSW.
+* Output format 
+  * Add pluggable output format using MediaType negociation
+  * HTML rendering improvement
+  * Test JSONLD output format
+  * Test PDF output format
+
+* Security
+  * Improve JWT (JSON Web Token) to exchange user details between services
+  * Plug authentication in search service to build permission filter
+* Multilingual error message
+* Logging system and guideline
+* Continuous Integration - setup github actions to build and test the system.
+* Standalone mode deployment and spring boot packaging to be able to deploy OGC API records as a service next to a GeoNetwork 4 instance.
 
