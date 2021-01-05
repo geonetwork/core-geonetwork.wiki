@@ -20,6 +20,7 @@ GN-UI - JS app https://github.com/geonetwork/geonetwork-ui
 - [ ] Facet / Filter and histogram / Click on facet add the filter (currently only displayed is done)
 - [ ] Paging / Infinite scroll and/or simple paging?
 - [ ] Facet / Custom layout support eg. icon layout, big number layout, ... Check how checkbox layout can be replaced/extended to an icon layout (eg. https://inspire-geoportal.ec.europa.eu/overview.html?view=pdEuOverview&legislation=all with flags) - Combined with the initial metric component ? Check that 2 facets components can interact in the same page eg. default on left side and one facet as icon somewhere else in the page.
+- [ ] Facet / Click on a facet should preserve initial values for this facet so we can select another value eg. test on update frequency. Maybe we should be able to define on a per facet basis if we want to do an OR or AND on a facet (some site provides match all/match any optoin).
 - [ ] Facet / Tree support
 - [ ] Search / Reset all search criteria actions
 
