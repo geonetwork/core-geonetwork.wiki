@@ -23,7 +23,7 @@ GN-UI - JS app https://github.com/geonetwork/geonetwork-ui
 - [ ] Facet / Tree support
 
 
-Microservice 
+Micro services 
 
 - [ ] Landing page / HTML layout
 - [ ] Landing page / Setup a cache mechanism on disk (to be a replacement of https://github.com/geonetwork/core-geonetwork/pull/4299)
