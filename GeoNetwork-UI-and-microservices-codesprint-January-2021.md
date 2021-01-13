@@ -1,6 +1,6 @@
 # When & Where?
 
-* ? to ? January
+* 25 to 29 January
 * The sprint will be remote
 
 # Who?
