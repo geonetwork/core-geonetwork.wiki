@@ -28,6 +28,12 @@ GeoNetwork sends out web requests while harvesting, requesting maps, validating 
 sudo keytool -importcert -keystore jre/lib/security/cacerts -storepass changeit -file ../example.cer
 ```
 
+Quick fix, not recommended, disable the SSL validation in Tomcat startup options.
+
+```
+-Dcom.sun.net.ssl.checkRevocation=false
+```
+
 ## How can I access the default H2 database directly?
 Do not run with H2 in production or on docker. H2 database is created on the folder from which you started GeoNetwork. You can access the database from console
 
