@@ -30,7 +30,7 @@ GN-UI - JS app https://github.com/geonetwork/geonetwork-ui
 - [ ] Facet / Click on a facet should preserve initial values for this facet so we can select another value eg. test on update frequency. Maybe we should be able to define on a per facet basis if we want to do an OR or AND on a facet (some site provides match all/match any optoin).
 - [ ] Refactor ES types
 - [ ] Facet / Tree support
-
+- [ ] Doc / Add how to connect to GN4? eg. test with EEA node (URL is different and base path may also be).
 
 Micro services 
 
