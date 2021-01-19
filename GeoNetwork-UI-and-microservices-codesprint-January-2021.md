@@ -12,7 +12,8 @@
 
 # Sponsors
 
-EEA
+* EEA
+* Ifremer
 
 # Agenda
 
@@ -34,6 +35,7 @@ GN-UI - JS app https://github.com/geonetwork/geonetwork-ui
 
 Micro services 
 
+- [ ] OGC API Records / RSS output format
 - [ ] Landing page / HTML layout
 - [ ] Landing page / Setup a cache mechanism on disk (to be a replacement of https://github.com/geonetwork/core-geonetwork/pull/4299)
 
