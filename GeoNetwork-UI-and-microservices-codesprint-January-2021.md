@@ -22,6 +22,7 @@ GN-UI - JS app https://github.com/geonetwork/geonetwork-ui
 (ordered by priority)
 - [ ] Search / Multiple search in the same page
 - [ ] Search / Multiple search in the same page / Demo web component page with 2 search result list component (eg. one about forest, one about marine)
+- [ ] Fix Internationalisation in WC
 - [ ] WC / Search results list / Filter / Check that lucene expression can be use and add an additional full text search attribute
 - [ ] Paging / Infinite scroll and/or simple paging?
 - [ ] Search / Reset all search criteria actions
