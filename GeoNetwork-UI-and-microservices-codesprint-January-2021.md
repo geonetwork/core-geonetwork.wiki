@@ -29,7 +29,7 @@ GN-UI - JS app https://github.com/geonetwork/geonetwork-ui
 - [ ] Doc / Add how to connect to GN4? eg. test with EEA node (URL is different and base path may also be). We may want to connect to a portal so `srv` is not hardcoded eg. https://sdi.eea.europa.eu/catalogue/fise
 - [ ] Facet / Filter and histogram / Click on facet add the filter (currently only displayed is done)
 - [ ] Facet / Custom layout support eg. icon layout, big number layout, ... Check how checkbox layout can be replaced/extended to an icon layout (eg. https://inspire-geoportal.ec.europa.eu/overview.html?view=pdEuOverview&legislation=all with flags) - Combined with the initial metric component ? Check that 2 facets components can interact in the same page eg. default on left side and one facet as icon somewhere else in the page.
-- [ ] Facet / Click on a facet should preserve initial values for this facet so we can select another value eg. test on update frequency. Maybe we should be able to define on a per facet basis if we want to do an OR or AND on a facet (some site provides match all/match any optoin).
+- [ ] Facet / Click on a facet should preserve initial values for this facet so we can select another value eg. test on update frequency. Maybe we should be able to define on a per facet basis if we want to do an OR or AND on a facet (some site provides match all/match any option).
 - [ ] Refactor ES types
 - [ ] Facet / Tree support
 - [x] Facet / Add more terms if all facets are not displayed https://github.com/geonetwork/geonetwork-ui/pull/49
@@ -37,8 +37,9 @@ GN-UI - JS app https://github.com/geonetwork/geonetwork-ui
 
 Micro services 
 
-- [ ] OGC API Records / RSS & DCAT output format
-- [ ] OGC API Records / Index model - from standards to Index Model, from search to Index model to "simple" output RSS/JSONLD/DCAT/...
+- [ ] OGC API Records https://github.com/geonetwork/geonetwork-microservices/pull/29
+* RSS & DCAT output format 
+* Index model - from standards to Index Model, from search to Index model to "simple" output RSS/JSONLD/DCAT/...
 - [ ] Landing page / HTML layout - Define template https://apps.titellus.net/ogcapi/collections?f=html
 - [ ] Landing page / Setup a cache mechanism on disk (to be a replacement of https://github.com/geonetwork/core-geonetwork/pull/4299)
 
