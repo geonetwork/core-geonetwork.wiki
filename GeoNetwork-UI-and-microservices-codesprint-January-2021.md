@@ -40,6 +40,7 @@ Micro services
 - [ ] OGC API Records https://github.com/geonetwork/geonetwork-microservices/pull/29
 * RSS & DCAT output format 
 * Index model - from standards to Index Model, from search to Index model to "simple" output RSS/JSONLD/DCAT/...
+- [ ] OGC API Records / Collection page should be described from discovery service metadata record
 - [ ] Landing page / HTML layout - Define template https://apps.titellus.net/ogcapi/collections?f=html
 - [ ] Landing page / Setup a cache mechanism on disk (to be a replacement of https://github.com/geonetwork/core-geonetwork/pull/4299)
 
