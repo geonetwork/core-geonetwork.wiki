@@ -22,7 +22,7 @@ Main goals for this sprint:
 2) Deploy OGC API record service in standalone mode with JSON/XML and RSS output format
 
 
-GN-UI - JS app https://github.com/geonetwork/geonetwork-ui 
+## GN-UI - JS app https://github.com/geonetwork/geonetwork-ui 
 
 (ordered by priority)
 - [ ] Search / Multiple search in the same page
@@ -40,7 +40,7 @@ GN-UI - JS app https://github.com/geonetwork/geonetwork-ui
 - [x] Facet / Add more terms if all facets are not displayed https://github.com/geonetwork/geonetwork-ui/pull/49
 
 
-Micro services 
+## Micro services 
 
 - [ ] OGC API Records https://github.com/geonetwork/geonetwork-microservices/pull/29
 * RSS & DCAT output format 
