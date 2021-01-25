@@ -18,7 +18,7 @@
 # Agenda
 
 Main goals for this sprint:
-1) Have web components working for the 2 use cases - simple list and simple search with facet
+1) Have web components working for the 2 use cases - simple list and simple search with facet (https://geonetwork.github.io/geonetwork-ui/master/demo/eea/)
 2) Deploy OGC API record service in standalone mode with JSON/XML and RSS output format
 
 
