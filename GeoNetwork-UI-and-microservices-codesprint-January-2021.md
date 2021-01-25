@@ -38,6 +38,7 @@ GN-UI - JS app https://github.com/geonetwork/geonetwork-ui
 Micro services 
 
 - [ ] OGC API Records / RSS & DCAT output format
+- [ ] OGC API Records / Index model - from standards to Index Model, from search to Index model to "simple" output RSS/JSONLD/DCAT/...
 - [ ] Landing page / HTML layout - Define template https://apps.titellus.net/ogcapi/collections?f=html
 - [ ] Landing page / Setup a cache mechanism on disk (to be a replacement of https://github.com/geonetwork/core-geonetwork/pull/4299)
 
