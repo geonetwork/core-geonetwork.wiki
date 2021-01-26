@@ -50,6 +50,32 @@ Main goals for this sprint:
 - [ ] Landing page / Setup a cache mechanism on disk (to be a replacement of https://github.com/geonetwork/core-geonetwork/pull/4299)
 
 
+# Discussions
+
+## Translations
+
+Current situation:
+
+* GN4 / Translations
+ * static files in (4 calls) locales/core|edit|admin|v4.json
+ * DB translations (1 call for all) eg. groups, categories, operations
+ * Default standard codelists (3 API call for 3 codelists) eg. resourceTypes
+ * See https://github.com/geonetwork/core-geonetwork/blob/master/web-ui/src/main/resources/catalog/js/GnSearchModule.js#L53-L61
+ * Then for each standards, additional translations 
+ * See https://github.com/geonetwork/core-geonetwork/blob/master/web-ui/src/main/resources/catalog/js/GnSchemaTranslationsLoaderModule.js#L33-L41
+
+* GN-UI
+ * Assets (one per app https://github.com/geonetwork/geonetwork-ui/blob/master/apps/search/src/assets/i18n/en.json)
+ * + codelists https://github.com/geonetwork/geonetwork-ui/blob/master/libs/common/src/lib/i18n/i18n.service.ts
+
+Goals:
+* Limit number (and time) to init translations
+* Avoid keys to be displayed on loading or when not available (fallback language?)
+* UI can be customized (eg. aggregations) - some labels must be loaded dynamically
+
+Questions? How to improve?   
+
+
 # Summary
  
 
