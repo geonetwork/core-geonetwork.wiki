@@ -29,7 +29,7 @@ Main goals for this sprint:
 - [ ] Search / Multiple search in the same page / Demo web component page with 2 search result list component (eg. one about forest, one about marine)
 - [ ] Fix Internationalisation in WC
 - [ ] WC / Search results list / Filter / Check that lucene expression can be use and add an additional full text search attribute
-- [ ] Paging / Infinite scroll and/or simple paging?
+- [ ] Paging / Infinite scroll and/or simple paging? https://github.com/geonetwork/geonetwork-ui/pull/92
 - [ ] Search / Reset all search criteria actions
 - [ ] Doc / Add how to connect to GN4? eg. test with EEA node (URL is different and base path may also be). We may want to connect to a portal so `srv` is not hardcoded eg. https://sdi.eea.europa.eu/catalogue/fise
 - [ ] Facet / Filter and histogram / Click on facet add the filter (currently only displayed is done)
@@ -57,16 +57,16 @@ Main goals for this sprint:
 Current situation:
 
 * GN4 / Translations
- * static files in (4 calls) locales/core|edit|admin|v4.json
- * DB translations (1 call for all) eg. groups, categories, operations
- * Default standard codelists (3 API call for 3 codelists) eg. resourceTypes
- * See https://github.com/geonetwork/core-geonetwork/blob/master/web-ui/src/main/resources/catalog/js/GnSearchModule.js#L53-L61
- * Then for each standards, additional translations 
- * See https://github.com/geonetwork/core-geonetwork/blob/master/web-ui/src/main/resources/catalog/js/GnSchemaTranslationsLoaderModule.js#L33-L41
+  * static files in (4 calls) locales/core|edit|admin|v4.json
+  * DB translations (1 call for all) eg. groups, categories, operations
+  * Default standard codelists (3 API call for 3 codelists) eg. resourceTypes
+  * See https://github.com/geonetwork/core-geonetwork/blob/master/web-ui/src/main/resources/catalog/js/GnSearchModule.js#L53-L61
+  * Then for each standards, additional translations 
+  * See https://github.com/geonetwork/core-geonetwork/blob/master/web-ui/src/main/resources/catalog/js/GnSchemaTranslationsLoaderModule.js#L33-L41
 
 * GN-UI
- * Assets (one per app https://github.com/geonetwork/geonetwork-ui/blob/master/apps/search/src/assets/i18n/en.json)
- * + codelists https://github.com/geonetwork/geonetwork-ui/blob/master/libs/common/src/lib/i18n/i18n.service.ts
+  * Assets (one per app https://github.com/geonetwork/geonetwork-ui/blob/master/apps/search/src/assets/i18n/en.json)
+  * + codelists https://github.com/geonetwork/geonetwork-ui/blob/master/libs/common/src/lib/i18n/i18n.service.ts
 
 Goals:
 * Limit number (and time) to init translations
