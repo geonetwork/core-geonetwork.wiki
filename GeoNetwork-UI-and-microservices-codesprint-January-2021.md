@@ -75,6 +75,15 @@ Goals:
 
 Questions? How to improve?   
 
+* Add a server side API for translations
+ * packing up all translations in one file
+ * Caching
+ * Fallback languages 
+ * Report missing translations.
+ * Load subset of translations 
+* 2 technologies
+ * One build per language (faster)
+ * Loading translation on bootstrap
 
 # Summary
  
