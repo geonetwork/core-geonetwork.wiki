@@ -29,8 +29,8 @@ Main goals for this sprint:
 - [x] Paging / Infinite scroll  https://github.com/geonetwork/geonetwork-ui/pull/92
 
 
-- [ ] Search / Multiple search in the same page https://github.com/geonetwork/geonetwork-ui/pull/93
-- [ ] Search / Multiple search in the same page / Demo web component page with 2 search result list component (eg. one about forest, one about marine)
+- [x] Search / Multiple search in the same page https://github.com/geonetwork/geonetwork-ui/pull/93
+- [x] Search / Multiple search in the same page / Demo web component page with 2 search result list component (eg. one about forest, one about marine)
 - [ ] Fix Internationalisation in WC
 - [ ] WC / Search results list / Filter / Check that lucene expression can be use and add an additional full text search attribute
 - [ ] Paging / Simple paging? 
