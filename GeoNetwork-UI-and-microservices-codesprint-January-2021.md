@@ -97,7 +97,6 @@ Add extra information in index model to better build dcat/jsonld format:
 * version / edition
 * license / gmd:identificationInfo/*/gmd:resourceConstraints/gmd:MD_LegalConstraints/gmd:otherConstraints with link
 * gmd:identificationInfo[1]/*/gmd:citation/*/gmd:identifier/*: gmd:codeSpace is not indexed for each identifier, we need to store gmd:code, gmd:codeSpace for each gmd:identifier
-* gmd:identificationInfo[1]/*/gmd:resourceConstraints/*	
 * gmd:dataQualityInfo/*/gmd:report/*/gmd:result/*/gmd:specification/gmd:CI_Citation: title and dates missing, seem only indexed gmd:pass
 * gmd:characterSet: no distinction between the element in the metadata and identificationInfo sections
 * gmd:metadataStandardName/gmx:Anchor/@xlink:href: not managed in the index gmx:Anchor/@xlink:href (happens with some other elements that dcat format uses, although not very used for these kind of elements)
