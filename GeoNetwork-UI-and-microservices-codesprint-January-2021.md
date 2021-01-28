@@ -94,13 +94,44 @@ To be added in GeoNetwork 4 / API for translations packaging
 
 Add extra information in index model to better build dcat/jsonld format:
 
-* version / edition
-* license / gmd:identificationInfo/*/gmd:resourceConstraints/gmd:MD_LegalConstraints/gmd:otherConstraints with link
-* gmd:identificationInfo[1]/*/gmd:citation/*/gmd:identifier/*: gmd:codeSpace is not indexed for each identifier, we need to store gmd:code, gmd:codeSpace for each gmd:identifier
+
+* version (= resourceVersion) / edition 
+* resourceCharacterSet + characterSet / gmd:characterSet: no distinction between the element in the metadata and identificationInfo sections
+* license (= license (multilingual field)) / gmd:identificationInfo/*/gmd:resourceConstraints/gmd:MD_LegalConstraints/gmd:otherConstraints with link
+
+```
+license: [{
+  default: '',
+  langeng: '',
+  link: ''
+}]
+```
+
+* resourceIdentifier / gmd:identificationInfo[1]/*/gmd:citation/*/gmd:identifier/*: 
+
+gmd:codeSpace is not indexed for each identifier, we need to store gmd:code, gmd:codeSpace for each gmd:identifier
+Was String[] / Update to Identifier[] (new type?)
+```
+resourceIdentifier: [{
+  code: '',
+  codeSpace: '',
+  label: {multilingual field},
+  link: ''
+}]
+```
+
+
 * gmd:dataQualityInfo/*/gmd:report/*/gmd:result/*/gmd:specification/gmd:CI_Citation: title and dates missing, seem only indexed gmd:pass
-* gmd:characterSet: no distinction between the element in the metadata and identificationInfo sections
-* gmd:metadataStandardName/gmx:Anchor/@xlink:href: not managed in the index gmx:Anchor/@xlink:href (happens with some other elements that dcat format uses, although not very used for these kind of elements)
-* gmd:metadataStandardVersion/gco:CharacterString: not indexed
+
+new type ?
+
+* standardName / gmd:metadataStandardName/gmx:Anchor/@xlink:href: not managed in the index gmx:Anchor/@xlink:href (happens with some other elements that dcat format uses, although not very used for these kind of elements)
+
+Change `gn-fn-index:add-field` to `gn-fn-index:add-multilingual-field` to have the link attribute if Anchor.
+
+* standardVersion / gmd:metadataStandardVersion/gco:CharacterString: not indexed
+
+
 * gmd:identificationInfo[1]/*/srv:operatesOn: not very clear that @xlink:href is indexed in all cases (local/remote)
 * gmd:identificationInfo[1]/*/*[self::gmd:extent|self::srv:extent]/*/gmd:geographicElement	
 * gmd:protocol/gmx:Anchor/@xlink:href: not managed in the index
@@ -108,8 +139,11 @@ Add extra information in index model to better build dcat/jsonld format:
 * gmd:individualName/*/@xlink:href: not managed in the index
 * gmd:organisationName/*/@xlink:href: not managed in the index
 * gmd:identificationInfo[1]/*/gmd:resourceConstraints/*: no distinction about gmd:MD_LegalConstraints in the index.No relation in the index between the elements in the same gmd:resourceConstraints section
-* gmd:EX_GeographicDescription/gmd:geographicIdentifier/*:sSeem used the information for keyword indexing, but not specific index of this element
+* gmd:EX_GeographicDescription/gmd:geographicIdentifier/*: Seems used the information for keyword indexing, but not specific index of this element
 * (optional) gmd:EX_GeographicBoundingBox: maybe to index BBOX fields, currently a location polygon, not easy to parse 
+
+Pojo to XML mapping was not working yet. Maybe something to handle manually https://github.com/geonetwork/geonetwork-microservices/blob/ogcapir-outputs/modules/library/common-index-model/src/main/java/org/fao/geonet/index/model/gn/IndexRecord.java#L153-L164 ? 
+ 
 * (optional) gmd:distance: value and units indexed as string, not optimal for parsing
 
 # Summary
