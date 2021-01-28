@@ -131,13 +131,8 @@ Change `gn-fn-index:add-field` to `gn-fn-index:add-multilingual-field` to have t
 
 * standardVersion / gmd:metadataStandardVersion/gco:CharacterString: not indexed
 
-
-* gmd:identificationInfo[1]/*/srv:operatesOn: not very clear that @xlink:href is indexed in all cases (local/remote)
-* gmd:identificationInfo[1]/*/*[self::gmd:extent|self::srv:extent]/*/gmd:geographicElement	
-* gmd:protocol/gmx:Anchor/@xlink:href: not managed in the index
 * gmd:function/gmd:CI_OnLineFunctionCode/@codeListValue	Not indexed
-* gmd:individualName/*/@xlink:href: not managed in the index
-* gmd:organisationName/*/@xlink:href: not managed in the index
+
 * gmd:identificationInfo[1]/*/gmd:resourceConstraints/*: no distinction about gmd:MD_LegalConstraints in the index.No relation in the index between the elements in the same gmd:resourceConstraints section
 * gmd:EX_GeographicDescription/gmd:geographicIdentifier/*: Seems used the information for keyword indexing, but not specific index of this element
 * (optional) gmd:EX_GeographicBoundingBox: maybe to index BBOX fields, currently a location polygon, not easy to parse 
@@ -145,6 +140,12 @@ Change `gn-fn-index:add-field` to `gn-fn-index:add-multilingual-field` to have t
 Pojo to XML mapping was not working yet. Maybe something to handle manually https://github.com/geonetwork/geonetwork-microservices/blob/ogcapir-outputs/modules/library/common-index-model/src/main/java/org/fao/geonet/index/model/gn/IndexRecord.java#L153-L164 ? 
  
 * (optional) gmd:distance: value and units indexed as string, not optimal for parsing
+* gmd:identificationInfo[1]/*/srv:operatesOn: not very clear that @xlink:href is indexed in all cases (local/remote)
+* gmd:identificationInfo[1]/*/*[self::gmd:extent|self::srv:extent]/*/gmd:geographicElement	
+* gmd:protocol/gmx:Anchor/@xlink:href: not managed in the index
+* gmd:individualName/*/@xlink:href: not managed in the index
+* gmd:organisationName/*/@xlink:href: not managed in the index
+
 
 # Summary
  
