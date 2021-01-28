@@ -25,11 +25,15 @@ Main goals for this sprint:
 ## GN-UI - JS app https://github.com/geonetwork/geonetwork-ui 
 
 (ordered by priority)
-- [ ] Search / Multiple search in the same page
+- [x] Facet / Add more terms if all facets are not displayed https://github.com/geonetwork/geonetwork-ui/pull/49
+- [x] Paging / Infinite scroll  https://github.com/geonetwork/geonetwork-ui/pull/92
+
+
+- [ ] Search / Multiple search in the same page https://github.com/geonetwork/geonetwork-ui/pull/93
 - [ ] Search / Multiple search in the same page / Demo web component page with 2 search result list component (eg. one about forest, one about marine)
 - [ ] Fix Internationalisation in WC
 - [ ] WC / Search results list / Filter / Check that lucene expression can be use and add an additional full text search attribute
-- [ ] Paging / Infinite scroll and/or simple paging? https://github.com/geonetwork/geonetwork-ui/pull/92
+- [ ] Paging / Simple paging? 
 - [ ] Search / Reset all search criteria actions
 - [ ] Doc / Add how to connect to GN4? eg. test with EEA node (URL is different and base path may also be). We may want to connect to a portal so `srv` is not hardcoded eg. https://sdi.eea.europa.eu/catalogue/fise
 - [ ] Facet / Filter and histogram / Click on facet add the filter (currently only displayed is done)
@@ -37,7 +41,6 @@ Main goals for this sprint:
 - [ ] Facet / Click on a facet should preserve initial values for this facet so we can select another value eg. test on update frequency. Maybe we should be able to define on a per facet basis if we want to do an OR or AND on a facet (some site provides match all/match any option).
 - [ ] Refactor ES types
 - [ ] Facet / Tree support
-- [x] Facet / Add more terms if all facets are not displayed https://github.com/geonetwork/geonetwork-ui/pull/49
 
 
 ## Micro services 
@@ -75,7 +78,7 @@ Goals:
 
 Questions? How to improve?   
 
-* Add a server side API for translations
+To be added in GeoNetwork 4 / API for translations packaging
  * packing up all translations in one file
  * Caching
  * Fallback languages 
@@ -84,6 +87,14 @@ Questions? How to improve?
 * 2 technologies
  * One build per language (faster)
  * Loading translation on bootstrap
+
+
+
+## GN4 indexing 
+
+Add extra information in index model to better build dcat/jsonld format:
+
+* 
 
 # Summary
  
