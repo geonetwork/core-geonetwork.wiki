@@ -96,7 +96,22 @@ Add extra information in index model to better build dcat/jsonld format:
 
 * version / edition
 * license / gmd:identificationInfo/*/gmd:resourceConstraints/gmd:MD_LegalConstraints/gmd:otherConstraints with link
-* 
+* gmd:identificationInfo[1]/*/gmd:citation/*/gmd:identifier/*: gmd:codeSpace is not indexed for each identifier, we need to store gmd:code, gmd:codeSpace for each gmd:identifier
+* gmd:identificationInfo[1]/*/gmd:resourceConstraints/*	
+* gmd:dataQualityInfo/*/gmd:report/*/gmd:result/*/gmd:specification/gmd:CI_Citation: title and dates missing, seem only indexed gmd:pass
+* gmd:characterSet: no distinction between the element in the metadata and identificationInfo sections
+* gmd:metadataStandardName/gmx:Anchor/@xlink:href: not managed in the index gmx:Anchor/@xlink:href (happens with some other elements that dcat format uses, although not very used for these kind of elements)
+* gmd:metadataStandardVersion/gco:CharacterString: not indexed
+* gmd:identificationInfo[1]/*/srv:operatesOn: not very clear that @xlink:href is indexed in all cases (local/remote)
+* gmd:identificationInfo[1]/*/*[self::gmd:extent|self::srv:extent]/*/gmd:geographicElement	
+* gmd:protocol/gmx:Anchor/@xlink:href: not managed in the index
+* gmd:function/gmd:CI_OnLineFunctionCode/@codeListValue	Not indexed
+* gmd:individualName/*/@xlink:href: not managed in the index
+* gmd:organisationName/*/@xlink:href: not managed in the index
+* gmd:identificationInfo[1]/*/gmd:resourceConstraints/*: no distinction about gmd:MD_LegalConstraints in the index.No relation in the index between the elements in the same gmd:resourceConstraints section
+* gmd:EX_GeographicDescription/gmd:geographicIdentifier/*:sSeem used the information for keyword indexing, but not specific index of this element
+* (optional) gmd:EX_GeographicBoundingBox: maybe to index BBOX fields, currently a location polygon, not easy to parse 
+* (optional) gmd:distance: value and units indexed as string, not optimal for parsing
 
 # Summary
  
