@@ -94,6 +94,8 @@ To be added in GeoNetwork 4 / API for translations packaging
 
 Add extra information in index model to better build dcat/jsonld format:
 
+* version / edition
+* license / gmd:identificationInfo/*/gmd:resourceConstraints/gmd:MD_LegalConstraints/gmd:otherConstraints with link
 * 
 
 # Summary
