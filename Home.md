@@ -4,6 +4,19 @@ Welcome to the core-geonetwork wiki!
 
 * [[GeoNetwork Change Proposals]]
 
+## Financial Support
+
+Successful open source development requires a sustainable financial story. The GeoNetwork project teams asks for your financial support:
+
+* Direct OSGeo Sponsorship - email treasurer@osgeo.org to request an invoice
+* Donate via PayPal - easy for one time donations, but does use a small overhead charge
+* GitHub Sponsor - great for ongoing donations, provides some some sponsorship matching, a github sticker, and avoids PayPal overhead
+* All financial support of OSGeo (including the GeoNetwork project) is recognized by the foundation 
+
+Use of commercial support providers with a demonstrated capacity to contribute to core-geonetwork:
+
+* [Commercial Providers](https://www.osgeo.org/service-providers/?p=geonetwork) (OSGeo Service Providers)
+
 ## Documentation 
 
 * [[How to contribute]]
