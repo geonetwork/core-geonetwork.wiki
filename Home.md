@@ -14,7 +14,7 @@ Successful open source development requires a sustainable financial story. The G
 
 Use of commercial support providers with a demonstrated capacity to contribute to core-geonetwork:
 
-* [Commercial Providers](https://www.osgeo.org/service-providers/?p=geonetwork) (OSGeo Service Providers)
+* [GeoNetwork Service Providers](https://www.osgeo.org/service-providers/?p=geonetwork)
 
 ## Documentation 
 
