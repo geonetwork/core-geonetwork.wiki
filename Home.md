@@ -10,7 +10,7 @@ Successful open source development requires a sustainable financial story. The G
 
 * [Direct OSGeo Sponsorship](https://www.osgeo.org/about/how-to-become-a-sponsor/) - email treasurer@osgeo.org to request an invoice
 * [Donate via PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LDTWEL3XKUVU8&source=url) - easy for one time donations, but does use a small overhead charge
-* pDonate via GitHub Sponsors]((https://github.com/sponsors/OSGeo) - great for ongoing donations, provides some some sponsorship matching, a github sticker, and avoids PayPal overhead
+* [Donate via GitHub Sponsors]((https://github.com/sponsors/OSGeo) - great for ongoing donations, provides some some sponsorship matching, a github sticker, and avoids PayPal overhead
 * All financial support of OSGeo (including the GeoNetwork project) is recognized on the [OSGeo sponsors page](https://www.osgeo.org/sponsors/).
 
 Use of commercial support providers with a demonstrated capacity to contribute to core-geonetwork:
