@@ -28,6 +28,8 @@ Use of commercial support providers with a demonstrated capacity to contribute t
 
 ## Coming events 
 
+* [[GeoNetwork OGC API Records codesprint February 2021]]
+
 
 ## Past events 
 
