@@ -23,5 +23,6 @@
   - [ ] Conformance page
   - [ ] Search / Parameter / Sort by - update to +/- 
 - [ ] Output formats / DCAT 
+- [ ] Search / Define default base query for full text search
 - [ ] ...
 
