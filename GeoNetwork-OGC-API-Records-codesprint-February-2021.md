@@ -19,5 +19,9 @@
 
 
 - [ ] OpenAPI / Generate API doc from Java
+- [ ] Check specification and list missing parts:
+  - [ ] Conformance page
+  - [ ] Search / Parameter / Sort by - update to +/- 
+- [ ] Output formats / DCAT 
 - [ ] ...
 
