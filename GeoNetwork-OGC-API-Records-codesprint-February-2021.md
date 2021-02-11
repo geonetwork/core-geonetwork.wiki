@@ -22,6 +22,7 @@
 - [ ] Check specification and list missing parts:
   - [ ] Conformance page
   - [ ] Search / Parameter / Sort by - update to +/- 
+- [ ] Indexing improvements https://github.com/geonetwork/core-geonetwork/pull/5379
 - [ ] Output formats / DCAT 
 - [ ] Search / Define default base query for full text search
 - [ ] ...
