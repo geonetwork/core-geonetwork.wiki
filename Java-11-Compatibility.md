@@ -9,7 +9,7 @@
   </tr>
   <tr>
       <td>Resources</td><td>Initial research undertaken by GeoCat, expect additional activities to be required across the GeoNetwork community</td>
-      <td>Ticket #</td><td><a href="https://github.com/geonetwork/core-geonetwork/wiki/OSGeo-Java-codesprint-2018">OSGeo Java codesprint 2018</a></td>
+      <td>Ticket #</td><td><a href="https://github.com/geonetwork/core-geonetwork/wiki/OSGeo-Java-codesprint-2018">OSGeo Java codesprint 2018</a>, <a href="https://github.com/geonetwork/core-geonetwork/issues/4668">#4668</a></td>
   </tr>
   <tr>
       <td>Source code</td><td colspan="3">n/a</td>
