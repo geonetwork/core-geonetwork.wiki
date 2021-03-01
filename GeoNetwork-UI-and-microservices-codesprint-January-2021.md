@@ -32,7 +32,7 @@ Main goals for this sprint:
 - [x] Search / Multiple search in the same page https://github.com/geonetwork/geonetwork-ui/pull/93
 - [x] Search / Multiple search in the same page / Demo web component page with 2 search result list component (eg. one about forest, one about marine)
 - [x] Fix Internationalisation in WC
-- [ ] WC / Search results list / Filter / Check that lucene expression can be use and add an additional full text search attribute
+- [x] WC / Search results list / Filter / Check that lucene expression can be use and add an additional full text search attribute
 - [ ] Paging / Simple paging? 
 - [ ] Search / Reset all search criteria actions
 - [ ] Doc / Add how to connect to GN4? eg. test with EEA node (URL is different and base path may also be). We may want to connect to a portal so `srv` is not hardcoded eg. https://sdi.eea.europa.eu/catalogue/fise
