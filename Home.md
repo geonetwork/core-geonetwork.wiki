@@ -29,6 +29,7 @@ Use of commercial support providers with a demonstrated capacity to contribute t
 ## Coming events 
 
 
+* [[GeoNetwork DCAT2 codesprint April 2021]]
 
 ## Past events 
 
