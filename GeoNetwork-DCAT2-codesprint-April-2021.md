@@ -17,11 +17,12 @@ The sprint will kick off with an online session at wednesdag 28th of april from 
 * Jose Garcia
 * Mathieu Chaussier
 * Paul van Genuchten
+* ...
 
 # Sponsors
 
 * Geopunt Vlaanderen
-* GeoCat.BV
+* GeoCat.BV | National Institute for Public Health and the Environment Netherlands
 * titellus
 
 # Agenda
