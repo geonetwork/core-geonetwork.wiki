@@ -3,7 +3,7 @@
 * 28 to 30 April
 * The sprint will be remote
 
-The sprint will kick off with an online session at wednesdag 28th of april from 9.00-10.30 CET. Please register via info@geonetwork-opensource.org. Preliminary agenda for the meeting:
+The sprint will kick off with an online session at wednesdag 28th of april from 9.00-10.00 CET. Please register via geonetwork@osgeo.org. Preliminary agenda for the meeting:
 
 * 9:00 Welcome and tour de table
 * 9:10 Francois Prunayre: The DCAT2 plugin 
