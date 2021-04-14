@@ -6,10 +6,10 @@
 The sprint will kick off with an online session at wednesdag 28th of april from 9.00-10.30 CET. Please register via info@geonetwork-opensource.org. Preliminary agenda for the meeting:
 
 * 9:00 Welcome and tour de table
-* 9:15 Francois Prunayre: The DCAT2 plugin 
-* 9:30 Geraldine Nolf: Experiences from dcat plugin in Flanders
-* 9:45 Paul van Genuchten: Experiences from Sweden and Netherlands
-* 10:00 Sprint planning/ambition
+* 9:10 Francois Prunayre: The DCAT2 plugin 
+* 9:20 Geraldine Nolf: Experiences from dcat plugin in Flanders
+* 9:30 Paul van Genuchten: Experiences from Sweden and Netherlands
+* 9:40 Sprint planning/ambition
 
 # Who?
 
