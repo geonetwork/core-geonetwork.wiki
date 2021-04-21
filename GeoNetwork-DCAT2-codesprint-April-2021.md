@@ -42,7 +42,7 @@ Main challenges:
 # Development
 
 * Development done in https://github.com/metadata101/dcat2
-* GeoNetwork branch to work with https://github.com/geonetwork/core-geonetwork/pull/5577 and register dcat2 schema using
+* GeoNetwork branch to work with https://github.com/geonetwork/core-geonetwork/pull/5616 and register dcat2 schema using
 
 ```patch
 diff --git a/schemas/pom.xml b/schemas/pom.xml
