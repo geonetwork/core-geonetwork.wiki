@@ -39,6 +39,55 @@ Main challenges:
 * Define I/O formats/mapping required
 
 
-Development done in https://github.com/metadata101/dcat2
-GeoNetwork branch to work with https://github.com/geonetwork/core-geonetwork/pull/5577 (and register dcat2 schema)
-Current task list: https://github.com/metadata101/dcat2/issues/1
+# Development
+
+* Development done in https://github.com/metadata101/dcat2
+* GeoNetwork branch to work with https://github.com/geonetwork/core-geonetwork/pull/5577 and register dcat2 schema using
+
+```patch
+diff --git a/schemas/pom.xml b/schemas/pom.xml
+index f0b0e946c1..fa06058494 100644
+--- a/schemas/pom.xml
++++ b/schemas/pom.xml
+@@ -51,6 +51,7 @@
+     <module>iso19110</module>
+     <module>iso19139</module>
+     <module>iso19115-3.2018</module>
++    <module>dcat2</module>
+   </modules>
+ 
+   <profiles>
+diff --git a/web/pom.xml b/web/pom.xml
+index 28ead47d8e..2fe3c9c7d8 100644
+--- a/web/pom.xml
++++ b/web/pom.xml
+@@ -591,6 +591,11 @@
+       <artifactId>gn-schema-iso19139</artifactId>
+       <version>${project.version}</version>
+     </dependency>
++    <dependency>
++      <groupId>org.geonetwork-opensource.schemas</groupId>
++      <artifactId>gn-schema-dcat2</artifactId>
++      <version>${project.version}</version>
++    </dependency>
+     <dependency>
+       <groupId>org.geonetwork-opensource.schemas</groupId>
+       <artifactId>gn-schema-csw-record</artifactId>
+@@ -954,6 +959,13 @@
+                       <overWrite>false</overWrite>
+                       <outputDirectory>${schema-plugins.dir}</outputDirectory>
+                     </artifactItem>
++                    <artifactItem>
++                      <groupId>org.geonetwork-opensource.schemas</groupId>
++                      <artifactId>gn-schema-dcat2</artifactId>
++                      <type>zip</type>
++                      <overWrite>false</overWrite>
++                      <outputDirectory>${schema-plugins.dir}</outputDirectory>
++                    </artifactItem>
+                     <artifactItem>
+                       <groupId>org.geonetwork-opensource.schemas</groupId>
+                       <artifactId>gn-schema-iso19115-3.2018</artifactId>
+
+```
+
+* Current task list: https://github.com/metadata101/dcat2/issues/1
