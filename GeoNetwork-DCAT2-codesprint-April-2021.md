@@ -89,5 +89,6 @@ index 28ead47d8e..2fe3c9c7d8 100644
                        <artifactId>gn-schema-iso19115-3.2018</artifactId>
 
 ```
+While working on the schema, XSLT & translations can be update easily using https://gist.github.com/fxprunayre/6145674c7ca45da16b7eee132ad23216
 
 * Current task list: https://github.com/metadata101/dcat2/issues/1
