@@ -40,6 +40,5 @@ Main challenges:
 
 
 Development done in https://github.com/metadata101/dcat2
-
-
+GeoNetwork branch to work with https://github.com/geonetwork/core-geonetwork/pull/5577 (and register dcat2 schema)
 Current task list: https://github.com/metadata101/dcat2/issues/1
