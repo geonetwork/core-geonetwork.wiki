@@ -24,7 +24,7 @@ The sprint will kick off with an online session at wednesdag 28th of april from 
 
 * Informatie Vlaanderen
 * GeoCat.BV | National Institute for Public Health and the Environment Netherlands
-* [Metawal](http://metawal.wallonie.be/)
+* [SPW  - Département Géomatique – Metawal](http://metawal.wallonie.be/)
 
 # Agenda
 
