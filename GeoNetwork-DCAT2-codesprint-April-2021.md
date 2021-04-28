@@ -3,12 +3,16 @@
 * 28 to 30 April
 * The sprint will be remote
 
-The sprint will kick off with an online session at wednesdag 28th of april from 9.00-10.00 CET. Please register via geonetwork@osgeo.org. Preliminary agenda for the meeting:
+The sprint will kick off with an online session at wednesdag 28th of april from 9.00-10.00 CET. Please register via geonetwork@osgeo.org. 
 
+Meeting point: https://meet.google.com/obq-zupb-jio
+Meeting slides: 
+
+Agenda:
 * 9:00 Welcome and tour de table
-* 9:10 Francois Prunayre: The DCAT2 plugin 
-* 9:20 Geraldine Nolf: Experiences from dcat plugin in Flanders
-* 9:30 Paul van Genuchten: Experiences from Sweden and Netherlands
+* 9:10 Everyone: The DCAT2 plugin 
+  * Geraldine Nolf: Experiences from dcat plugin in Flanders
+  * Paul van Genuchten: Experiences from Sweden and Netherlands
 * 9:40 Sprint planning/ambition
 
 # Who?
