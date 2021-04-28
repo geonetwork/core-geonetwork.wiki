@@ -6,6 +6,7 @@
 The sprint will kick off with an online session at wednesdag 28th of april from 9.00-10.00 CET. Please register via geonetwork@osgeo.org. 
 
 Meeting point: https://meet.google.com/obq-zupb-jio
+
 Meeting slides: 
 
 Agenda:
