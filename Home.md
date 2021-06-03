@@ -28,6 +28,7 @@ Use of commercial support providers with a demonstrated capacity to contribute t
 
 ## Coming events 
 
+* [[Geonetwork codesprint June 2021]]
 
 ## Past events 
 
