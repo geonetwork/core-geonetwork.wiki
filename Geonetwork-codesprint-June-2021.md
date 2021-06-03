@@ -33,8 +33,8 @@ Meeting slides:
 * Search results / Table layout
 
 ## Dataviz
-  * web components
-  * API
+* web components
+* API
    * A custom one
    * https://www.elastic.co/guide/en/elasticsearch/reference/current/search-search.html
    * https://postgrest.org/en/stable/api.html?
