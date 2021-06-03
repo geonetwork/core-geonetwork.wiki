@@ -23,7 +23,7 @@ Meeting slides:
 
 # Agenda
 
-## geonetwork-ui
+## Geonetwork-UI
 
 * Infrastructure upgrades
   * move to nx workspace
