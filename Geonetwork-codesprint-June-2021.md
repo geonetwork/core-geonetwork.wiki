@@ -1,7 +1,7 @@
 # When & Where?
 
 * 14-18 June
-* The sprint will stand at La Ptite Ferme and remotly
+* The sprint will stand at the farm (https://latitferme.bio/) and remotely
 
 Meeting point: 
 
@@ -19,17 +19,17 @@ Meeting slides:
 # Sponsors
 
 * Camptocamp
-* Titellus
+* titellus
 
 # Agenda
 
 * geonetwork-ui
-  * infrastructure upgrades
+  * Infrastructure upgrades
     * move to nx workspace
     * tailwind
     * storybook
     * ng-materials
-  * record list as array
+  * Search results / Table layout
 * dataviz
   * web components
   * API
