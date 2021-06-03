@@ -23,16 +23,23 @@ Meeting slides:
 
 # Agenda
 
-* geonetwork-ui
-  * Infrastructure upgrades
-    * move to nx workspace
-    * tailwind
-    * storybook
-    * ng-materials
-  * Search results / Table layout
-* dataviz
+## geonetwork-ui
+
+* Infrastructure upgrades
+  * move to nx workspace
+  * tailwind
+  * storybook
+  * ng-materials
+* Search results / Table layout
+
+## Dataviz
   * web components
   * API
+
+## Opendata
+
+* Harvester JSON https://github.com/geonetwork/core-geonetwork/pull/4034
+* Analyze dcat output from various soft...
 
 # Development
 
