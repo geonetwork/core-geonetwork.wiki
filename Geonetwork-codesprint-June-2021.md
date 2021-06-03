@@ -42,8 +42,8 @@ Meeting slides:
 
 ## Opendata
 
-* Harvester JSON https://github.com/geonetwork/core-geonetwork/pull/4034
 * Analyze dcat output from various soft...
+* "opendata" harvester using DCAT or JSON https://github.com/geonetwork/core-geonetwork/pull/4034
 
 # Development
 
