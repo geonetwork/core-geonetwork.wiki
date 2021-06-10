@@ -12,8 +12,9 @@ Meeting slides:
 * Francois Prunayre
 * Florent Gravin
 * Olivier Guyot
-* Christophe Mangeat
+* Jean Pommier
 * Arnaud De Groof
+* Lucile Collignon
 * ...
 
 # Sponsors
