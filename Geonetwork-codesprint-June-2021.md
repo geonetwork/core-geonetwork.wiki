@@ -20,7 +20,7 @@ Meeting slides:
 # Sponsors
 
 * Camptocamp
-* titellus
+* Titellus
 
 # Agenda
 
@@ -32,6 +32,7 @@ Meeting slides:
   * storybook
   * ng-materials
 * Search results / Table layout
+* UX/UI
 
 ## Dataviz
 * web components
