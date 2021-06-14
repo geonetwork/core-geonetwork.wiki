@@ -20,7 +20,7 @@ Meeting slides:
 # Sponsors
 
 * Camptocamp
-* titellus
+* Titellus
 
 # Agenda
 
