@@ -3,9 +3,7 @@
 * 14-18 June
 * The sprint will stand at the farm (https://latitferme.bio/) and remotely
 
-Meeting point: 
-
-https://meet.google.com/gds-ccad-wni?authuser=0
+Meeting point: https://meet.google.com/gds-ccad-wni?authuser=0
 
 Meeting slides: 
 
