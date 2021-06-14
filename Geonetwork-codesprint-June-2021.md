@@ -5,6 +5,8 @@
 
 Meeting point: 
 
+https://meet.google.com/gds-ccad-wni?authuser=0
+
 Meeting slides: 
 
 # Who?
