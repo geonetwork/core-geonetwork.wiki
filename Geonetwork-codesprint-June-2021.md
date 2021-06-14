@@ -15,7 +15,7 @@ Meeting slides:
 * Jean Pommier
 * Arnaud De Groof
 * Lucile Collignon
-* ...
+* Gabriel Roldan
 
 # Sponsors
 
