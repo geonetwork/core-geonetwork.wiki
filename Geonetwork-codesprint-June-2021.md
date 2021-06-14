@@ -41,6 +41,9 @@ Meeting slides:
    * https://www.elastic.co/guide/en/elasticsearch/reference/current/search-search.html
    * https://postgrest.org/en/stable/api.html?
    * https://ogcapi.ogc.org/features
+* WFS data harvester
+  * https://github.com/geonetwork/core-geonetwork/pull/5744
+  * https://github.com/geonetwork/core-geonetwork/pull/5733
 
 ## Opendata
 
