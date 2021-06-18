@@ -42,8 +42,8 @@ Meeting slides:
    * https://postgrest.org/en/stable/api.html?
    * https://ogcapi.ogc.org/features
 * WFS data harvester
-  * https://github.com/geonetwork/core-geonetwork/pull/5744
-  * https://github.com/geonetwork/core-geonetwork/pull/5733
+  - [x] https://github.com/geonetwork/core-geonetwork/pull/5744
+  - [x] https://github.com/geonetwork/core-geonetwork/pull/5733
 
 ## Opendata
 
@@ -52,3 +52,6 @@ Meeting slides:
 
 # Development
 
+# Demo
+
+* https://apps.titellus.net/catalog/gn-ui-material/search/
