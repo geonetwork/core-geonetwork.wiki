@@ -50,7 +50,7 @@ Sometimes requires to stop GeoNetwork first, if the connection is locked.
 
 ## Deploy GeoNetwork at ROOT
 
-Deploying GeoNetwork on root makes a lot of sense, search engines will automatically locate robots.txt, sitemap.xml, opensearch description, favicon.ico etc. Also Don't ever use /geonetwork/ is your url. Url's should not have product names. Most basic approach in tomcat is to rename the /geonetwork folder in /tomcat/webapps to /ROOT.
+Deploying GeoNetwork on root makes a lot of sense, search engines will automatically discover robots.txt, sitemap.xml, opensearch description, favicon.ico etc. Consider not to use /geonetwork/ is your url. [Cool Url's should not change](https://www.w3.org/Provider/Style/URI), so not reflect the product you use at that moment. Most basic approach in tomcat is to rename the /geonetwork folder in /tomcat/webapps to /ROOT.
 
 ## CORS (my map doesn't load)
 
