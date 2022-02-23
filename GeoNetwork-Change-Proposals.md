@@ -43,6 +43,13 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<th>Status</th>
 	</tr>
 	<tr>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Proposal-sonarcloud.md">Sonarcloud</a></td>
+		<td>2022-02-23</td>
+		<td>independent</td>
+		<td>Björn Höfling</td>
+		<td>In progress</td>
+	</tr>
+	<tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Java-11-Compatibility">Java 11 Compatibility</a></td>
 		<td>2020-07-7</td>
 		<td>4.0.0</td>
