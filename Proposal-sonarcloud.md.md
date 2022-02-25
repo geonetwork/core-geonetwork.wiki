@@ -61,6 +61,13 @@ For now, we keep the default settings. If we find out that the rules
 produce too many false errors, they can be adapted,
 [example is here](https://samlearnsazure.blog/2019/06/21/customizing-sonarcloud-rule-sets/).
 
+## Java 8/11 Concerns ##
+
+GeoNetwork is yet written in Java 8. There had been raised concerns that SonarQube would only work with Java11+.
+
+Fact is, that the Sonar-Maven-Plugin is written in Java11 (ByteCode version 55), and thus needs to be executed with a JDK11-Compiler.
+There are cases where it is possible to compile the Java8-code with the JDK11-compiler. This is not the case for GeoNetwork, as with JDK11 the `javax.servlet` packages moved out to Jakarta. We thus have to first compile GeoNetwork with JDK8, then run the SonarQube-Plugin with JDK11. This is possible and tested.
+
 # Proposal Type:
 * Type: 
 * Module:
