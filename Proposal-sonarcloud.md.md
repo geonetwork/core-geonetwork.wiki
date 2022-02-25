@@ -42,6 +42,16 @@ is via a GitHub Action script.
 
 Camptocamp offers to set up the SonarCloud system.
 
+# Proposal Content #
+
+We propose to create a SonarCloud account for the geonetwork group and start analyzing at least the core-geonetwork project.
+
+## Purpose ##
+
+Code quality will be automatically checked and good practices can be applied to pull requests.
+
+# Technical Details:
+
 ## RuleSet and Quality Gates ##
 
 It is possible to set custom quality gates and rule sets, for example
@@ -50,8 +60,6 @@ when too many false-positive errors pop up.
 For now, we keep the default settings. If we find out that the rules
 produce too many false errors, they can be adapted,
 [example is here](https://samlearnsazure.blog/2019/06/21/customizing-sonarcloud-rule-sets/).
-
-# Technical Details:
 
 # Proposal Type:
 * Type: 
