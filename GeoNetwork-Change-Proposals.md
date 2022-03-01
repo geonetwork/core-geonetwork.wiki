@@ -115,10 +115,10 @@ https://github.com/geonetwork/core-geonetwork/wiki/Resolve-competing-web-module-
 		<th>Status</th>
 	</tr>
 	<tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/pull/TODO">Version 4 improvements</a></td>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/pull/6188">Version 4 improvements</a></td>
 		<td>2022-03-01</td>
 		<td></td>
-		<td></td>
+		<td>Francois Prunayre</td>
 		<td>CFV</td>
 	</tr>
 	<tr>
