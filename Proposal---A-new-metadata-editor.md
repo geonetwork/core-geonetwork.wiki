@@ -66,14 +66,23 @@ Please refer to our blog post for a description of the crowdfunding campaign and
 As per the nature of the crowdfunding campaign we currently cannot settle on a precise architecture for this new project. I will describe here what corresponds to the "**true interoperability and self sufficiency**" goal, which is an objective that is both reasonable and involves the biggest changes in architecture.
 
 This goal involves three components:
-*
+* A frontend application using geonetwork-ui
+* A backend microservice for storing metadata in a native format (e.g. in a relational DB using Hibernate)
+* A backend microservice for transforming metadata from and to interoperability formats (DCAT, ISO, JSON-LD, STAC etc.)
 
+## Frontend application
+
+This will be a new application alongside the datahub and datafeeder. It will benefit from UX work from the start (mockups etc.), as well as existing work done in the datafeeder for user input.
+
+Input fields for metadata will be organized into sections, with each section having at most 7 fields to limit cognitive load. An overview will be available to the user to give him/her a good understanding of what is expected of them.
+
+The challenge for this application will be to design it so that every field in every section will be placed at runtime, i.e. not hardcoded in the HTML templates of the app.
 
 
 
 
 # Voting History
- * Vote Proposed: meeting to be scheduled (probably first week of April 2022)
+ * Vote Proposed: meeting to be scheduled (first week of April 2022?)
 
 # Participants
  * All
