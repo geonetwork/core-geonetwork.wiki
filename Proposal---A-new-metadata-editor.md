@@ -1,0 +1,79 @@
+<table>
+  <tr>
+      <td>Date</td><td>2022-03-24</td>
+      <td>Contacts</td><td>
+olivier.guyot@camptocamp.com, florent.gravin@camptocamp.com
+</td>
+  </tr>
+  <tr>
+      <td>Status</td><td>Proposed</td>
+      <td>Release</td><td>TBD</td>
+  </tr>
+  <tr>
+      <td>Resources</td><td>Depending on the amounts pledged during crowdfunding</td>
+      <td>Ticket #</td><td>-</td>
+  </tr>
+  <tr>
+      <td>Source code</td><td colspan="3">-</td>
+  </tr>
+  <tr>
+      <td>Funding</td><td colspan="3">Community funding through a crowdfunding campaign lead by Camptocamp</td>
+  </tr>
+</table>
+
+# Overview
+
+This is a proposal for starting the development of a new metadata editor in GeoNetwork. It contains the general vision that Camptocamp has for such a project as well as technical considerations.
+
+# Current situation
+
+Authoring metadata in GeoNetwork has been a source of various complaints for a long time. This includes notably:
+* Too many fields, tabs, buttons etc. present in the form
+* Fields and inputs are unclear
+* Producing valid metadata requires going through trial-and-error iterations, involving unclear errors
+* The editing form is a direct representation of the underlying XML, one form cannot work across several schemas
+* Slow and unresponsive UI
+*...and more
+
+Offering custom editor forms with a better UX is currently doable and is something that we often do for customers. It is time-consuming though, very error-prone and does not rely on any kind of stable API so things might break randomly on version bumps. It also does not let us do all the things we'd like and we are still subject to the general limitations of the editor workflow in GeoNetwork.
+
+# Our vision
+
+We (Camptocamp) believe that a new metadata editor could be written as part of the [geonetwork-ui](https://github.com/geonetwork/geonetwork-ui) project. This will allow us to solve most issues that users experience, while also opening up new possibilities for authoring metadata in other formats (inc. non XML ones).
+
+The new metadata editor would be built on three principles:
+
+1. Accessible to everyone
+
+   We want to offer an application that allows even the unexperienced users to describe their data without too much hassle, and without real training. The application will also accommodate for more advanced users by offering more customizations on the user's explicit request. By default, only a handful of relevant fields will be shown in each section to avoid burdening the user cognitive load too much. Producing valid metadata will be done by anticipation, meaning that invalid inputs will simply not be allowed.
+
+2. Forget about metadata schemas
+
+   We want to build the new metadata editor in a way that enables it to work seamlessly on various metadata schemas; more on that in the technical section. Which metadata schema is used internally (if any) will absolutely not impact the user experience.
+
+3. Build your own editor
+
+   We want to offer powerful tools and options for completely configuring the editor and the way it is laid out. Each organization will be able to choose what fields should be shown in what section, what are the default or allowed values, which parts should be hidden or conditionally shown, etc. This is similar in principle to what the `config-editor.xml` file currently allows in GeoNetwork, except that our approach will be used from the start and not as an optional way to "tweak" an existing form.
+
+Seeing the size of such an undertaking, we want to start a crowdfunding campaign in order to provide funds and resources for this project. We have been collecting opinions and interest for several months now and have gathered enough confidence to say that this will appeal to a large number of GeoNetwork users and administrators, and that enough people will be willing to pledge financial support for this campaign to succeed.
+
+Please refer to our blog post for a description of the crowdfunding campaign and its different envisioned goals.
+
+// TODO: include link to blog post
+
+# Technical Details:
+
+As per the nature of the crowdfunding campaign we currently cannot settle on a precise architecture for this new project. I will describe here what corresponds to the "**true interoperability and self sufficiency**" goal, which is an objective that is both reasonable and involves the biggest changes in architecture.
+
+This goal involves three components:
+*
+
+
+
+
+
+# Voting History
+ * Vote Proposed: meeting to be scheduled (probably first week of April 2022)
+
+# Participants
+ * All
