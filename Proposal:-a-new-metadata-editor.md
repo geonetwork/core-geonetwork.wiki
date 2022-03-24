@@ -63,7 +63,7 @@ Please refer to our blog post for a description of the crowdfunding campaign and
 
 # Technical Details:
 
-As per the nature of the crowdfunding campaign we currently cannot settle on a precise architecture for this new project. I will describe here what corresponds to the "**true interoperability and self sufficiency**" goal, which is an objective that is both reasonable and involves the biggest changes in architecture.
+As per the nature of the crowdfunding campaign we currently cannot settle on a precise architecture for this new project. I will describe here what corresponds to the "**true interoperability and self sufficiency**" goal, which is an objective that is both achievable and involves the biggest changes in architecture.
 
 This goal involves three components:
 * A frontend application using geonetwork-ui
@@ -77,6 +77,21 @@ This will be a new application alongside the datahub and datafeeder. It will ben
 Input fields for metadata will be organized into sections, with each section having at most 7 fields to limit cognitive load. An overview will be available to the user to give him/her a good understanding of what is expected of them.
 
 The challenge for this application will be to design it so that every field in every section will be placed at runtime, i.e. not hardcoded in the HTML templates of the app.
+
+Example mockup (french):
+![image](https://user-images.githubusercontent.com/10629150/160004706-c006fbd7-a0da-4e77-8348-4c87c823fe66.png)
+
+## Metadata storage microservice
+
+In order to uncouple the process of authoring metadata with the schema used to store metadata in GeoNetwork, a new "metadata storage" backend microservice will be introduced. Its responsibility will be to store metadata in a native format, e.g. in a relational database using Hibernate. The data model used for this will be built to accommodate the most common usages, for example: title, abstract, contacts, links to online resources, usage and download constraints, etc.
+
+This new service will have a scope as limited as possible, and basically offer a CRUD over all metadata records which will be classified by organizations. Then, the frontend app will communicate with this service to read and write records in a straightforward way.
+
+## Metadata converter microservice
+
+This service will be responsible for converting metadata from and to established schemas of any kinds.
+
+// TODO: finish
 
 
 
