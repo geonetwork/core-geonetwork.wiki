@@ -6,7 +6,7 @@ olivier.guyot@camptocamp.com, florent.gravin@camptocamp.com
 </td>
   </tr>
   <tr>
-      <td>Status</td><td>Proposed</td>
+      <td>Status</td><td>To be proposed</td>
       <td>Release</td><td>TBD</td>
   </tr>
   <tr>
