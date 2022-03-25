@@ -89,11 +89,30 @@ This new service will have a scope as limited as possible, and basically offer a
 
 ## Metadata converter microservice
 
-This service will be responsible for converting metadata from and to established schemas of any kinds.
+This service will be responsible for converting metadata from and to established schemas of any kinds. Its responsibility will be limited to applying predefined processes to either native metadata objects coming from the storage microservice, or documents (either JSON or XML) coming from third party sources to be then transformed to native objects.
 
-// TODO: finish
+It will offer an `/import` endpoint to push new records in the storage microservice.
 
+A schema is nothing more than:
+* A transformation from a native object to an interoperable document (out)
+* A transformation from an interoperable document to a native object (in)
+* A set of test cases validation the expected results for both transformations
 
+How transformations will work exactly has yet to be determined.
+
+## OGC API Records microservice
+
+With the introduction of the two previous services, the OGC API Records endpoint can be adapted and rely on those to provide more possibilities for exploring the catalog. Essentially, it will allow consumers to query the catalog content in any schema, provided an output transformation for it has been defined.
+
+This can be used to expose the storage microservices contents to legacy GeoNetwork catalogs which can then harvest the OGC API Records endpoint, for instance in ISO19139. As a result, metadata authored using the new editor will end up in the organization's GeoNetwork catalog. Provided metadata is organized into groups, GeoNetwork should then be able to set the correct permissions to each metadata for further management if needed.
+
+This will be effectively a replacement (albeit very basic) of the `csw` endpoint in legacy GeoNetwork. Search capabilities will have to be added later on.
+
+## Example architecture
+
+This showcases what a new architecture relying on the above microservices could look like. **This is a very simple schema and is only intended as a basis for further discussions and studies**.
+
+![image](https://user-images.githubusercontent.com/10629150/160168220-b2ce43dd-9b93-4ec0-9f81-be9fcb4609bd.png)
 
 
 # Voting History
