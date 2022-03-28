@@ -61,7 +61,7 @@ Please refer to our blog post for a description of the crowdfunding campaign and
 
 // TODO: include link to blog post
 
-# Technical Details:
+# Technical Details
 
 As per the nature of the crowdfunding campaign we currently cannot settle on a precise architecture for this new project. I will describe here what corresponds to the "**true interoperability and self sufficiency**" goal, which is an objective that is both achievable and involves the biggest changes in architecture.
 
@@ -80,6 +80,116 @@ The challenge for this application will be to design it so that every field in e
 
 Example mockup (french):
 ![image](https://user-images.githubusercontent.com/10629150/160004706-c006fbd7-a0da-4e77-8348-4c87c823fe66.png)
+
+### Configuration
+
+We want to make the editor form completely customizable from the ground up. Not in the sense that a default structure is provided and administrators can tweak around it, but in the sense that _a new editor can be built from scratch_ simply using a configuration file.
+
+Here is an example of what a configuration file could look like:
+
+```yaml
+sections:
+
+  - generalInfo:
+    labelKey: editor.section.generalInfo
+    fields:
+
+        # optional, must be unique
+      - id: record_title
+
+        # name of the field in the data model
+        # Note: this is a optional, a field could be included but directly
+        # linked to a part of the data model (e.g. a toggle)
+        model: title
+
+        # translation keys for different parts of the field
+        labelKey: editor.fields.title.label
+        tipKey: editor.fields.title.tip
+        helpKey: editor.fields.title.help
+
+        # Types can include:
+        # - text
+        # - number
+        # - rich: text with formatting, images etc.
+        # - date
+        # - list
+        # - spatial_extent
+        # - temporal_extent
+        # - url
+        # - file: file to upload or remote url
+        # - toggle
+        type: text
+
+        # Special types an include:
+        # - object: creates a embedded form just for this object (e.g. contacts)
+        # - array: adds controls for adding and removing elements in the array
+
+        # This field can include an expression, e.g.
+        # required: ${{ isEmpty(record.fields[‘otherTitle’]) }}
+        required: true
+
+        readOnly: false
+
+        # Each field type comes with its sets of special rules, for instance:
+        # - text.maxLength: 1234
+        # - text.minLength: 12
+        # - number.min: 100
+        # - number.max: 500
+        # - number.step: 50
+        # - date.minDateTime: 167000234234
+        # - date.maxDateTime: 167000854321
+        # - list.fromApi: /api/keywords?lang=fre
+        # - list.fromJson: https://my.site/files/list.json
+        # - list.fromValues: [“Keyword 1”, “Keyword 2”, “Keyword 3”]
+        # - rich.disallowFormatting: true
+        # - file.allowFileUpload: true
+        # - file.convertToInlineBase64: true
+        # Each rule will be documented
+        rules:
+          text.maxRecommendedLength: 200
+
+  - contactInfo:
+    labelKey: editor.section.contactInfo
+    fields:
+
+        # An example of an array of objets
+      - model: contactsForData
+        type: array
+        labelKey: editor.fields.contacts.label
+        items:
+          type: object
+          labelKey: editor.fields.contact.label
+          fields:
+            - model: firstName
+              labelKey: editor.fields.contact.firstName.label
+              type: text
+            - model: lastName
+              labelKey: editor.fields.contact.firstName.label
+              type: text
+            - model: email
+              labelKey: editor.fields.contact.firstName.label
+              type: text
+              required: true
+              rules:
+                - text.validateEmail: true
+        required: true
+        rules:
+          - array.minCount: 1
+
+  - distribution:
+    labelKey: editor.section.distribution
+
+  - accessAndUseConditions:
+    labelKey: editor.section.accessAndUseConditions
+
+  - datasetInfo:
+    labelKey: editor.section.datasetInfo
+
+```
+
+To facilitate the process of creating custom editor forms, a sandbox-type app could be hosted e.g. on GH pages to let people experiment with a config file and see the result right away. This would be similar to the [Swagger Editor](https://editor.swagger.io/).
+
+Ideally, the metadata storage microservice will offer an endpoint to advertise its data model, so that the frontend app can make sure that the editor configuration is compatible with this data model (e.g. do not include fields not present, check field types, make sure all mandatory fields are present...). This will be especially relevant when/if custom fields can be introduced in the data model of the metadata storage microservice.
 
 ## Metadata storage microservice
 
