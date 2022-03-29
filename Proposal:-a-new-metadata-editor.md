@@ -59,16 +59,16 @@ Seeing the size of such an undertaking, we want to start a crowdfunding campaign
 
 Please refer to our blog post for a description of the crowdfunding campaign and its different envisioned goals.
 
-// TODO: include link to blog post
+<< Link to blog post to be added soon >>
 
 # Technical Details
 
-As per the nature of the crowdfunding campaign we currently cannot settle on a precise architecture for this new project. I will describe here what corresponds to the "**true interoperability and self sufficiency**" goal, which is an objective that is both achievable and involves the biggest changes in architecture.
+As per the nature of the crowdfunding campaign we currently cannot settle on a precise architecture for this new project. I will describe here an objective that is both achievable and involves significant additions to the [GeoNetwork Microservices](https://github.com/geonetwork/geonetwork-microservices) project.
 
 This goal involves three components:
 * A frontend application using geonetwork-ui
-* A backend microservice for storing metadata in a native format (e.g. in a relational DB using Hibernate)
-* A backend microservice for transforming metadata from and to interoperability formats (DCAT, ISO, JSON-LD, STAC etc.)
+* A backend microservice for storing metadata
+* A backend microservice for transforming metadata from and to XML formats (iso19139, iso19115-3 etc.)
 
 ## Frontend application
 
@@ -125,7 +125,7 @@ sections:
         # - array: adds controls for adding and removing elements in the array
 
         # This field can include an expression, e.g.
-        # required: ${{ isEmpty(record.fields[‘otherTitle’]) }}
+        # required: ${{ isEmpty(record.fields['otherTitle']) }}
         required: true
 
         readOnly: false
@@ -189,19 +189,15 @@ sections:
 
 To facilitate the process of creating custom editor forms, a sandbox-type app could be hosted e.g. on GH pages to let people experiment with a config file and see the result right away. This would be similar to the [Swagger Editor](https://editor.swagger.io/).
 
-Ideally, the metadata storage microservice will offer an endpoint to advertise its data model, so that the frontend app can make sure that the editor configuration is compatible with this data model (e.g. do not include fields not present, check field types, make sure all mandatory fields are present...). This will be especially relevant when/if custom fields can be introduced in the data model of the metadata storage microservice.
+## Metadata editor microservice
 
-## Metadata storage microservice
+In order to uncouple the process of authoring metadata with the XML schema used to store metadata in GeoNetwork, a new "metadata editor" backend microservice will be introduced. Its responsibility will be to offer an API for interacting with metadata records in a native format instead of XML documents. The data model used for this will be built to accommodate the most common usages, for example: title, abstract, contacts, links to online resources, usage and download constraints, etc.
 
-In order to uncouple the process of authoring metadata with the schema used to store metadata in GeoNetwork, a new "metadata storage" backend microservice will be introduced. Its responsibility will be to store metadata in a native format, e.g. in a relational database using Hibernate. The data model used for this will be built to accommodate the most common usages, for example: title, abstract, contacts, links to online resources, usage and download constraints, etc.
-
-This new service will have a scope as limited as possible, and basically offer a CRUD over all metadata records which will be classified by organizations. Then, the frontend app will communicate with this service to read and write records in a straightforward way.
+Its API will allow reading records by UUID, editing records, deleting and creating new records. Internally this microservice will interact with the GeoNetwork database; it will also rely on the converter microservice (see next paragraph) to transform metadata records from and to iso19139. This means that all the metadata records present in the GeoNetwork database can be edited in the new editor, and all metadata management functions in GeoNetwork can still be used on the records that were authored in the new editor. GeoNetwork is still the source of truth in that scenario.
 
 ## Metadata converter microservice
 
-This service will be responsible for converting metadata from and to established schemas of any kinds. Its responsibility will be limited to applying predefined processes to either native metadata objects coming from the storage microservice, or documents (either JSON or XML) coming from third party sources to be then transformed to native objects.
-
-It will offer an `/import` endpoint to push new records in the storage microservice.
+This service will be responsible for converting metadata from and to established schemas of any kinds. Its responsibility will be limited to applying predefined processes to either native metadata objects coming from the editor microservice, or XML metadata coming from the GeoNetwork database to be then transformed to native objects.
 
 A schema is nothing more than:
 * A transformation from a native object to an interoperable document (out)
@@ -210,19 +206,11 @@ A schema is nothing more than:
 
 How transformations will work exactly has yet to be determined.
 
-## OGC API Records microservice
-
-With the introduction of the two previous services, the OGC API Records endpoint can be adapted and rely on those to provide more possibilities for exploring the catalog. Essentially, it will allow consumers to query the catalog content in any schema, provided an output transformation for it has been defined.
-
-This can be used to expose the storage microservices contents to legacy GeoNetwork catalogs which can then harvest the OGC API Records endpoint, for instance in ISO19139. As a result, metadata authored using the new editor will end up in the organization's GeoNetwork catalog. Provided metadata is organized into groups, GeoNetwork should then be able to set the correct permissions to each metadata for further management if needed.
-
-This will be effectively a replacement (albeit very basic) of the `csw` endpoint in legacy GeoNetwork. Search capabilities will have to be added later on.
-
 ## Example architecture
 
-This showcases what a new architecture relying on the above microservices could look like. **This is a very simple schema and is only intended as a basis for further discussions and studies**.
+This showcases what a new architecture relying on the above microservices would look like.
 
-![image](https://user-images.githubusercontent.com/10629150/160168220-b2ce43dd-9b93-4ec0-9f81-be9fcb4609bd.png)
+![image](https://user-images.githubusercontent.com/10629150/160613990-34433815-f3df-4522-85fd-02ba35ec5253.png)
 
 
 # Voting History
