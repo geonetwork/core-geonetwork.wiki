@@ -61,6 +61,8 @@ Please refer to our blog post for a description of the crowdfunding campaign and
 
 << Link to blog post to be added soon >>
 
+We currently have two customers who pledged an amount of **50k€ at least** for this project, and we hope to be able to start development work by July 2022 after a crowdfunding campaign running up to June 2022.
+
 # Technical Details
 
 As per the nature of the crowdfunding campaign we currently cannot settle on a precise architecture for this new project. I will describe here an objective that is both achievable and involves significant additions to the [GeoNetwork Microservices](https://github.com/geonetwork/geonetwork-microservices) project.
