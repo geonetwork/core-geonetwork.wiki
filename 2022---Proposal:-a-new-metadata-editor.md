@@ -10,14 +10,14 @@ olivier.guyot@camptocamp.com, florent.gravin@camptocamp.com
       <td>Release</td><td>TBD</td>
   </tr>
   <tr>
-      <td>Resources</td><td>Depending on the amounts pledged during crowdfunding</td>
+      <td>Resources</td><td>TBD</td>
       <td>Ticket #</td><td>-</td>
   </tr>
   <tr>
       <td>Source code</td><td colspan="3">-</td>
   </tr>
   <tr>
-      <td>Funding</td><td colspan="3">Community funding through a crowdfunding campaign lead by Camptocamp</td>
+      <td>Funding</td><td colspan="3">geo2France, DataGrandEst and other interested parties which are willing to join the effort</td>
   </tr>
 </table>
 
@@ -55,17 +55,9 @@ The new metadata editor would be built on three principles:
 
    We want to offer powerful tools and options for completely configuring the editor and the way it is laid out. Each organization will be able to choose what fields should be shown in what section, what are the default or allowed values, which parts should be hidden or conditionally shown, etc. This is similar in principle to what the `config-editor.xml` file currently allows in GeoNetwork, except that our approach will be used from the start and not as an optional way to "tweak" an existing form.
 
-Seeing the size of such an undertaking, we want to start a crowdfunding campaign in order to provide funds and resources for this project. We have been collecting opinions and interest for several months now and have gathered enough confidence to say that this will appeal to a large number of GeoNetwork users and administrators, and that enough people will be willing to pledge financial support for this campaign to succeed.
-
-Please refer to our blog post for a description of the crowdfunding campaign and its different envisioned goals.
-
-<< Link to blog post to be added soon >>
-
-We currently have two customers who pledged an amount of **50k€ at least** for this project, and we hope to be able to start development work by July 2022 after a crowdfunding campaign running up to June 2022.
-
 # Technical Details
 
-As per the nature of the crowdfunding campaign we currently cannot settle on a precise architecture for this new project. I will describe here an objective that is both achievable and involves significant additions to the [GeoNetwork Microservices](https://github.com/geonetwork/geonetwork-microservices) project.
+We currently cannot settle on a precise architecture for this new project. I will describe here an objective that is both achievable and involves significant additions to the [GeoNetwork Microservices](https://github.com/geonetwork/geonetwork-microservices) project.
 
 This goal involves three components:
 * A frontend application using geonetwork-ui
