@@ -208,7 +208,9 @@ This showcases what a new architecture relying on the above microservices would 
 
 
 # Voting History
- * Vote Proposed: meeting to be scheduled (first week of April 2022?)
+Vote Proposed the 6th of April 2022
+* Jo Cook +1
+* Florent Gravin +1
 
 # Participants
  * All
