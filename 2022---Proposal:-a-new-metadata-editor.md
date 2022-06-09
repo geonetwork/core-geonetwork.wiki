@@ -209,8 +209,12 @@ This showcases what a new architecture relying on the above microservices would 
 
 # Voting History
 Vote Proposed the 6th of April 2022
-* Jo Cook +1
-* Florent Gravin +1
+* Jo Cook
+* Florent Gravin
+* Jeroen Ticheler
+* Jose Garcia
+* François-Xavier Prunayre
+* Simon Pigot
 
 # Participants
  * All
