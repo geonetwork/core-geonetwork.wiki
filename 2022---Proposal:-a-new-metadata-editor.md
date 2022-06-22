@@ -213,8 +213,10 @@ Vote Proposed the 6th of April 2022
 * Florent Gravin +1
 * Jeroen Ticheler +1
 * Jose Garcia +1
-* François-Xavier Prunayre
 * Simon Pigot +1
+* François-Xavier Prunayre
+* Emanuele Tajariol
+* Paul van Genuchten
 
 # Participants
  * All
