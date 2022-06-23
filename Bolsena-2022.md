@@ -55,3 +55,10 @@ Topics to talk about/things to do
    See pull request for detailed progress, presently trying to ask harvesters to create an appender on the fly.
       
 3. Javascript Converter microservice from pivot to ISO
+
+4. Integration tests for GeoNetwork (Ian/Joe)
+   
+   Made some progress, needs some works (2/3 of the way making the existing tests work against 3.12)
+   
+   We think this will be easier on GeoNetwork 4 where Michel has been doing clean up for accessibility (resulting in clear identifiers).
+
