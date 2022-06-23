@@ -62,3 +62,8 @@ Topics to talk about/things to do
    
    We think this will be easier on GeoNetwork 4 where Michel has been doing clean up for accessibility (resulting in clear identifiers).
 
+5. Getting the XForms prototype from 2008 running (Volker/François)
+
+   We were be able to get the prototype from https://sourceforge.net/p/geonetwork/code/HEAD/tree/sandbox/geonetworkui/BlueNetMEST/ ([[r1465]](https://sourceforge.net/p/geonetwork/code/1465/)) running. You couldn't really interact with the editor, but at least see it: 
+![image](https://user-images.githubusercontent.com/42839/175282104-be095a0c-2b53-4640-8669-f4eb138c3654.png)
+
