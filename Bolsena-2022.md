@@ -105,6 +105,14 @@ See https://github.com/geonetwork/core-geonetwork/pull/6415, https://github.com/
 
 See https://github.com/geonetwork/core-geonetwork/pull/6395
 
+#### Improve format support and more homogeneous icons & label (Francois, Michel)
+
+See https://github.com/geonetwork/core-geonetwork/pull/6411, https://github.com/geonetwork/core-geonetwork/pull/6101
+
+![image](https://user-images.githubusercontent.com/1701393/175485699-cc16a59a-69e8-47ef-be1c-cd3931deac48.png)
+
+
+
 #### Others
 
 * Configure user profile allowed to delete published https://github.com/geonetwork/core-geonetwork/pull/6398
