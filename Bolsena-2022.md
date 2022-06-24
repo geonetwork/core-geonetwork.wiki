@@ -4,7 +4,7 @@ Link to the event: [Bolsena_Code_Sprint_2022](https://wiki.osgeo.org/wiki/Bolsen
 
 ## Presentations & discussions
 
-### JRC harvesting presentation (David, Jose)
+#### JRC harvesting presentation (David, Jose)
 
 Next to GeoNetwork can be installed a new CSW harvester and a link checker application that can be configured from GeoNetwork harvesting console. The progress of the task can be followed from the console too.
 
@@ -13,12 +13,12 @@ Next to GeoNetwork can be installed a new CSW harvester and a link checker appli
 
 Topics to talk about/things to do
 
-## Community
+#### Community
 
 * Future of GN - What's each-other's vision for (the future of) GN - UI, Backend, Microservices
 * GN Team organization
 
-## Project features
+#### Project features
 
 * A11y review PR for map panels
 * DCAT (rdf) catalog output
@@ -35,7 +35,7 @@ Topics to talk about/things to do
 * Batch indexing/task - asynchronous tasks - sometimes the client is gone and server task is still running - use a polling system? SSE.
 * How to make/use 1 microservice architecture (based on JRC infrastructure?)
 
-## Project updates
+#### Project updates
 
 * JAVA8 to JAVA11
 * AngularJS (no issue for the enterprise version)
@@ -45,7 +45,7 @@ Topics to talk about/things to do
   * Dependabot reviews
 * Saxon XML update? GeoNetwork use an old version of Saxon not easy to update because some features (eg. Java calls) are not opensource in latest Saxon. Hard to update.
 
-## Releases & documentation
+#### Releases & documentation
 
 * Making release on github only ? Check for GitHub statistics - Sourceforge is still preferred as it provides statistics (and has the history)
 * integrate HNAP user manual
