@@ -13,10 +13,17 @@ Next to GeoNetwork can be installed a new CSW harvester and a link checker appli
 
 Topics to talk about/things to do
 
+## Community
+
+* Future of GN - What's each-other's vision for (the future of) GN - UI, Backend, Microservices
+* GN Team organization
+
+## Project features
+
+* A11y review PR for map panels
 * DCAT (rdf) catalog output
   * can export DCAT from current CSW
   * could be implemented in OGC API records
-* AngularJS (no issue for the enterprise version)
 * DataVerse
   * Dataverse output, DCAT output
   * Dataverse provides OAI-PMH client and server, v3 support it, v4 needs some work to move to Elasticsearch (https://github.com/geonetwork/core-geonetwork/issues/4727)
@@ -25,20 +32,25 @@ Topics to talk about/things to do
 * Data API
 * Geospatial search
 * Publisher entries
-* Future of GN - What's each-other's vision for (the future of) GN - UI, Backend, Microservices
-* GN Team organization
-* integrate HNAP user manual
-* A11y review PR for map panels
 * Batch indexing/task - asynchronous tasks - sometimes the client is gone and server task is still running - use a polling system? SSE.
 * How to make/use 1 microservice architecture (based on JRC infrastructure?)
-* Automatic security/vulnerability check
-* PR for updating Spring security version
-* Remove keycloak client - reached end of life
-* Dependabot reviews
-* Publish artifacts to main OSGeo repo (snapshots)
-* Making release on github only ? Check for GitHub statistics - Sourceforge is still preferred as it provides statistics (and has the history)
+
+## Project updates
+
 * JAVA8 to JAVA11
+* AngularJS (no issue for the enterprise version)
+* Automatic security/vulnerability check
+  * PR for updating Spring security version
+  * Remove keycloak client - reached end of life
+  * Dependabot reviews
 * Saxon XML update? GeoNetwork use an old version of Saxon not easy to update because some features (eg. Java calls) are not opensource in latest Saxon. Hard to update.
+
+## Releases & documentation
+
+* Making release on github only ? Check for GitHub statistics - Sourceforge is still preferred as it provides statistics (and has the history)
+* integrate HNAP user manual
+* Publish artifacts to main OSGeo repo (snapshots)
+
 
 ## Work items
 
