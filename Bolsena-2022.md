@@ -150,4 +150,9 @@ You couldn't really interact with the editor, but at least see it:
 
 
 ### Javascript Converter microservice from pivot to ISO
+- Investigate monorepo architecture in geonetwork-ui to implement Node backend
+- Start a minimal pivot schema and use an orm to map it in postgres
+- openapi and swagger UI
+- Beginning of IS Convert
+https://github.com/geonetwork/geonetwork-ui/tree/nestjs-api/apps/editor-api
 
