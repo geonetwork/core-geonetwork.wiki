@@ -28,11 +28,9 @@ Use of commercial support providers with a demonstrated capacity to contribute t
 
 ## Coming events 
 
-* [[Bolsena 2022]]
-
 ## Past events 
 
-
+* [[Bolsena 2022]]
 * [[Geonetwork codesprint June 2021]]
 * [[GeoNetwork DCAT2 codesprint April 2021]]
 * [[GeoNetwork OGC API Records codesprint February 2021]]
