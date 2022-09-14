@@ -28,11 +28,12 @@ Use of commercial support providers with a demonstrated capacity to contribute t
 
 ## Coming events 
 
-* [FOSS4G Firenze - State of GeoNetwork](https://talks.osgeo.org/foss4g-2022/talk/XNSHYD/)
 
+* [[OGC API Records sprint 2022]]
 
 ## Past events 
 
+* [FOSS4G Firenze - State of GeoNetwork](https://talks.osgeo.org/foss4g-2022/talk/XNSHYD/)
 * [FOSS4G Firenze - GeoNetwork INSPIRE Workshop](https://talks.osgeo.org/foss4g-2022-workshops/talk/QGEHMJ/) - [Presentation](https://tinyurl.com/nhe4swxd)
 * [[Bolsena 2022]]
 * [[Geonetwork codesprint June 2021]]
