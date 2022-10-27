@@ -1,13 +1,16 @@
-# When & Where?
+# "Keep it simple sprint" - try to make first usage of GeoNetwork easier - discuss good defaults.
+
+## When & Where?
 
 
-# Who?
+## Who?
 
 * Francois Prunayre
 
-# Sponsors
+## Sponsors
 
-# Agenda
+## Agenda
+
 
 * Default templates / remove obscur one - keep only one for dataset/service
 * Editor / simplify default view (with changes like this one, maybe use the label above mode by default ?, remove unsupported INSPIRE view in ISO19139 ?)
