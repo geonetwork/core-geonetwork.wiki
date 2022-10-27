@@ -1,4 +1,6 @@
-# "Keep it simple sprint" - try to make first usage of GeoNetwork easier - discuss good defaults.
+# "Keep it simple sprint"
+
+Try to make first usage of GeoNetwork easier - discuss and set good defaults.
 
 ## When & Where?
 
