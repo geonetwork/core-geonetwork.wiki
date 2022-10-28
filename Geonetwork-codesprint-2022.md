@@ -8,6 +8,7 @@ Try to make first usage of GeoNetwork easier - discuss and set good defaults.
 ## Who?
 
 * Francois Prunayre
+* ...
 
 ## Sponsors
 
@@ -29,6 +30,6 @@ Try to make first usage of GeoNetwork easier - discuss and set good defaults.
 
 
   * Categories / Remove default ones which are quite old and most of the time never used
-  * UI settings doc and layout improvement 
+  * UI settings doc and layout improvement https://github.com/geonetwork/core-geonetwork/pull/6600
 * ...
 
