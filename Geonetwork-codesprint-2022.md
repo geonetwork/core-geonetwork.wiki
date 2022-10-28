@@ -24,6 +24,10 @@ Try to make first usage of GeoNetwork easier - discuss and set good defaults.
   * ISO19139 / Feature catalogue are managed in editor side panel / hide from main form ? Same for distribution.
 * Admin 
   * Harvester / Disabled by default less common ones to have only the main one by default 
+
+![image](https://user-images.githubusercontent.com/1701393/198519082-cb48f35e-5dcb-4301-b9f1-bb068dd5ac83.png)
+
+
   * Categories / Remove default ones which are quite old and most of the time never used
   * UI settings doc and layout improvement 
 * ...
