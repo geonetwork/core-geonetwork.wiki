@@ -4,10 +4,13 @@ Try to make first usage of GeoNetwork easier - discuss and set good defaults.
 
 ## When & Where?
 
+* Bennekom, NL
+* Online
 
 ## Who?
 
 * Francois Prunayre
+* Michel Gabriel
 * ...
 
 ## Sponsors
