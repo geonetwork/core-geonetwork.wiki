@@ -17,6 +17,7 @@ Try to make first usage of GeoNetwork easier - discuss and set good defaults.
 
 ## Agenda
 
+### GeoNetwork good defaults
 
 * Default templates / remove "obscur" one - keep only one for dataset/service - See https://github.com/geonetwork/core-geonetwork/tree/main/schemas/iso19139/src/main/plugin/iso19139/templates
 * Editor  
@@ -36,3 +37,7 @@ Try to make first usage of GeoNetwork easier - discuss and set good defaults.
   * UI settings doc and layout improvement https://github.com/geonetwork/core-geonetwork/pull/6600
 * ...
 
+### OGC API Records
+
+* https://github.com/geonetwork/geonetwork-microservices/pull/59
+* Release ?
