@@ -4,6 +4,10 @@ Welcome to the core-geonetwork wiki!
 
 * [[GeoNetwork Change Proposals]]
 
+## PSC Meeting Reports
+
+- https://github.com/geonetwork/core-geonetwork/wiki/2023---PSC-Meeting-Reports
+
 ## Financial Support
 
 Successful open source development requires a sustainable financial story. The GeoNetwork project teams asks for your financial support:
