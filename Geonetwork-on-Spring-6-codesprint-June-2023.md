@@ -17,13 +17,15 @@
 
 ## Java 11 runtime tests
 
-The application is running fine with:
+Based on https://github.com/geonetwork/core-geonetwork/pull/6276, the application is running fine with:
 * `mvn jetty:run` 
 * from the release build 
-* not from Intellij? Fixed with maven 3.8.7 instead of 3.8.1 
+* from Intellij
+
+Failed to startup in Intellij while using maven 3.8.1. Fixed with maven 3.8.7. 
 
 
-One issue identified:
+One runtime issue identified:
 
 * Metrics are failing http://localhost:8080/geonetwork/monitor/metrics?pretty=true
 ```
