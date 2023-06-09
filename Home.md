@@ -32,7 +32,7 @@ Use of commercial support providers with a demonstrated capacity to contribute t
 
 ## Coming events 
 
-* [[Geonetwork codesprint 2022]]
+* [[Geonetwork on Spring 6 codesprint June 2023]]
 
 
 ## Past events 
