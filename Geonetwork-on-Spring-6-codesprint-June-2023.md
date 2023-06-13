@@ -17,10 +17,12 @@
 
 ## Java 11 runtime tests
 
-Based on https://github.com/geonetwork/core-geonetwork/pull/6276, the application is running fine with:
+Based on https://github.com/geonetwork/core-geonetwork/pull/6276, the application is starting up with:
 * `mvn jetty:run` 
 * from the release build 
 * from Intellij
+
+### Issues
 
 Failed to startup in Intellij while using maven 3.8.1. Fixed with maven 3.8.7. 
 
@@ -37,7 +39,9 @@ Fixed by
 ```
 or we have to update or migrate to other library.
 
-Conclusion: GeoNetwork on Java 11 looks to be usable.
+### Conclusion
+
+GeoNetwork on Java 11 looks to be usable.
 
 
 
