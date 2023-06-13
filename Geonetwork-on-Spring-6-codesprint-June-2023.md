@@ -119,6 +119,7 @@ Libraries to add/update:
 - [ ] Java / ServiceManager / EofException
 - [ ] Java / MailUtil / use jakarta.mail.*?
 - [ ] Spring security / Check openid (getClientRegistration), keycloak (todo), cas (change to apero)
+- [ ] Wro4J / https://github.com/wro4j/wro4j/issues/1135
 - [ ] Jetty on maven plugin/deps/docker
 - [ ] ...
 
