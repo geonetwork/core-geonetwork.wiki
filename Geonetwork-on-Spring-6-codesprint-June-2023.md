@@ -11,7 +11,7 @@
 # Agenda
 
 - [x] Java 11 runtime tests
-- [ ] > Metrics is broken (but probably not much used)
+- [ ] > Metrics is broken (but probably not much used - check https://www.baeldung.com/spring-boot-3-observability)
 - [ ] Java 17 runtime tests
 - [ ] Spring 6 and hibernate 6 
 
