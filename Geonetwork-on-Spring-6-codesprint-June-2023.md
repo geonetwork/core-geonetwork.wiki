@@ -118,7 +118,7 @@ Libraries to add/update:
 - [ ] Java / ReadOnlyMvcInterceptor / Something to remove?
 - [ ] Java / ServiceManager / EofException
 - [ ] Java / MailUtil / use jakarta.mail.*?
-- [ ] Spring security / Check openid, keycloak (todo), cas (change to apero)
+- [ ] Spring security / Check openid (getClientRegistration), keycloak (todo), cas (change to apero)
 - [ ] Jetty on maven plugin/deps/docker
 - [ ] ...
 
