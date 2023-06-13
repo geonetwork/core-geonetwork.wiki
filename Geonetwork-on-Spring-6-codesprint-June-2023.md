@@ -11,7 +11,7 @@
 # Agenda
 
 - [x] Java 11 runtime tests
-- [ ] > Metrics is broken (but probably not much used - check https://www.baeldung.com/spring-boot-3-observability)
+- [x] > Metrics is broken
 - [ ] Java 17 runtime tests
 - [ ] Spring 6 and hibernate 6 
 
@@ -31,7 +31,11 @@ One runtime issue identified:
 ```
 HTTP ERROR 500 java.lang.reflect.InaccessibleObjectException: Unable to make public long com.sun.management.internal.OperatingSystemImpl.getOpenFileDescriptorCount() accessible: module jdk.management does not "opens com.sun.management.internal" to unnamed module @4f7f59dd
 ```
-
+Fixed by 
+```
+--add-opens jdk.management/com.sun.management.internal=ALL-UNNAMED
+```
+or we have to update or migrate to other library.
 
 Conclusion: GeoNetwork on Java 11 looks to be usable.
 
