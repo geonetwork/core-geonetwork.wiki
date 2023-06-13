@@ -117,6 +117,7 @@ Libraries to add/update:
 - [ ] Cache / Ehcache 2 to 3 migration https://www.ehcache.org/documentation/3.10/migration-guide.html and https://docs.jboss.org/hibernate/orm/6.2/userguide/html_single/Hibernate_User_Guide.html#caching-provider-jcache-cache-manager
 - [ ] Jetty on maven plugin/deps/docker
 - [ ] Java / ReadOnlyMvcInterceptor / Something to remove?
+- [ ] Java / ServiceManager / EofException
 - [ ] ...
 
 
