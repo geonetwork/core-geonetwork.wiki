@@ -51,6 +51,8 @@ GeoNetwork on Java 11 looks to be usable.
 
 #### Java package access
 
+This type of issue is related to the fact that JDK17 does not provide `illegal-access` option and the default is like JDK11 `--illegal-access=deny`
+
 * java.lang
 ```
 module java.base does not "opens java.lang" to unnamed module
