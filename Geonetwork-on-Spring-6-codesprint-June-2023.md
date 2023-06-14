@@ -13,7 +13,8 @@
 - [x] Java 11 runtime tests
 - [x] > Metrics is broken
 - [ ] Java 17 runtime tests
-- [ ] Spring 6 and hibernate 6 
+- [ ] Spring 5 and hibernate 5 update 
+- [ ] Spring 6 and hibernate 6 evaluation
 
 ## Java 11 runtime tests
 
@@ -99,8 +100,14 @@ So it probably means that GeoNetwork will then require (to be confirmed):
 * Tomcat 10
 * Jetty 11
 
+# Spring 5 update
 
-# Spring 6 migration
+- [ ] Spring 5 update to latest version.
+
+
+# Spring 6 migration?
+
+Evaluate Spring 6 migration.
 
 Related documents:
 * https://github.com/spring-projects/spring-framework/wiki/Upgrading-to-Spring-Framework-6.x
