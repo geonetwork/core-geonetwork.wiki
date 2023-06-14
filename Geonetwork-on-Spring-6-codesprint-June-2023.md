@@ -102,7 +102,10 @@ So it probably means that GeoNetwork will then require (to be confirmed):
 
 # Spring 5 update
 
-- [ ] Spring 5 update to latest version.
+Update to latest version:
+
+- [ ] Spring, Hibernate 5
+- [ ] Jetty 9, 
 
 
 # Spring 6 migration?
