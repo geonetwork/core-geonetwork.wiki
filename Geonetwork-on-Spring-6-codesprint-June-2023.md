@@ -11,7 +11,6 @@
 # Agenda
 
 - [x] Java 11 runtime tests
-- [x] > Metrics is broken
 - [ ] Java 17 runtime tests
 - [ ] Spring 5 and hibernate 5 update 
 - [ ] Spring 6 and hibernate 6 evaluation
@@ -30,7 +29,7 @@ Failed to startup in Intellij while using maven 3.8.1. Fixed with maven 3.8.7.
 
 One runtime issue identified:
 
-* Metrics are failing http://localhost:8080/geonetwork/monitor/metrics?pretty=true
+* Metrics `getOpenFileDescriptorCount` is failing on API call http://localhost:8080/geonetwork/monitor/metrics?pretty=true
 ```
 HTTP ERROR 500 java.lang.reflect.InaccessibleObjectException: 
 Unable to make public long
