@@ -70,17 +70,19 @@ fixed by
 * javax.annotation
 
 ```
-Error creating bean with name 'translationPackBuilder' defined in file [classes/org/fao/geonet/api/tools/i18n/TranslationPackBuilder.class]: 
+Error creating bean with name 'translationPackBuilder' defined in file 
+[classes/org/fao/geonet/api/tools/i18n/TranslationPackBuilder.class]: 
 Post-processing of merged bean definition failed; nested exception is 
 java.lang.NoSuchMethodError: 'java.lang.String javax.annotation.Resource.lookup()'
 ```
 
-Moving to jakarta (as done by Spring 6.3+) eg.
-https://docs.openrewrite.org/recipes/java/migrate/jakarta/javaxannotationmigrationtojakartaannotation ?
+Moving to jakarta EE9+ as done by Spring 6+
 
-Tested (do not update all classes - can be done by search/replace):
+Tested with https://docs.openrewrite.org/recipes/java/migrate/jakarta/javaxannotationmigrationtojakartaannotation:
 ```
-mvn -U org.openrewrite.maven:rewrite-maven-plugin:run   -Drewrite.recipeArtifactCoordinates=org.openrewrite.recipe:rewrite-migrate-java:RELEASE   -Drewrite.activeRecipes=org.openrewrite.java.migrate.jakarta.JavaxAnnotationMigrationToJakartaAnnotation
+mvn -U org.openrewrite.maven:rewrite-maven-plugin:run \
+  -Drewrite.recipeArtifactCoordinates=org.openrewrite.recipe:rewrite-migrate-java:RELEASE  \
+  -Drewrite.activeRecipes=org.openrewrite.java.migrate.jakarta.JavaxAnnotationMigrationToJakartaAnnotation
 ```
 
 #### org.codehaus.groovy.vmplugin.v7.Java7
@@ -96,21 +98,22 @@ java.lang.NoClassDefFoundError: Could not initialize class org.codehaus.groovy.v
 
 In order to run on Java 17+, Spring 6 migration is required (and Spring 6 requires Java 17 and Jakarta EE9).
 
-So it probably means that GeoNetwork will then require (to be confirmed):
+So it probably means that GeoNetwork will then require at least (to be confirmed):
 * maven 3.8.7+
 * Java 17
 * Tomcat 10
 * Jetty 11
+and also require that all dependencies used also moved to Jakarta EE9, Spring 6 
 
 # Spring 5 update
 
 Update to latest version:
 
-- [ ] Spring, Hibernate 5
-- [ ] Jetty 9, 
+- [x] Spring, Hibernate 5
+- [x] Jetty 9
 
 
-# Spring 6 migration?
+# Spring 6 migration evaluation?
 
 Evaluate Spring 6 migration.
 
@@ -120,17 +123,18 @@ Related documents:
 
 "Spring Framework 6 and Spring Boot 3 based applications will require a minimum of JDK 17 at runtime, as well as a minimum of Tomcat 10 / Jetty 11"
 
-Libraries to add/update:
+At build time, libraries to add/update:
 - [ ] Spring 
-- [ ] Jakarta EE9 javax.annotation > jakarta.annotation, javax.servlet imports to jakarta.servlet
 - [ ] Hibernate Validator 8.0
-- [ ] Hibernate ORM 6.3 moved to Jakarta https://hibernate.atlassian.net/browse/HHH-16563?jql=project%20%3D%20HHH%20AND%20component%20%3D%20hibernate-jpamodelgen
+- [ ] Hibernate ORM 6.3 moved to Jakarta https://hibernate.atlassian.net/browse/HHH-16563?
+- [ ] Jakarta EE9 javax.annotation > jakarta.annotation, javax.servlet imports to jakarta.servlet
+jql=project%20%3D%20HHH%20AND%20component%20%3D%20hibernate-jpamodelgen
 - [ ] Password stored in database / EncryptedStringType not supported by jasypt https://github.com/jasypt/jasypt/issues/147
 - [ ] Cache / Ehcache 2 to 3 migration https://www.ehcache.org/documentation/3.10/migration-guide.html and https://docs.jboss.org/hibernate/orm/6.2/userguide/html_single/Hibernate_User_Guide.html#caching-provider-jcache-cache-manager
 - [ ] Java / ReadOnlyMvcInterceptor / Something to remove?
-- [ ] Java / ServiceManager / EofException
-- [ ] Java / MailUtil / use jakarta.mail.*?
-- [ ] Spring security / Check openid (getClientRegistration), keycloak (todo), cas (change to apero)
+- [ ] Java / ServiceManager / Jetty dependency on EofException
+- [ ] Java / MailUtil / use jakarta.mail.* / Any alternative?
+- [ ] Spring security / Check openid (getClientRegistration), keycloak (todo), cas (changed to apero instead of casig)
 - [ ] Wro4J / No support for Spring6 https://github.com/wro4j/wro4j/issues/1135
 - [ ] HTTP Proxy / Jakarta migration in progress https://github.com/mitre/HTTP-Proxy-Servlet/pull/238#issuecomment-1563728877
 - [ ] Camel / https://camel.apache.org/blog/2022/05/camel317-whatsnew/
