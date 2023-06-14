@@ -10,6 +10,9 @@
 
 # Agenda
 
+The main goal of this sprint is to evaluate the update of GeoNetwork to Java 11, Java 17, identify issues, and try to limit the number of critical security vulnerabilities that can be fixed by library updates.
+
+
 - [x] Java 11 runtime tests
 - [ ] Java 17 runtime tests
 - [ ] Spring 5 and hibernate 5 update 
