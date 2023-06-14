@@ -43,7 +43,7 @@ or we have to update or migrate to other library.
 ### Conclusion
 
 GeoNetwork on Java 11 looks to be usable.
-
+Question: Do we keep the possibility to build with Java 8 ? or we just move to Java 11 and add a warning if Java >11.
 
 
 ## Java 17 or 20 runtime tests
