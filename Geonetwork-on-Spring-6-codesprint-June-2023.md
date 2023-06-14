@@ -32,13 +32,16 @@ One runtime issue identified:
 
 * Metrics are failing http://localhost:8080/geonetwork/monitor/metrics?pretty=true
 ```
-HTTP ERROR 500 java.lang.reflect.InaccessibleObjectException: Unable to make public long com.sun.management.internal.OperatingSystemImpl.getOpenFileDescriptorCount() accessible: module jdk.management does not "opens com.sun.management.internal" to unnamed module @4f7f59dd
+HTTP ERROR 500 java.lang.reflect.InaccessibleObjectException: 
+Unable to make public long
+ com.sun.management.internal.OperatingSystemImpl.getOpenFileDescriptorCount() accessible: 
+module jdk.management does not "opens com.sun.management.internal" 
+to unnamed module @4f7f59dd
 ```
 Fixed by 
 ```
 --add-opens jdk.management/com.sun.management.internal=ALL-UNNAMED
 ```
-or we have to update or migrate to other library.
 
 ### Conclusion
 
