@@ -118,7 +118,11 @@ Update to latest version:
 
 Branch https://github.com/geonetwork/core-geonetwork/tree/lib-spring5
 
-
+Questions:
+* GN 4.4.0 ?
+* Java 8 and 11 or only 11 support ?
+* Need for warning message when running Java >11 ?
+* Doc update (JVM config, max version of Jetty/Tomcat)
 
 # Spring 6 migration evaluation?
 
