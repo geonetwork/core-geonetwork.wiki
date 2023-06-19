@@ -116,6 +116,9 @@ Update to latest version:
 - [x] Spring, Hibernate 5
 - [x] Jetty 9
 
+Branch https://github.com/geonetwork/core-geonetwork/tree/lib-spring5
+
+
 
 # Spring 6 migration evaluation?
 
@@ -145,7 +148,7 @@ jql=project%20%3D%20HHH%20AND%20component%20%3D%20hibernate-jpamodelgen
 - [ ] Jetty on maven plugin/deps/docker
 - [ ] ...
 
-
+Branch https://github.com/fxprunayre/core-geonetwork/tree/lib-spring6
 
 
 # Startup or build warning
@@ -179,6 +182,32 @@ docker run -v $PWD:/core-geonetwork aquasec/trivy image --cache-dir /core-geonet
 
 ```
 
+
+### Spring 5 branch analysis
+
+
+```
+org.springframework:spring-web (spring-web-5.3.27.jar) 
+https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2016-1000027
+https://github.com/spring-projects/spring-framework/blob/v5.3.27/src/docs/asciidoc/integration.adoc#remoting-httpinvoker
+
+org.jyaml:jyaml (jyaml-1.3.jar)
+https://mvnrepository.com/artifact/org.jyaml/jyaml 
+= No more recent version available
+
+org.mapfish.print:print-lib (print-lib-2.2.0.jar)
+https://github.com/mapfish/mapfish-print/security/advisories/GHSA-vjv6-gq77-3mjw - Does this apply to v2?
+
+org.apache.cxf:cxf-core (cxf-core-3.0.12.jar) 
+OpenCMIS https://mvnrepository.com/artifact/org.apache.chemistry.opencmis/chemistry-opencmis-client-api
+= No more recent version available
+= Add a module to exclude CMIS from build?
+    
+snakeyaml
+org.springdoc:springdoc-openapi-common 
+https://mvnrepository.com/artifact/org.springdoc/springdoc-openapi-common/1.7.0
+
+```
 
 
 # Related work
