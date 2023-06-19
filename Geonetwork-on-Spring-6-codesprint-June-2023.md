@@ -170,15 +170,16 @@ One goal is to also update libraries which have CRITICIAL vulnerabilities report
 ## Scan the application with trivy
 
 ```shell
-cd core-geonetwork
+export GNPATH=/core-geonetwork
+cd $GNPATH
 docker pull aquasec/trivy:latest
   
-docker run -v $PWD:/core-geonetwork aquasec/trivy fs --cache-dir /core-geonetwork/.trivycache/  --download-java-db-only
-docker run -v $PWD:/core-geonetwork aquasec/trivy fs --cache-dir /core-geonetwork/.trivycache/  --download-db-only
-docker run -v $PWD:/core-geonetwork aquasec/trivy \
-  rootfs --cache-dir /core-geonetwork/.trivycache/ \
+docker run -v $PWD:$GNPATH aquasec/trivy fs --cache-dir $GNPATH/.trivycache/  --download-java-db-only
+docker run -v $PWD:$GNPATH aquasec/trivy fs --cache-dir $GNPATH/.trivycache/  --download-db-only
+docker run -v $PWD:$GNPATH aquasec/trivy \
+  rootfs --cache-dir $GNPATH/.trivycache/ \
   --vuln-type library --skip-db-update --scanners vuln --severity CRITICAL \
-  /core-geonetwork/web/target/geonetwork
+  $GNPATH/web/target/geonetwork
 
 
 # Scanning docker image
