@@ -20,4 +20,9 @@ Topics to talk about/things to do
 
 ### geonetwork-ui
 - Documentation site with vitepress
+- test coverage report
+- pivot format as internal model
+
+### OGC API Records
+- facet proposal
 
