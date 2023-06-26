@@ -18,4 +18,6 @@ Topics to talk about/things to do
 
 ## Work items
 
+### geonetwork-ui
+- Documentation site with vitepress
 
