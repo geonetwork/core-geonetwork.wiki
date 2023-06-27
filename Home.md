@@ -32,11 +32,11 @@ Use of commercial support providers with a demonstrated capacity to contribute t
 
 ## Coming events 
 
-* [[Geonetwork on Spring 6 codesprint June 2023]]
 
 
 ## Past events 
 
+* [[Geonetwork on Spring 6 codesprint June 2023]]
 * [OGC API Records sprint 2022](https://github.com/opengeospatial/developer-events/blob/master/2022/Metadata-Code-Sprint/engineering-report/sections/results/geonetwork.adoc)
 * [FOSS4G Firenze - State of GeoNetwork](https://talks.osgeo.org/foss4g-2022/talk/XNSHYD/)
 * [FOSS4G Firenze - GeoNetwork INSPIRE Workshop](https://talks.osgeo.org/foss4g-2022-workshops/talk/QGEHMJ/) - [Presentation](https://tinyurl.com/nhe4swxd)
