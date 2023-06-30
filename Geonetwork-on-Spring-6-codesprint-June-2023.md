@@ -145,8 +145,8 @@ jql=project%20%3D%20HHH%20AND%20component%20%3D%20hibernate-jpamodelgen
 - [ ] Java / ServiceManager / Jetty dependency on EofException
 - [ ] Java / MailUtil / use jakarta.mail.* / Any alternative?
 - [ ] Spring security / Check openid (getClientRegistration), keycloak (todo), cas (changed to apero instead of casig)
-- [ ] Wro4J / No support for Spring6 https://github.com/wro4j/wro4j/issues/1135
-- [ ] HTTP Proxy / Jakarta migration in progress https://github.com/mitre/HTTP-Proxy-Servlet/pull/238#issuecomment-1563728877
+- [x] Wro4J / No support for Spring6 https://github.com/wro4j/wro4j/issues/1135
+- [x] HTTP Proxy / Jakarta migration in progress https://github.com/mitre/HTTP-Proxy-Servlet/pull/238#issuecomment-1563728877
 - [ ] Camel / https://camel.apache.org/blog/2022/05/camel317-whatsnew/
 - [ ] Jetty on maven plugin/deps/docker
 - [ ] ...
