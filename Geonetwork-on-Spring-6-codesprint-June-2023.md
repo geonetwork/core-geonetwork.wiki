@@ -186,7 +186,7 @@ docker run -v $PWD:/core-geonetwork aquasec/trivy image --cache-dir /core-geonet
 
 ```
 
-## Upgrade snakeyml
+### Upgrade snakeyml
 
 Some libraries like JCloud and ES High level client depend on `snakeyml` version 1.2.6 that has vulnerabilities.
 
@@ -211,15 +211,14 @@ Apparently, new versions of ES doesn't depend on that library, but doesn't provi
 For JCloud data storage should be checked if an upgrade is possible that depends on `snakeyaml` version 2.0 or to move it to a custom module, that is build on demand. As most GeoNetwork instalations doesn't require this feature (same strategy can be applied for CMIS and S3 storages).
 
 
-## Upgrade mapfish print
+### Upgrade mapfish print
 
 ```
 org.mapfish.print:print-lib (print-lib-2.2.0.jar)
-https://github.com/mapfish/mapfish-print/security/advisories/GHSA-vjv6-gq77-3mjw
 ```
 
-Vulnerability report was wrongly targetting version 2. The vulnerability only affects version 3. 
-Vulnerability report https://github.com/mapfish/mapfish-print/security/advisories/GHSA-vjv6-gq77-3mjw updated with the minimum version affected. 
+Vulnerability report was wrongly targeting version 2. The vulnerability only affects version 3. 
+Vulnerability report https://github.com/mapfish/mapfish-print/security/advisories/GHSA-vjv6-gq77-3mjw updated with the minimum version affected. Trivy java db not yet updated ?
 
 ### Spring web
 
