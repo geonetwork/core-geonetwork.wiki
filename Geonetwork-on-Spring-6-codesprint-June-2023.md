@@ -13,8 +13,8 @@ The main goal of this sprint is to evaluate the update of GeoNetwork to Java 11,
 
 
 - [x] Java 11 runtime tests
-- [ ] Java 17 runtime tests
-- [ ] Spring 5 and hibernate 5 update 
+- [x] Java 17 runtime tests
+- [x] Spring 5 and hibernate 5 update 
 - [ ] Spring 6 and hibernate 6 evaluation
 
 ## Java 11 runtime tests
