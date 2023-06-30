@@ -2,7 +2,6 @@
 
 * Jose
 * Francois
-* ...
 
 # Sponsors
 
