@@ -190,6 +190,12 @@ docker run -v $PWD:/core-geonetwork aquasec/trivy image --cache-dir /core-geonet
 
 Some libraries like JCloud and ES High level client depend on `snakeyml` version 1.2.6 that has vulnerabilities.
 
+```
+snakeyaml
+org.springdoc:springdoc-openapi-common 
+https://mvnrepository.com/artifact/org.springdoc/springdoc-openapi-common/1.7.0
+```
+
 Forcing the dependency to version 2.0, it builds and apparently it doesn't cause issues. But in the changes list, are indicated some backwards incompatible changes, that are hard to say if the related code is used: https://bitbucket.org/snakeyaml/snakeyaml/wiki/Changes
 
 ```
@@ -205,30 +211,42 @@ Apparently, new versions of ES doesn't depend on that library, but doesn't provi
 For JCloud data storage should be checked if an upgrade is possible that depends on `snakeyaml` version 2.0 or to move it to a custom module, that is build on demand. As most GeoNetwork instalations doesn't require this feature (same strategy can be applied for CMIS and S3 storages).
 
 
-### Spring 5 branch analysis
+## Upgrade mapfish print
+
+```
+org.mapfish.print:print-lib (print-lib-2.2.0.jar)
+https://github.com/mapfish/mapfish-print/security/advisories/GHSA-vjv6-gq77-3mjw
+```
+
+Vulnerability report was wrongly targetting version 2. The vulnerability only affects version 3. 
+Vulnerability report https://github.com/mapfish/mapfish-print/security/advisories/GHSA-vjv6-gq77-3mjw updated with the minimum version affected. 
+
+### Spring web
 
 
 ```
 org.springframework:spring-web (spring-web-5.3.27.jar) 
-https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2016-1000027
-https://github.com/spring-projects/spring-framework/blob/v5.3.27/src/docs/asciidoc/integration.adoc#remoting-httpinvoker
+```
+See 
+* https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2016-1000027
+* https://github.com/spring-projects/spring-framework/blob/v5.3.27/src/docs/asciidoc/integration.adoc#remoting-httpinvoker
 
+Does not apply to GeoNetwork configuration.
+
+
+### Remaining vulnerabilities:
+
+
+```
 org.jyaml:jyaml (jyaml-1.3.jar)
 https://mvnrepository.com/artifact/org.jyaml/jyaml 
 = No more recent version available
-
-org.mapfish.print:print-lib (print-lib-2.2.0.jar)
-https://github.com/mapfish/mapfish-print/security/advisories/GHSA-vjv6-gq77-3mjw - Does this apply to v2?
 
 org.apache.cxf:cxf-core (cxf-core-3.0.12.jar) 
 OpenCMIS https://mvnrepository.com/artifact/org.apache.chemistry.opencmis/chemistry-opencmis-client-api
 = No more recent version available
 = Add a module to exclude CMIS from build?
-    
-snakeyaml
-org.springdoc:springdoc-openapi-common 
-https://mvnrepository.com/artifact/org.springdoc/springdoc-openapi-common/1.7.0
-
+   
 ```
 
 
