@@ -20,6 +20,7 @@ Topics to talk about/things to do
 
 ### geonetwork-ui
 - Documentation site with vitepress
+- Handle GN4 backend version & compatibility
 - test coverage report
 - pivot format as internal model
 
