@@ -5,27 +5,27 @@ Link to the event: [Bolsena_Code_Sprint_2023](https://wiki.osgeo.org/wiki/Bolsen
 ## Presentations & discussions
 
 * Week 1
-** Monday: Group meeting 
-** Tuesday: 
-** Wednesday:
-** Thursday:
-** Friday: Group presentations
+  * Monday: Group meeting 
+  * Tuesday: 
+  * Wednesday:
+  * Thursday:
+  * Friday: Group presentations
 * Week 2
-** Monday:
-** Tuesday:
-** Wednesday: 
-** Thursday:
-** Friday: 
+  * Monday:
+  * Tuesday:
+  * Wednesday: 
+  * Thursday:
+  * Friday: 
 
 ## Agenda
 
 Topics to talk about/things to do
 
 * Week 1
-** Documentation: Gather sphinx-docs material for conversion
+  * Documentation: Gather sphinx-docs material for conversion
 * Week 2
-** Documentation: MkDocs Documentation
-** GeoTools 30-M0 upgrade test
+  * Documentation: MkDocs Documentation
+  * GeoTools 30-M0 upgrade test
 
 
 #### Community
