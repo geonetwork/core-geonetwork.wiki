@@ -27,6 +27,12 @@ Topics to talk about/things to do
 ### OGC API Records
 - facet proposal
 
+### OpenGIS Harmonization
+
+- Coordinate update / test of GeoTools 30-M0 milestone with co-sprinting activity on second week of sprint
+- Expect a script to run (changing package imports) and confirm project compiles and functions
+- OSGeo budget available to support affected projects if this can be of assistance
+
 ### Documentation
 
 **documentation content**
