@@ -4,9 +4,29 @@ Link to the event: [Bolsena_Code_Sprint_2023](https://wiki.osgeo.org/wiki/Bolsen
 
 ## Presentations & discussions
 
+* Week 1
+** Monday: Group meeting 
+** Tuesday: 
+** Wednesday:
+** Thursday:
+** Friday: Group presentations
+* Week 2
+** Monday:
+** Tuesday:
+** Wednesday: 
+** Thursday:
+** Friday: 
+
 ## Agenda
 
 Topics to talk about/things to do
+
+* Week 1
+** Documentation: Gather sphinx-docs material for conversion
+* Week 2
+** Documentation: MkDocs Documentation
+** GeoTools 30-M0 upgrade test
+
 
 #### Community
 
@@ -27,19 +47,21 @@ Topics to talk about/things to do
 ### OGC API Records
 - facet proposal
 
-### OpenGIS Harmonization
+### GeoTools 30-M0 upgrade/test
 
+- Part of OpenGIS Harmonization activity GeoTools 30-M0 milestone release being created with incompatible changes
 - Coordinate update / test of GeoTools 30-M0 milestone with co-sprinting activity on second week of sprint
 - Expect a script to run (changing package imports) and confirm project compiles and functions
 - OSGeo budget available to support affected projects if this can be of assistance
 
-### Documentation
+### MkDocs Documentation
 
-**documentation content**
+**documentation content** (first week - volunteer needed)
 - Fold in documentation repository to core-geonetwork to version alongside codebase
 - Rescue missing pages from 2.10 documentation
+- Gather existing translations into RST form
 
-**transition to mkdocs**
+**transition to mkdocs** (second week - jody garnett, and friends?)
 - Example: [sphinx](https://metadata101.github.io/iso19139.ca.HNAP/search/records.html) transition to [MkDocs](https://jodygarnett.github.io/iso19139.ca.HNAP/search/records/)
 - [Document Conversion](https://github.com/jodygarnett/iso19139.ca.HNAP/tree/mkddocs#document-conversion-notes): Change from Rich-Structured-Text to Material for MkDocs (regex, pandoc, regex, and manual review)
 - [Documentation translation](https://github.com/jodygarnett/iso19139.ca.HNAP/tree/mkddocs#user-guide-internationalization)
