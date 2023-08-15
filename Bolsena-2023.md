@@ -39,10 +39,10 @@ Topics to talk about/things to do
 ## Work items
 
 ### geonetwork-ui
-- Documentation site with vitepress
+- Write documentation
 - Handle GN4 backend version & compatibility
-- test coverage report
-- pivot format as internal model
+- Pivot format as internal model
+- Decide on a communication channel (discord/gitter/slack/IRC?) see https://github.com/geonetwork/geonetwork-ui/discussions/509
 
 ### OGC API Records
 - facet proposal
