@@ -43,6 +43,7 @@ Topics to talk about/things to do
 - Handle GN4 backend version & compatibility
 - Pivot format as internal model
 - Decide on a communication channel (discord/gitter/slack/IRC?) see https://github.com/geonetwork/geonetwork-ui/discussions/509
+- Bundle geonetwork-ui apps in the geonetwork WAR
 
 ### OGC API Records
 - facet proposal
