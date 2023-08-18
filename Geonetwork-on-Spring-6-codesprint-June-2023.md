@@ -139,7 +139,7 @@ At build time, libraries to add/update:
 - [ ] Hibernate ORM 6.3 moved to Jakarta https://hibernate.atlassian.net/browse/HHH-16563?
 - [ ] Jakarta EE9 javax.annotation > jakarta.annotation, javax.servlet imports to jakarta.servlet
 jql=project%20%3D%20HHH%20AND%20component%20%3D%20hibernate-jpamodelgen
-- [ ] Password stored in database / EncryptedStringType not supported by jasypt https://github.com/jasypt/jasypt/issues/147
+- [ ] Password stored in database / EncryptedStringType not supported by jasypt https://github.com/jasypt/jasypt/issues/147. Alternative https://thorben-janssen.com/how-to-use-jpa-type-converter-to/ ?
 - [ ] Cache / Ehcache 2 to 3 migration https://www.ehcache.org/documentation/3.10/migration-guide.html and https://docs.jboss.org/hibernate/orm/6.2/userguide/html_single/Hibernate_User_Guide.html#caching-provider-jcache-cache-manager
 - [ ] Java / ReadOnlyMvcInterceptor / Something to remove?
 - [ ] Java / ServiceManager / Jetty dependency on EofException
