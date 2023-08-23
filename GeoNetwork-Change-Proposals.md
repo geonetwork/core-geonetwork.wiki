@@ -43,6 +43,13 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<th>Status</th>
 	</tr>
 	<tr>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Proposal-mkdocs.md">Move docs to core-geonetwork and convert to markdown</a></td>
+		<td>2023-09-23</td>
+		<td>GeoCat</td>
+		<td>Garnett, Michel</td>
+		<td>please vote</td>
+	</tr>
+	<tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Proposal-sonarcloud.md">Sonarcloud</a></td>
 		<td>2022-02-23</td>
 		<td>independent</td>
