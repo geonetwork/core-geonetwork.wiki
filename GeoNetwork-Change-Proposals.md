@@ -61,7 +61,7 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td>2020-07-7</td>
 		<td>4.0.0</td>
 		<td>María Arias de Reyna, Jody Garnett</td>
-		<td>In progress</td>
+		<td>Withdrawn</td>
 	</tr>
 	<tr>
 		<td><a href="
