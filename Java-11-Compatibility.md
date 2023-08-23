@@ -4,8 +4,8 @@
       <td>Contacts</td><td>María Arias de Reyna</td>
   </tr>
   <tr>
-      <td>Status</td><td>Research</td>
-      <td>Release</td><td>GeoNetwork 4.0</td>
+      <td>Status</td><td>Withdrawn (Outdated)</td>
+      <td>Release</td><td>GeoNetwork 4.4</td>
   </tr>
   <tr>
       <td>Resources</td><td>Initial research undertaken by GeoCat, expect additional activities to be required across the GeoNetwork community</td>
@@ -19,6 +19,10 @@
   </tr>
 </table>
 
+* Withdrawn: This research is outdated
+
+* Updated: Java 11 is scheduled for GeoNetwork 4.4 release in 2023 Q4
+
 # Overview
 
 The Java ecosystem is now lead by OpenJDK and has changed release cadence (two numbered release each year, with long-term-support releases every three years).
@@ -27,7 +31,7 @@ With this in mind there are two long-term-support releases:
 
 * Java 8 (LTS): 2014-2026 AdoptOpenJDK
 * Java 11 (LTS): 2018-2024 AdoptOpenJDK
-* Java 18 (LTS): 2021-TBA
+* Java 17 (LTS): 2021-TBA
 
 Aside: We were initially concerned that Java 8 would no longer be supported, but an industry response lead by Red Hat, Eclipse Foundation and others is continuing to make OpenJDK 8 available to their customers and for Windows and macOS at http://adoptopenjdk.net.  
 
