@@ -26,16 +26,15 @@
 
 # Overview
 
-* pandoc conversion of existing docs from **sphinx-build** rich-structured-text to **mkdocs** Markdown format.
+pandoc conversion of existing docs from **sphinx-build** rich-structured-text to **mkdocs** Markdown format.
   
-  mkdocs: [mkdocs example page](https://jodygarnett.github.io/iso19139.ca.HNAP/search/records/)
+* mkdocs: [mkdocs example page](https://jodygarnett.github.io/iso19139.ca.HNAP/search/records/)
 
-  sphinx: [sphinx-build example page](https://metadata101.github.io/iso19139.ca.HNAP/search/records.html)
+* sphinx: [sphinx-build example page](https://metadata101.github.io/iso19139.ca.HNAP/search/records.html)
 
-  This lowers barrier of entry as Markdown is much more popular then rich-structured text.
+This lowers barrier of entry as Markdown is much more popular then rich-structured text.
 
 # Technical Details:
-
 
 * core-geonetwork codebase `docs/` folder to directly manage user-manual alongside codebase.
   
