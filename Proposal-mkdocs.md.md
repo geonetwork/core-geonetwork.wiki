@@ -32,6 +32,8 @@ pandoc conversion of existing docs from **sphinx-build** rich-structured-text to
 
 * sphinx: [sphinx-build example page](https://metadata101.github.io/iso19139.ca.HNAP/search/records.html)
 
+![](https://user-images.githubusercontent.com/629681/256956496-b310342b-27c2-48f0-9e87-fa3c39030ffc.png)
+
 This lowers barrier of entry as Markdown is much more popular then rich-structured text.
 
 # Technical Details:
@@ -63,6 +65,8 @@ Bonus content:
   ```
 
 * pandoc can be used for initial conversion from sphinx-build, some pre-process is recommended.
+
+* pandoc conversion of translated html files is also an option, if anyone wishes to preserve existing translations from Transfix.
 
 # Proposal Type:
 
