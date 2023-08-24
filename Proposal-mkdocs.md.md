@@ -77,8 +77,8 @@ Bonus content:
 # Voting History
 
  * Vote Proposed: 2023-09-24
-  *
-  *
+ * Jo Cook: +1
+ *
 
 # Participants
 
