@@ -76,9 +76,9 @@ Bonus content:
 
 # Voting History
 
- * Vote Proposed: 2023-09-24
+ * Vote Proposed: 2023-08-24
  * Jo Cook: +1
- *
+ * Francois Prunayre: +1
 
 # Participants
 
