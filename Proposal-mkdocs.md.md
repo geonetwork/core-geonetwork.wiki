@@ -74,11 +74,17 @@ Bonus content:
 
 * Module: documentation
 
-# Voting History
+* Vote Proposed: 2023-08-24
 
- * Vote Proposed: 2023-08-24
- * Jo Cook: +1
- * Francois Prunayre: +1
+| PSC members              | vote |
+|-------------------------:|------|
+| Jo Cook                  |  +1  |
+| Jose Garcia              |      |
+| Florent Gravin           |  +1  |
+| Simon Pigot              |      |
+| François-Xavier Prunayre |  +1  |
+| Jeroen Ticheler          |      |
+| Paul Van Genuchten       |      |
 
 # Participants
 
