@@ -6,7 +6,7 @@
       <td>Contacts</td><td>Jody, Michel</td>
   </tr>
   <tr>
-      <td>Status</td><td>Proposed (please vote)</td>
+      <td>Status</td><td>In progress</td>
       <td>Release</td><td>GeoNetwork 4.4</td>
   </tr>
   <tr>
@@ -83,9 +83,9 @@ Bonus content:
 | Florent Gravin           |  +1  |
 | Simon Pigot              |      |
 | François-Xavier Prunayre |  +1  |
-| Jeroen Ticheler          |      |
+| Jeroen Ticheler          |  +1  |
 | Paul Van Genuchten       |      |
 
 # Participants
 
- * All
+ * All (Jody is not sure what this means)
