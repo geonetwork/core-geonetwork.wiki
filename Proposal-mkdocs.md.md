@@ -79,7 +79,7 @@ Bonus content:
 | PSC members              | vote |
 |-------------------------:|------|
 | Jo Cook                  |  +1  |
-| Jose Garcia              |      |
+| Jose Garcia              |  +1  |
 | Florent Gravin           |  +1  |
 | Simon Pigot              |      |
 | François-Xavier Prunayre |  +1  |
