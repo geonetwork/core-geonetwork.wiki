@@ -20,7 +20,7 @@ Use Pull Requests even if you can push directly, so the tests are run and other 
 
 For your Pull request to be accepted, please, follow this rules
 
-### Boyscouting
+### Housekeeping
 
 Anytime you commit something, try to clean the code around it to adapt to latest guide styles rules. If you improve a function without comments, add comments to it. If you modify a functionality without unit tests, create some unit testing around it. If you fix a functionality not described on the documentation, add at least a small description about it or improve current documentation.
 
@@ -50,15 +50,26 @@ All new features or enhancements should have automatic tests.
 
 ### Documenting
 
-All new features or enhancements should have documentation, both on the source code and on the official documentation in https://github.com/geonetwork/doc
+All new features or enhancements should have documentation, both on the source code and on the official documentation in https://github.com/geonetwork/core-geonetwork/tree/main/docs/manual
 
-### New libraries and dependencies
+Please review the [documentation guide](https://docs.geonetwork-opensource.org/latest/devel/docs/) for writing guidelines and Markdown use.
 
-If you are adding a new library or dependency on the code, you have to document it or point to any existing external documentation that covers:
+### New tools, libraries and dependencies
+
+If you are adding a new library or dependency to geonetwork:
+
+* Use the root pom.xml dependencyManagement section to define the dependency and version number
+* Document the new library (or point to any existing external documentation) that cover:
 
  * What the library does in the scope of GeoNetwork
  * How it interacts with GeoNetwork or how to extend the current usage on GeoNetwork
  * Pointer to official library tutorials or documentation
+
+Documentation is added to the [software development](https://github.com/geonetwork/core-geonetwork/blob/main/software_development/) documentation included in repository the README.md files:
+
+* [Overview](https://github.com/geonetwork/core-geonetwork/blob/main/software_development/OVERVIEW.md)
+* [Tools](https://github.com/geonetwork/core-geonetwork/blob/main/software_development/TOOLS.md)
+* Individual modules: [es/](https://github.com/geonetwork/core-geonetwork/tree/main/es), [datastorages/jcloud](https://github.com/geonetwork/core-geonetwork/tree/main/datastorages/jcloud)
 
 ## I created a Pull Request, what now?
 
