@@ -1,3 +1,15 @@
+- [Date: 7-12-2023](#date--7-12-2023)
+- [Date: 26-10-2023](#date--26-10-2023)
+- [Date: 28-09-2023](#date--28-09-2023)
+- [Date: 23-08-2023](#date--23-08-2023)
+- [Date: 06-07-2023](#date--06-07-2023)
+- [Date: 25-05-2023](#date--25-05-2023)
+- [Date: 04-05-2023](#date--04-05-2023)
+- [Date: 30-03-2023](#date--30-03-2023)
+- [Date: 23-02-2023](#date--23-02-2023)
+
+___
+
 # Date: 7-12-2023
 
 Location: <https://meet.google.com/yie-pxig-pxh>
@@ -346,41 +358,6 @@ ____
 Location: <http://meet.google.com/yie-pxig-pxh>
 
 ## Attending
-
-- Jeroen Ticheler
-- François Prunayre
-- Florent Gravin (takes notes)
-- Jo Cook
-- Jose Garcia
-- Paul Genuchten
-
-## Actions from previous meeting
-
-- None
-
-## Agenda
-
-1.  Decide on note taker for this meeting
-1.  [Review PSC membership](https://geonetwork-opensource.org/manuals/4.0.x/en/overview/authors.html#members-of-the-project-steering-committee)
-1.  [Workshop(s) and Presentations FOSS4G](https://2023.foss4g.org/)
-1.  [Code Sprint Lausanne](https://github.com/opengeospatial/developer-events/wiki/Open-Standards-and-Open-Source-Software-Code-Sprint)
-1.  GeoNetwork developments
-    1.  How to maintain a stable release and where to do developments?
-1.  Release Planning / <https://github.com/geonetwork/core-geonetwork/milestones> 
-1.  OSGeo Budget 2023
-
-## Actions
-
-- Send an email to Jesse and Emanuele to ask them if they want to stay in the PSC or not (Jeroen)
-  - Jesse confirmed removal
-- Send proposal to FOSS4G before the 28th of Feb 2023 (Florent, Paul, Jeroen)
-- Clarify who is coming to the code sprint, people, remote or indoor
-- Organize a workshop to better support DCAT and open data eco system (who?)
-
-
-# Date: 23-02-2023
-
-## Attending
 - Jeroen Ticheler
 - François Prunayre
 - Florent Gravin (takes notes)
@@ -397,6 +374,14 @@ Location: <http://meet.google.com/yie-pxig-pxh>
   - How to maintain a stable release and where to do developments?
 - Release Planning / https://github.com/geonetwork/core-geonetwork/milestones 
 - OSGeo Budget 2023
+
+## Actions
+
+- Send an email to Jesse and Emanuele to ask them if they want to stay in the PSC or not (Jeroen)
+  - Jesse confirmed removal
+- Send proposal to FOSS4G before the 28th of Feb 2023 (Florent, Paul, Jeroen)
+- Clarify who is coming to the code sprint, people, remote or indoor
+- Organize a workshop to better support DCAT and open data eco system (who?)
 
 ## Notes
 ### FOSS4G
