@@ -6,7 +6,7 @@ Welcome to the core-geonetwork wiki!
 
 ## PSC Meeting Reports
 
-- https://github.com/geonetwork/core-geonetwork/wiki/2023---PSC-Meeting-Reports
+- https://github.com/geonetwork/core-geonetwork/wiki/2023-PSC-Meeting-Reports
 
 ## Financial Support
 
@@ -33,7 +33,6 @@ Use of commercial support providers with a demonstrated capacity to contribute t
 ## Coming events 
 
 
-
 ## Past events 
 
 * [[Geonetwork on Spring 6 codesprint June 2023]]
@@ -41,7 +40,7 @@ Use of commercial support providers with a demonstrated capacity to contribute t
 * [FOSS4G Firenze - State of GeoNetwork](https://talks.osgeo.org/foss4g-2022/talk/XNSHYD/)
 * [FOSS4G Firenze - GeoNetwork INSPIRE Workshop](https://talks.osgeo.org/foss4g-2022-workshops/talk/QGEHMJ/) - [Presentation](https://tinyurl.com/nhe4swxd)
 * [[Bolsena 2022]]
-* [[Geonetwork codesprint June 2021]]
+* [[GeoNetwork codesprint June 2021]]
 * [[GeoNetwork DCAT2 codesprint April 2021]]
 * [[GeoNetwork OGC API Records codesprint February 2021]]
 * [[GeoNetwork UI and microservices codesprint January 2021]]
