@@ -32,6 +32,7 @@ Use of commercial support providers with a demonstrated capacity to contribute t
 
 ## Coming events 
 
+* [[GeoNetwork codesprint January 2024]]
 
 ## Past events 
 
