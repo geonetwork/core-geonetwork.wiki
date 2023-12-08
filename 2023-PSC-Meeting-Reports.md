@@ -16,19 +16,66 @@ Location: <https://meet.google.com/yie-pxig-pxh>
 
 ## Attending
 
-- 
+- Jeroen, Florent, Jose, Francois
    
 ## Agenda
 
-- 
+- Report on GeoNetwork User meeting Brussels
+- Roadmap for GN / GN-UI / microservices.
+- DCAT support
+- PR / Some users would appreciate indication of origin of funding (like QGIS do https://github.com/qgis/QGIS/pull/52676 which also highlight this in changelog)
+- we should respond to osgeo budget 2024 request
+- Identify sponsorship opportunities for the project in 2024
 
 ## Notes
 
-- 
+**User meeting**
+* Utilized Slido for conducting polls.
+* We didn't present any updates or developments from this year; the time was too limited.
+* Our focus was on gathering user feedback regarding their needs, potential contributions, and funding aspects.
+* There was a strong interest in supporting DCAT (Data Catalog Vocabulary).
+* Users expressed the need for regular meetings, suggesting biannual gatherings, both online and through in-person workshops.
+* Feedback from FGN emphasized the need for greater transparency in operations and suggested that community-driven rather than company-led organization would be preferable.
+
+**Discussion on Geonetwork-ui**
+* Clarification needed on the project's scope: Is it intended to replace the current system or just serve as a new user interface?
+* The dependency on geOrchestra.
+* Concerns raised about whether 'Geonetwork-ui' is an appropriate name.
+* Consideration of embedding it in the installer.
+* Initially intended to replace the current UI, but later shifted towards simplification.
+* If replacing GeoNetwork isn't the goal (for instance, it might remain a light skin of GeoNetwork as suggested by Jeroen), this should be clearly stated.
+* Presence of two separate development teams.
+* The need to formalize and clarify the project's objectives.
+* Discussion on the next UI for the official GeoNetwork:
+  * The necessity to move away from AngularJS and initiate a discussion on this transition.
+
+**DCAT support**
+- Tittelus approach
+  - BRGM & Wallonia just want to export DCAT format (convert ISO-19115-3 to DCAT, DCAT-AP, GeoDCAT-AP, mobility DCAT, DCAT HVD).
+  - Identify validation tools for the output
+  - ISO stays the basis
+- Geocat BV approach
+  - Use an agnostic model of DCAT in XML (kind of pivot format), with a XSD, and XSLT mappers to/from real DCAT plugins. It is close to what has been propose for the simple metadata edition.
+
+**Github**
+- Add sponsor in PR title
+- Maybe try the Github project, or think about it. Does it have a value for the core devs.
+- Use the discussion board instead of the mailing list ?
+
+**OSgeo budget**
+- 1K (improve a code sprints, pay for something specific)
+- Possibility to ask for more money (GeoTools request 15K and got 10K)
+- Next OSGeo board in a week or 2.
+
+**Sponsoring other projects**
+  - Eg. MKdocs
 
 ## Actions
 
-- 
+* Check pages for correct reflection of the PSC members (Jeroen)
+* Define Camptocamp perspective about the geonetwork-ui (Florent)
+* PR template / Add “Funded by “
+* Think of ideas to claim for OSGeo budget
 
 ____
 
