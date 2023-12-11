@@ -50,12 +50,15 @@ Location: <https://meet.google.com/yie-pxig-pxh>
   * The necessity to move away from AngularJS and initiate a discussion on this transition.
 
 **DCAT support**
-- Tittelus approach
-  - BRGM & Wallonia just want to export DCAT format (convert ISO-19115-3 to DCAT, DCAT-AP, GeoDCAT-AP, mobility DCAT, DCAT HVD).
+- Improve ISO metadata record eport to various DCAT flavors 
+  - GeoNetwork provide export to DCAT based on various work made since 2012.
+  - Goal: Improve export to DCAT formats (convert ISO-19115-3 to DCAT, DCAT-AP, GeoDCAT-AP, mobility DCAT, DCAT HVD).
   - Identify validation tools for the output
   - ISO stays the basis
-- Geocat BV approach
+  - Sponsors: BRGM, Wallonia(ongoing work)
+- DCAT editing in GeoNetwork
   - Use an agnostic model of DCAT in XML (kind of pivot format), with a XSD, and XSLT mappers to/from real DCAT plugins. It is close to what has been propose for the simple metadata edition.
+  - Interested parties: Geocat BV
 
 **Github**
 - Add sponsor in PR title
