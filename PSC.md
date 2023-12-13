@@ -5,7 +5,7 @@ The GeoNetwork Project Steering Committee (PSC) makes decisions on GeoNetwork op
 In brief the committee votes on proposals on the [https://lists.sourceforge.net/mailman/listinfo/geonetwork-devel geonetwork-dev] mailinglist. Proposals are available for review for at least two days, and a single veto is sufficient to delay progress though ultimately a majority of members can pass a proposal.
 
  * List of [GeoNetwork Change Proposals](https://github.com/geonetwork/core-geonetwork/wiki/GeoNetwork-Change-Proposals)
- * [Committer Responsibility Guidelines](../Committer-Guideline)
+ * [Committer Responsibility Guidelines](Committer-Guideline)
 
 Members that are inactive can be replaced by the PSC. If the PSC becomes dysfunctional, the project management falls back to the chair. 
 
