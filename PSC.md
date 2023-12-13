@@ -1,1 +1,1 @@
-See https://github.com/geonetwork/doc/blob/develop/source/overview/authors.rst#members-of-the-project-steering-committee
+See https://github.com/geonetwork/geonetwork-core/blob/main/docs/manual/docs/overview/authors.md#members-of-the-project-steering-committee
