@@ -12,6 +12,10 @@
       <td>Ticket #</td><td>{A link to a ticket or issue related to this proposal}</td>
   </tr>
   <tr>
+      <td>Deprecation</td><td>{Yes/No}</td>
+      <td>If deprecating</td><td>{Why are you deprecating the feature? What is the proposed timeline? What is the workaround}</td>
+  </tr>
+  <tr>
       <td>Source code</td><td colspan="3">{A link to the source code}</td>
   </tr>
   <tr>
