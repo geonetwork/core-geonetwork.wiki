@@ -1,5 +1,3 @@
-# Project Steering Committee
-
 The GeoNetwork Project Steering Committee (PSC) makes decisions on GeoNetwork opensource project issues. The PSC consists of a maximum of seven experienced and active members of the community. 
 
 In brief the committee votes on proposals on the [https://lists.sourceforge.net/mailman/listinfo/geonetwork-devel geonetwork-dev] mailinglist. Proposals are available for review for at least two days, and a single veto is sufficient to delay progress though ultimately a majority of members can pass a proposal.
