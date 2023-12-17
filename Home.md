@@ -1,16 +1,18 @@
 Welcome to the GeoNetwork wiki!
 
-GeoNetwork opensource is a Free and Open Source Software (FOSS) project under the umbrella of the Open Source Geospatial Foundation ([OSGeo](https://www.osgeo.org/projects/geonetwork/)). The project is open to everybody to contribute and collaborate.
-
-## Proposals
-
-* [[GeoNetwork Change Proposals]]
+GeoNetwork opensource is a Free and Open Source Software (FOSS) project under the umbrella of the Open Source Geospatial Foundation ([OSGeo](https://www.osgeo.org/projects/geonetwork/)). The project is open to everybody to contribute and collaborate. You can reach us on the GeoNetwork [Mailinglists](https://sourceforge.net/p/geonetwork/mailman/) or start a discussion [here on GitHub](https://github.com/orgs/geonetwork/discussions) (New).
 
 ## Project Steering Committee and PSC Meeting Reports
 
 The [GeoNetwork Project Steering Committee](PSC) makes decisions on GeoNetwork opensource project issues.
 
-- 2023 Meeting Reports can be found [here](2023-PSC-Meeting-Reports)
+Meeting Reports can be found here:
+
+- [2023](2023-PSC-Meeting-Reports)
+
+## Proposals
+
+Proposals are developed on this WIKI so others can get a better understanding of what a developer wants to add to GeoNetwork opensource before it is accepted in the core. Have a look at the list of [[GeoNetwork Change Proposals]]
 
 ## Financial Support
 
@@ -19,10 +21,7 @@ Successful open source development requires a sustainable financial story. The G
 * [Direct OSGeo Sponsorship](https://www.osgeo.org/about/how-to-become-a-sponsor/) - email treasurer@osgeo.org to request an invoice and be recognized on the [OSGeo sponsors page](https://www.osgeo.org/sponsors/).
 * [Donate via PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LDTWEL3XKUVU8&source=url) - easy for one time donations, but does use a small overhead charge
 * [Donate via GitHub Sponsors](https://github.com/sponsors/OSGeo) - great for ongoing donations, provides some some sponsorship matching, a github sticker, and avoids PayPal overhead
-
-Use of commercial support providers with a demonstrated capacity to contribute to core-geonetwork:
-
-* [GeoNetwork Service Providers](https://www.osgeo.org/service-providers/?p=geonetwork)
+* Work with a [GeoNetwork Service Provider](https://www.osgeo.org/service-providers/?p=geonetwork) with a demonstrated capacity to contribute to the project.
 
 ## Documentation 
 
