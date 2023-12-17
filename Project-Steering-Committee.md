@@ -1,6 +1,6 @@
 The GeoNetwork Project Steering Committee (PSC) makes decisions on GeoNetwork opensource project issues. The PSC consists of a maximum of seven experienced and active members of the community. 
 
-In brief the committee votes on proposals on the [https://lists.sourceforge.net/mailman/listinfo/geonetwork-devel geonetwork-dev] mailinglist. Proposals are available for review for at least two days, and a single veto is sufficient to delay progress though ultimately a majority of members can pass a proposal.
+In brief the committee votes on proposals on the [geonetwork-dev](https://lists.sourceforge.net/mailman/listinfo/geonetwork-devel) mailinglist. Proposals are available for review for at least two days, and a single veto (-1) is sufficient to delay progress though ultimately a majority of members can pass a proposal.
 
  * [[GeoNetwork Change Proposals]]
  * [Committer Responsibility Guidelines](Committer-Guideline)
@@ -15,6 +15,7 @@ Members that are inactive can be replaced by the PSC. If the PSC becomes dysfunc
  * Florent Gravin [CamptoCamp](https://camptocamp.com)
  * Jose Garcia [GeoCat](https://www.geocat.net)
  * Jo Cook [Astun Technology](https://www.astuntechnology.com)
+ * Paul van Genuchten [ISRIC](https://www.isric.org)
 
 ## Former members of the PSC
 
