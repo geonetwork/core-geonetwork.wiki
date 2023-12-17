@@ -1,17 +1,17 @@
-[[GeoNetwork Change Proposals]]
-
-[[How to contribute]]
-
-[[Git merge/branching good practices]]
-
-[[Committer Guideline]]
+[Welcome to the GeoNetwork project!](../)
 
 [Project Steering Committee](../PSC)
 
-[[IRC Dev Meeting Logs]]
+[[How to contribute]]
 
-[[GN3 public implementations]]
+- [[Git merge/branching good practices]]
+
+- [[Committer Guideline]]
+
+- [[GeoNetwork Change Proposals]]
 
 [[GeoNetwork cheat sheet]]
 
 [GeoNetwork website (external)](http://geonetwork-opensource.org/)
+
+[[GN3 public implementations]]
