@@ -1,7 +1,7 @@
 
 ## Adding new committers
 
-Developers can obtain commit access to the GeoNetwork source code repository. Anyone can propose himself as a committer, although it is preferred that new committers are proposed by a member of the [[PSC]]. If you feel you can make a sustainable contribution to the project, a good start is to discuss this with a member of the [[PSC]] before making a proposal.
+Developers can obtain commit access to the GeoNetwork source code repository. Anyone can propose himself as a committer, although it is preferred that new committers are proposed by a member of the [Project Steering Committee (PSC)](../PSC). If you feel you can make a sustainable contribution to the project, a good start is to discuss this with a member of the [[PSC]] before making a proposal.
 
 To obtain such access, the following steps are required:
 
@@ -41,4 +41,4 @@ Committers should adhere to the following guidelines, and may be personally lega
 * When substantial contributions are added to a file (such as substantial patches) the author/contributor should be added to the list of copyright holders for the file.
 * If there is uncertainty about whether a change is proper to be contributed to the code base, please seek more information from the project steering committee, or the foundation legal counsel.
 
-Read more in  https://trac.osgeo.org/geonetwork/wiki/PSC
+Read more on the [Project Steering Committee](../PSC) page
