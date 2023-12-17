@@ -1,1 +1,1 @@
-If you have some comments, ask on one of our mailing lists: https://geonetwork-opensource.org/community.html
+If you have some comments, start a [Discussion](https://github.com/geonetwork/core-geonetwork/discussions) or use one of our other communication channels to talk to us: https://geonetwork-opensource.org/community.html
