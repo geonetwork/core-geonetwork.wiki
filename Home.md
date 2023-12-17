@@ -37,7 +37,7 @@ Successful open source development requires a sustainable financial story. The G
 
 ## Coming events 
 
-* [[GeoNetwork codesprint January 2024]]
+* [[ElasticSearch migration codesprint January 2024]]
 
 ## Past events 
 
