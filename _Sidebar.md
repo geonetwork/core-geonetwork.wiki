@@ -1,6 +1,6 @@
 [Welcome to the GeoNetwork project!](.)
 
-[Project Steering Committee](../PSC)
+[[Project Steering Committee]]
 
 [[How to contribute]]
 
