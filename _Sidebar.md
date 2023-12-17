@@ -6,6 +6,8 @@
 
 [[Committer Guideline]]
 
+[Project Steering Committee](../PSC)
+
 [[IRC Dev Meeting Logs]]
 
 [[GN3 public implementations]]
