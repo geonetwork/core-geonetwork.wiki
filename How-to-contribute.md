@@ -1,3 +1,5 @@
+# How to contribute Code or Documentation on GitHub
+
 Frequently Asked Questions about contributing
 
 ## What branch should I push to?
