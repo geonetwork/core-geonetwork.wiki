@@ -1,6 +1,6 @@
 # Welcome to the GeoNetwork project!
 
-GeoNetwork opensource is a Free and Open Source Software (FOSS) project under the umbrella of the Open Source Geospatial Foundation ([OSGeo](https://www.osgeo.org/projects/geonetwork/)). The project is open to everybody to contribute and collaborate. You can reach us on the GeoNetwork [Mailinglists](https://sourceforge.net/p/geonetwork/mailman/) or start a discussion [here on GitHub](https://github.com/orgs/geonetwork/discussions) (New).
+GeoNetwork opensource is a Free and Open Source Software (FOSS) project under the umbrella of the Open Source Geospatial Foundation ([OSGeo](https://www.osgeo.org/projects/geonetwork/)). The project is open to everybody to contribute and collaborate. You can start a [discussion](https://github.com/geonetwork/core-geonetwork/discussions), raise an [issue](https://github.com/geonetwork/core-geonetwork/issues) or use one of our other [communication channels](https://geonetwork-opensource.org/community.html) to talk to us.
 
 ## Project Steering Committee and PSC Meeting Reports
 
