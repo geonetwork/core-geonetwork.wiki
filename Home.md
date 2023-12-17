@@ -8,7 +8,7 @@ GeoNetwork opensource is a Free and Open Source Software (FOSS) project under th
 
 ## Project Steering Committee and PSC Meeting Reports
 
-The [GeoNetwork Project Steering Committee](../PSC) makes decisions on GeoNetwork opensource project issues.
+The [GeoNetwork Project Steering Committee](PSC) makes decisions on GeoNetwork opensource project issues.
 
 - 2023 Meeting Reports can be found [here](../2023-PSC-Meeting-Reports)
 
