@@ -7,9 +7,7 @@ There are always two main branches in GeoNetwork: a stable and an unstable one.
 * The stable one is the latest branch with the name `\$version.\$minor.x`. 
 * The unstable branch is the branch called `master`.
 
-_You have to do the PR on `master`._
-
-See more about this in [Branches](https://github.com/geonetwork/core-geonetwork/wiki/Git-merge-branching-good-practices).
+_You have to do the PR on `master`._ See more about this in [Branches](https://github.com/geonetwork/core-geonetwork/wiki/Git-merge-branching-good-practices).
 
 ## Should I do a direct PR or commit?
 
@@ -17,53 +15,53 @@ Use Pull Requests even if you can push directly, so the tests are run and other 
 
 ## How should my PR be to get accepted?
 
-For your Pull request to be accepted, please, follow the [Contributing Guidelines](https://github.com/geonetwork/core-geonetwork/blob/main/CONTRIBUTING.md).
+For your Pull Request to be accepted, please follow the [Contributing Guidelines](https://github.com/geonetwork/core-geonetwork/blob/main/CONTRIBUTING.md).
 
-# Pull-request Housekeeping
+# Pull Request Housekeeping
 
 Anytime you commit something, try to clean the code around it to adapt to latest guide styles rules. If you improve a function without
 comments, add comments to it. If you modify a functionality without unit tests, create some unit testing around it. If you fix a functionality
 not described on the documentation, add at least a small description about it or improve current documentation.
 
-## Pull-request clean commit messages and history
+## Pull Request clean commit messages and history
 
-Avoid big commits with hundreds of files, try to break commits into understandable things.
+* Avoid big commits with hundreds of files, try to break commits into understandable things.
 
-Avoid empty or non-relevant commit messages like "bug fix" or "improvement". Always be as explicit as possible on commit messages,
+* Avoid empty or non-relevant commit messages like "bug fix" or "improvement". Always be as explicit as possible on commit messages,
 even if you are planning on writing a long documentation on the Pull Request afterward.
 
-Try to be as verbose as possible when describing what your code is doing in commit messages, comments, variable naming, function naming, etcetera. Better to have duplicated documentation than none.
+* Try to be as verbose as possible when describing what your code is doing in commit messages, comments, variable naming, function naming, etcetera. Better to have duplicated documentation than none.
 
-If you know that one of the commits in your PR is not consistent or can break some functionality, please specify at the beginning of the commit message "WIP" (Work In Progress).
+* If you know that one of the commits in your PR is not consistent or can break some functionality, please specify at the beginning of the commit message "WIP" (Work In Progress).
 
-If one of your commits have an impact on API behavior, please specify in the commit message the signatures.
+* If one of your commits has an impact on API behavior, please specify in the commit message the signatures. Also make sure the [Process of Deprecation](https://github.com/geonetwork/core-geonetwork/blob/main/PROCESS_FOR_DEPRECATION.md) has been followed with care!
 
 ## No merge commits with current branch
 
 If you are pulling from the official branch to your own branch, always rebase. Never do a merge commit. Remember that you can push --force to the branch you are working in to avoid merge messages. 
 
-## Pull-Request Review and acceptance?
+## Pull Request Review and acceptance?
 
 For a PR to be accepted, it has to be reviewed at least by another person other than you. Better if more than one person can review it. Don’t be shy of asking for help or reviewing.
 
-## Pull-Request Testing
+## Pull Request Testing
 
 All new features or enhancements should have automatic tests.
 
-## Pull-Request User Documentation
+## Pull Request User Documentation
 
 All new features or enhancements should have documentation, both on the source code and on the official [documentation](https://github.com/geonetwork/core-geonetwork/tree/main/docs/manual)
 
 Please review the [documentation guide](https://docs.geonetwork-opensource.org/latest/devel/docs/) for
 writing guidelines and Markdown use.
 
-## Pull-Request Developer Documentation
+## Pull Request Developer Documentation
 
 Changes to the development or build environment require update to the [software development](https://github.com/geonetwork/core-geonetwork/blob/main/software_development/) documentation included in repository the README.md files.
 
 The addition of a new tool, library or dependency is an example of such a change covered next.
 
-## Pull-Request adding new tools, libraries or dependencies
+## Pull Request adding new tools, libraries or dependencies
 
 If you are adding a new library or dependency to GeoNetwork:
 
