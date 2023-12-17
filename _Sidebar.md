@@ -1,4 +1,4 @@
-[Welcome to the GeoNetwork project!](../)
+[Welcome to the GeoNetwork project!](.)
 
 [Project Steering Committee](../PSC)
 
