@@ -1,12 +1,16 @@
-Welcome to the core-geonetwork wiki!
+Welcome to the GeoNetwork wiki!
+
+GeoNetwork opensource is a Free and Open Source Software (FOSS) project under the umbrella of the Open Source Geospatial Foundation ([OSGeo](https://www.osgeo.org/projects/geonetwork/)). The project is open to everybody to contribute and collaborate.
 
 ## Proposals
 
 * [[GeoNetwork Change Proposals]]
 
-## PSC Meeting Reports
+## Project Steering Committee and PSC Meeting Reports
 
-- https://github.com/geonetwork/core-geonetwork/wiki/2023-PSC-Meeting-Reports
+The [GeoNetwork Project Steering Committee](../PSC) makes decisions on GeoNetwork opensource project issues.
+
+- 2023 Meeting Reports can be found [here](../2023-PSC-Meeting-Reports)
 
 ## Financial Support
 
@@ -36,7 +40,7 @@ Use of commercial support providers with a demonstrated capacity to contribute t
 
 ## Past events 
 
-* [[Geonetwork on Spring 6 codesprint June 2023]]
+* [[GeoNetwork on Spring 6 codesprint June 2023]]
 * [OGC API Records sprint 2022](https://github.com/opengeospatial/developer-events/blob/master/2022/Metadata-Code-Sprint/engineering-report/sections/results/geonetwork.adoc)
 * [FOSS4G Firenze - State of GeoNetwork](https://talks.osgeo.org/foss4g-2022/talk/XNSHYD/)
 * [FOSS4G Firenze - GeoNetwork INSPIRE Workshop](https://talks.osgeo.org/foss4g-2022-workshops/talk/QGEHMJ/) - [Presentation](https://tinyurl.com/nhe4swxd)
