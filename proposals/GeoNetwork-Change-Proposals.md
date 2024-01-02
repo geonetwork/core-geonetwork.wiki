@@ -27,8 +27,8 @@ Proposals require [Project Steering Committee](../Project-Steering-Committee.md)
 * [2.4.3 Stable release](#a2.4.3release)
 * [2.4.0 Stable release](#a2.4.0release)
 * [2.3.0 Development release](#a2.3.0release)
-* [Archive &amp; postponed proposals](#Archivepostponedproposals)
-* [Non active proposals](#Nonactiveproposals)
+* [Archive &amp; postponed proposals](#archivepostponedproposals)
+* [Non active proposals](#nonactiveproposals)
 
 <a name="future-releases"/>
 
@@ -1697,7 +1697,7 @@ https://github.com/geonetwork/core-geonetwork/wiki/proposals/3.x/Use-unpack-to-s
 	</tr>
 </table>
 
-<a name="Archivepostponedproposals"/>
+<a name="archivepostponedproposals"/>
 
 ## Archive &amp; postponed proposals
 
@@ -1866,7 +1866,7 @@ https://github.com/geonetwork/core-geonetwork/wiki/proposals/3.x/Use-unpack-to-s
 	</tr>
 </table>
 
-<a name="Nonactiveproposals"/>
+<a name="nonactiveproposals"/>
 ## Non active proposals
 
 <table>
