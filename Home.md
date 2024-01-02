@@ -6,7 +6,7 @@ GeoNetwork is Free and Open Source Software (FOSS) under the umbrella of the Ope
 
 ## Project Steering Committee and PSC Meeting Reports
 
-The [[Project Steering Committee]] makes decisions on, and manages the GeoNetwork opensource project.
+The [Project Steering Committee](Project-Steering-Committee.md) makes decisions on, and manages the GeoNetwork opensource project.
 
 Recent meeting notes can be found here:
 
@@ -14,7 +14,7 @@ Recent meeting notes can be found here:
 
 ## Proposals
 
-Proposals are developed on this WIKI so others can get a better understanding of what a developer wants to add to GeoNetwork opensource before it is accepted in the core. Have a look at the list of [[GeoNetwork Change Proposals]]
+Proposals are developed on this WIKI so others can get a better understanding of what a developer wants to add to GeoNetwork opensource before it is accepted in the core. Have a look at the list of [GeoNetwork Change Proposals](proposals/GeoNetwork-Change-Proposals.md)
 
 ## Financial Support
 
@@ -27,46 +27,46 @@ Successful open source development requires a sustainable financial story. The G
 
 ## Documentation 
 
-* [[How to contribute]]
-* [[Committer Guideline]]
+* [How to contribute](How-to-contribute.md)
+* [Committer Guideline](Committer-Guideline.md)
 * [GeoNetwork website](http://geonetwork-opensource.org/)
-* [[Git merge/branching good practices]]
-* [[IRC Dev Meeting Logs]]
-* [[Add your own customized user interface]]
-* [[GN3 public implementations]]
+* [Git merge/branching good practices](Git-merge-branching-good-practices.asciidoc)
+* [Add your own customized user interface](Add-your-own-customized-user-interface.md)
+* [GN3 public implementations](GN3-public-implementations.md)]
 
 ## Coming events 
 
-* [[ElasticSearch migration codesprint January 2024]]
+* [ElasticSearch migration codesprint January 2024](./events/ElasticSearch-migration-codesprint-January-2024.md)
 
 ## Past events 
 
-* [[GeoNetwork on Spring 6 codesprint June 2023]]
+* [GeoNetwork on Spring 6 codesprint June 2023](./events/Geonetwork-on-Spring-6-codesprint-June-2023.md)
 * [OGC API Records sprint 2022](https://github.com/opengeospatial/developer-events/blob/master/2022/Metadata-Code-Sprint/engineering-report/sections/results/geonetwork.adoc)
 * [FOSS4G Firenze - State of GeoNetwork](https://talks.osgeo.org/foss4g-2022/talk/XNSHYD/)
 * [FOSS4G Firenze - GeoNetwork INSPIRE Workshop](https://talks.osgeo.org/foss4g-2022-workshops/talk/QGEHMJ/) - [Presentation](https://tinyurl.com/nhe4swxd)
-* [[Bolsena 2022]]
-* [[GeoNetwork codesprint June 2021]]
-* [[GeoNetwork DCAT2 codesprint April 2021]]
-* [[GeoNetwork OGC API Records codesprint February 2021]]
-* [[GeoNetwork UI and microservices codesprint January 2021]]
-* [[GeoNetwork UI and microservices codesprint December 2020]]
-* [[GeoNetwork microservices codesprint November 2020]]
-* [[GeoNetwork UI and microservices codesprint October 2020]]
-* [[Bolsena 2020]] - work from home edition!
-* [[GeoNetwork online user meeting 23 June 2020]]
-* [[GeoNetwork client app building blocks codesprint 1st and 2nd June 2020]]
-* [[GeoNetwork 3.99.0 codesprint April 2020]]
-* [[Openlayers migration codesprint December 2019]]
-* [[Documentation codesprint November 2019]]
-* [[Elasticsearch migration July 2019 codesprint]]
-* [[Bolsena 2019]]
-* [[OSGeo Java codesprint 2018]]
-* [[Bolsena 2018]]
-* [[Bolsena 2017]]
-* [Solr POC codesprint](https://github.com/geonetwork/core-geonetwork/wiki/Moving-to-a-search-server:-Why-&-how-%3F)
-* [[Bolsena 2016]]
-* [Bolsena 2015](https://github.com/geonetwork/core-geonetwork/wiki/Bolsena-2015)
-* [GeoNetwork Bern meeting 2015](https://github.com/geonetwork/core-geonetwork/wiki/Meeting2015Bern)
-* [Bolsena 2014](https://github.com/geonetwork/core-geonetwork/wiki/Bolsena2014)
-* [[GeoNetwork and INSPIRE event November 2013]]
+* [Bolsena 2022](./events/Bolsena-2022.md)
+* [GeoNetwork codesprint June 2021](./events/Geonetwork-codesprint-June-2021.md)
+* [GeoNetwork DCAT2 codesprint April 2021](./events/GeoNetwork-DCAT2-codesprint-April-2021.md)
+* [GeoNetwork OGC API Records codesprint February 2021](./events/GeoNetwork-OGC-API-Records-codesprint-February-2021.md)
+* [GeoNetwork UI and microservices codesprint January 2021](./events/GeoNetwork-UI-and-microservices-codesprint-January-2021.md)
+* [GeoNetwork UI and microservices codesprint December 2020](./events/GeoNetwork-UI-and-microservices-codesprint-December-2020.md)
+* [GeoNetwork microservices codesprint November 2020](./events/GeoNetwork-microservices-codesprint-November-2020.md)
+* [GeoNetwork UI and microservices codesprint October 2020](./events/GeoNetwork-UI-and-microservices-codesprint-October-2020.md)
+* [Bolsena 2020](./events/Bolsena-2020.md) - work from home edition!
+* [GeoNetwork online user meeting 23 June 2020](./events/GeoNetwork-online-user-meeting-23-June-2020.md)
+* [GeoNetwork client app building blocks codesprint 1st and 2nd June 2020](./events/GeoNetwork-client-app-building-blocks-codesprint-1st-and-2nd-June-2020.md)
+* [GeoNetwork 3.99.0 codesprint April 2020](./events/GeoNetwork-3.99.0-codesprint-April-2020.md)
+* [Openlayers migration codesprint December 2019](./events/Openlayers-migration-codesprint-December-2019.md)
+* [Documentation codesprint November 2019](./events/Documentation-codesprint-November-2019.md)
+* [Elasticsearch migration July 2019 codesprint](./events/Elasticsearch-migration-July-2019-codesprint.md)
+* [Bolsena 2019](./events/Bolsena-2019.md)
+* [OSGeo Java codesprint 2018](./events/OSGeo-Java-codesprint-2018.md)
+* [Bolsena 2018](./events/Bolsena-2018.md)
+* [Bolsena 2017](./events/Bolsena-2017.md)
+* [Solr POC codesprint](./events/Moving-to-a-search-server:-Why-&-how-%3F.md)
+* [Bolsena 2016](./events/Bolsena-2016.md)
+* [Bolsena 2015](./events/Bolsena-2015)
+* [GeoNetwork Bern meeting 2015](./events/Meeting2015Bern)
+* [Bolsena 2014](./events/Bolsena2014)
+* [GeoNetwork and INSPIRE event November 2013](./events/GeoNetwork-and-INSPIRE-event-November-2013.md)
+* [Irc dev meeting logs 2013-2014](archive/Irc-dev-meeting-logs.md)

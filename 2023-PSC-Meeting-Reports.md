@@ -134,7 +134,7 @@ Location: <https://meet.google.com/yie-pxig-pxh>
     -   ■  <https://github.com/geonetwork/core-geonetwork/pull/7302> Datastore
     -   ■  <https://github.com/geonetwork/core-geonetwork/pull/7346> Groovy formatter
     -   ■  <https://github.com/geonetwork/core-geonetwork/pull/7292> Mail notification
-    -   ■  <https://github.com/geonetwork/core-geonetwork/pull/7212> GeoDCATAP
+    -   ■  <https://github.com/geonetwork/core-geonetwork/pull/7212> GeoDCAT-AP
     -   ■ Update documentation to use MkDocs (<https://github.com/geonetwork/core-geonetwork/pull/7329>)
 
 ## Notes

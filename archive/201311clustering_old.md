@@ -7,7 +7,7 @@ We have three proposals on how to improve scalability in GeoNetwork.
 This is the solution currently used in some portals. There is one master server and several read-only instances that are database-restored daily to synchronize with the master instance. Changes will take up to a day to propagate to all instances. This solution means that there will be no developments on GeoNetwork's core, but an external tool will be implemented to automatically do the synchronization.
 
 ### Master server with slaves with daily harvesting
-This option is similar to the previous one, but using harvesting between the master and the slaves instead of removing and rebuilding the database and index. This is not so widely used because harvesting is sometimes slower than rebuilding the database and indexes. See the [harvesting proposal](201311harvesting)
+This option is similar to the previous one, but using harvesting between the master and the slaves instead of removing and rebuilding the database and index. This is not so widely used because harvesting is sometimes slower than rebuilding the database and indexes. See the [harvesting proposal](201311harvesting.md)
 
 ### Balanced Servers with JMS
 This is a non-merged old proposal. In this case, we have several GeoNetwork instances, all of them writable, and all of them connected to the same database. This way, all instances have the same features and data, as all of them are using the same storage (database).

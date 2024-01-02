@@ -1,15 +1,15 @@
 To create a proposal:
 
-1. copy the markdown in the proposal template page: [[proposal-template]] 
+1. copy the markdown in the proposal template page: [proposal-template](Proposal-template.md)
 2. Add a link to this page
 3. Paste the Markdown copied in step one in your new page (You can create it by clicking on the link you created on this page in the table column Proposal)
 4. Fill out proposal.
 
 ## Proposals for new functionality
 
-Proposals are developed on the [WIKI](../) so others can get a better understanding of what a developer wants to add to GeoNetwork opensource before it is accepted in the core. When writing a proposal, you should use the [[proposal-template]] as starting point. Add your proposal to the list below. When proposal is ready for vote, an [issue](../issues) should be opened and a [pull request](../pulls) attached when available. 
+Proposals are developed on the [WIKI/proposals](../) so others can get a better understanding of what a developer wants to add to GeoNetwork opensource before it is accepted in the core. When writing a proposal, you should use the [proposal-template](Proposal-template.md) as starting point. Add your proposal to the list below. When proposal is ready for vote, an [issue](../../issues) should be opened and a [pull request](../../pulls) attached when available. 
 
-Proposals require [[Project Steering Committee]] approval before they can be accepted. 
+Proposals require [Project Steering Committee](..%2FProject-Steering-Committee.md) approval before they can be accepted. 
 
 * [Future releases](#future-releases)
 * [4.0.0.alpha-1 Stable release](#a4.0.0.alpha-1release)
@@ -43,21 +43,21 @@ Proposals require [[Project Steering Committee]] approval before they can be acc
 		<th>Status</th>
 	</tr>
 	<tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Proposal-mkdocs.md">Move docs to core-geonetwork and convert to markdown</a></td>
+		<td><a href="./4.x/Proposal-mkdocs.md">Move docs to core-geonetwork and convert to markdown</a></td>
 		<td>2023-09-23</td>
 		<td>GeoCat</td>
 		<td>Garnett, Michel</td>
 		<td>Motion passed - Done</td>
 	</tr>
 	<tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Proposal-sonarcloud.md">Sonarcloud</a></td>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/proposals/4.x/Proposal-sonarcloud.md">Sonarcloud</a></td>
 		<td>2022-02-23</td>
 		<td>independent</td>
 		<td>Björn Höfling</td>
 		<td>In progress</td>
 	</tr>
 	<tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Java-11-Compatibility">Java 11 Compatibility</a></td>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/proposals/4.x/Java-11-Compatibility">Java 11 Compatibility</a></td>
 		<td>2020-07-7</td>
 		<td>4.0.0</td>
 		<td>María Arias de Reyna, Jody Garnett</td>
@@ -65,42 +65,42 @@ Proposals require [[Project Steering Committee]] approval before they can be acc
 	</tr>
 	<tr>
 		<td><a href="
-https://github.com/geonetwork/core-geonetwork/wiki/Resolve-competing-web-module-war-definitions">Resolve competing web module war definitions</a></td>
+https://github.com/geonetwork/core-geonetwork/wiki/proposals/4.x/Resolve-competing-web-module-war-definitions">Resolve competing web module war definitions</a></td>
 		<td>2020-07-7</td>
 		<td>3.12.0</td>
 		<td>Jody Garnett</td>
 		<td></td>
 	</tr>
 	<tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/community-module">Community module</a></td>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/proposals/4.x/community-module">Community module</a></td>
 		<td>2014-06-23</td>
 		<td>future</td>
 		<td>Paul van Genuchten</td>
 		<td></td>
 	</tr>
 	<tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/proposal-notification-module">Notification module</a></td>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/proposals/4.x/proposal-notification-module">Notification module</a></td>
 		<td>2017-06-30</td>
 		<td>future</td>
 		<td>Paul van Genuchten</td>
 		<td></td>
 	</tr>
 	<tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/ValidationReport">Validation Report</a></td>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/proposals/4.x/ValidationReport">Validation Report</a></td>
 		<td>2014-01-28</td>
 		<td>2.12</td>
 		<td>Jesse Eichar</td>
 		<td>In Discussion</td>
 	</tr>
 	<tr>
-		<td>[[Dynamic Geoserver nodes for geopublication]]</td>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/proposals/4.x/Dynamic-Geoserver-nodes-for-geopublication">Dynamic Geoserver nodes for geopublication</a></td>
 		<td>2014-02-05</td>
 		<td></td>
 		<td>Landry Breuil</td>
 		<td>In Progress</td>
 	</tr>
         <tr>   
-		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Use-iso19110-in-GetFeatureinfo-response-visualisation">Use featurecatalog to improve featureinfo visualisation</a></td>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/proposals/4.x/Use-iso19110-in-GetFeatureinfo-response-visualisation">Use featurecatalog to improve featureinfo visualisation</a></td>
 		<td>2017-05-19</td>
 		<td>3.4.0</td>
 		<td>Paul van Genuchten, Jose Garcia</td>
@@ -174,7 +174,7 @@ https://github.com/geonetwork/core-geonetwork/wiki/Resolve-competing-web-module-
 	</tr>
 	<tr>
 		<td><a href="
-https://github.com/geonetwork/core-geonetwork/wiki/Host-Geonetwork-artifacts-on-repo.osgeo.org-(Nexus-Artifactory-Repo)">Host Geonetwork artifacts on repo.osgeo.org</a></td>
+https://github.com/geonetwork/core-geonetwork/wiki/proposals/3.x/Host-Geonetwork-artifacts-on-repo.osgeo.org-(Nexus-Artifactory-Repo)">Host Geonetwork artifacts on repo.osgeo.org</a></td>
 		<td>2020-04-21</td>
 		<td>All active versions</td>
 		<td>Marco Lechner, Jody Garnett</td>
@@ -182,7 +182,7 @@ https://github.com/geonetwork/core-geonetwork/wiki/Host-Geonetwork-artifacts-on-
 	</tr>
 	<tr>
 		<td><a href="
-https://github.com/geonetwork/core-geonetwork/wiki/Use-unpack-to-support-use-of-schema-plugins-as-artifacts">Use unpack to support use of schema plugins as artifacts</a></td>
+https://github.com/geonetwork/core-geonetwork/wiki/proposals/3.x/Use-unpack-to-support-use-of-schema-plugins-as-artifacts">Use unpack to support use of schema plugins as artifacts</a></td>
 		<td>2020-05-20</td>
 		<td>3.12.0</td>
 		<td>Jody Garnett</td>
@@ -202,27 +202,27 @@ https://github.com/geonetwork/core-geonetwork/wiki/Use-unpack-to-support-use-of-
 		<th>Status</th>
 	</tr>
         <tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Proposal-Save-Your-Search">Save your search</a></td>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/proposals/3.x/Proposal-Save-Your-Search">Save your search</a></td>
 		<td>2015-08-27</td>
 		<td></td>
 		<td>Arnaud De Groof, Francois Prunayre</td>
 		<td>In Progress</td>
 	</tr>
 	<tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Proposal-User-Preferences">User Preferences</a></td>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/proposals/3.x/Proposal-User-Preferences">User Preferences</a></td>
 		<td>2015-08-27</td>
 		<td></td>
 		<td>Arnaud De Groof, Francois Prunayre</td>
 		<td>In Progress</td>
 	</tr>
         <tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/userfeedback-proposal">Geospatial User Feedback</a></td>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/proposals/3.x/userfeedback-proposal">Geospatial User Feedback</a></td>
 		<td>2017-05-15</td>
 		<td>3.4.0</td>
 		<td>Paul van Genuchten, Jose Garcia</td>
 		<td>On going</td>
 	</tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Metadata-Draft">Metadata draft workflow</a></td>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/proposals/3.x/Metadata-Draft">Metadata draft workflow</a></td>
 		<td>2015-12-02</td>
 		<td>3.4.0</td>
 		<td>Jose García, María Arias de Reyna</td>
@@ -245,21 +245,21 @@ https://github.com/geonetwork/core-geonetwork/wiki/Use-unpack-to-support-use-of-
 		<th>Status</th>
 	</tr>
         <tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/DashboardUsingES">Dashboards using Elasticsearch</a></td>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/proposals/3.x/DashboardUsingES">Dashboards using Elasticsearch</a></td>
 		<td>2017-06-14</td>
 		<td>3.4.0</td>
 		<td>Francois Prunayre, Arnaud de Groof, Vincent Bombaerts</td>
 		<td>Motion passed - Done</td>
 	</tr>
         <tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/JS-client-API-Proposal">JS API</a></td>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/proposals/3.x/JS-client-API-Proposal">JS API</a></td>
 		<td>2016-12-05</td>
 		<td>3.4.0</td>
 		<td>Francois Prunayre, Arnaud de Groof, Vincent Bombaerts</td>
 		<td>Motion passed - Done</td>
 	</tr>
         <tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Basket-for-custom-selection-proposal">Basket for custom selection</a></td>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/proposals/3.x/Basket-for-custom-selection-proposal">Basket for custom selection</a></td>
 		<td>2016-12-05</td>
 		<td>3.4.0</td>
 		<td>Francois Prunayre, Arnaud de Groof, Vincent Bombaerts</td>
@@ -290,7 +290,7 @@ https://github.com/geonetwork/core-geonetwork/wiki/Use-unpack-to-support-use-of-
 		<td>Motion passed - Done</td>
 	</tr>
 	<tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/WFS-Filters-based-on-WFS-indexing-with-SOLR">WFS Filters based on WFS indexing with SOLR</a></td>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/proposals/3.x/WFS-Filters-based-on-WFS-indexing-with-SOLR">WFS Filters based on WFS indexing with SOLR</a></td>
 		<td>2015-08-03</td>
 		<td>3.2.0</td>
 		<td>Florent Gravin</td>
@@ -318,7 +318,7 @@ https://github.com/geonetwork/core-geonetwork/wiki/Use-unpack-to-support-use-of-
 		<td>Motion passed - Done</td>
 	</tr>
 	<tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Proposal-Edit-A-Set-Of-Records">Edit a set of records</a></td>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/proposals/3.x/Proposal-Edit-A-Set-Of-Records">Edit a set of records</a></td>
 		<td>2015-08-27</td>
 		<td></td>
 		<td>Arnaud De Groof, Francois Prunayre</td>
@@ -340,7 +340,7 @@ https://github.com/geonetwork/core-geonetwork/wiki/Use-unpack-to-support-use-of-
 		<th>Status</th>
 	</tr>
        <tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/DCAT-enhancements">DCAT enhancements</a></td>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/proposals/3.x/DCAT-enhancements">DCAT enhancements</a></td>
 		<td>2015-06-30</td>
 		<td>3.0.4</td>
 		<td>Jose García, Paul van Genuchten</td>
@@ -362,7 +362,7 @@ https://github.com/geonetwork/core-geonetwork/wiki/Use-unpack-to-support-use-of-
 		<th>Status</th>
 	</tr>
         <tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/2014AngularEditorSkosThesaurusBrowser">Angular Editor SKOS Thesaurus browser</a></td>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/proposals/3.x/2014AngularEditorSkosThesaurusBrowser">Angular Editor SKOS Thesaurus browser</a></td>
 		<td>2014-10-15</td>
 		<td>2.12</td>
 		<td>Simon Pigot</td>
@@ -376,14 +376,14 @@ https://github.com/geonetwork/core-geonetwork/wiki/Use-unpack-to-support-use-of-
 		<td>Motion passed - Done</td>
 	</tr>
 	<tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/CSW-pluggable-outputSchema">CSW pluggable outputSchema</a></td>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/proposals/3.x/CSW-pluggable-outputSchema">CSW pluggable outputSchema</a></td>
 		<td>2015-10-30</td>
 		<td>3.0.3</td>
 		<td>Francois Prunayre</td>
 		<td>Motion passed - Done</td>
 	</tr>
 	<tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Metadata-identifier-templates">Metadata Identifier Templates</a></td>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/proposals/3.x/Metadata-identifier-templates">Metadata Identifier Templates</a></td>
 		<td>2015-08-27</td>
 		<td>3.0.3</td>
 		<td>Jose García</td>
@@ -404,14 +404,14 @@ https://github.com/geonetwork/core-geonetwork/wiki/Use-unpack-to-support-use-of-
 		<th>Status</th>
 	</tr>
 	<tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Documentation-Improvement">Documentation improvement</a></td>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/proposals/3.x/Documentation-Improvement">Documentation improvement</a></td>
 		<td>2014-01-10</td>
 		<td>2.12</td>
 		<td>François Prunayre</td>
 		<td>In Progress</td>
 	</tr>
 	<tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Metadata-Editor-UX-Improvements">Metadata Editor UX Improvements</a></td>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/proposals/3.x/Metadata-Editor-UX-Improvements">Metadata Editor UX Improvements</a></td>
 		<td>2014-12-29</td>
 		<td>3.0</td>
 		<td>Max Martinez</td>
@@ -425,21 +425,21 @@ https://github.com/geonetwork/core-geonetwork/wiki/Use-unpack-to-support-use-of-
 		<td>OnGoing</td>
 	</tr>
         <tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/201411HierarchicalFacetSupport">Support for Hierarchical Faceted Search</a></td>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/proposals/3.x/201411HierarchicalFacetSupport">Support for Hierarchical Faceted Search</a></td>
 		<td>2014-11-13</td>
 		<td>2.12</td>
 		<td>Craig Jones/Angus Scheibner</td>
 		<td>Ready for Vote</td>
 	</tr>
         <tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Java7Path">Java NIO File Path</a></td>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/proposals/3.x/Java-7-NIO-File">Java NIO File Path</a></td>
 		<td>2014-11-13</td>
 		<td>3.0</td>
 		<td>Jesse Eichar</td>
 		<td>Committed</td>
 	</tr>
         <tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Inspire-Download-Service-As-Atom">Inspire Download Service As Atom</a></td>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/proposals/3.x/Inspire-Download-Service-As-Atom">Inspire Download Service As Atom</a></td>
 		<td>2014-11-3</td>
 		<td>3.0</td>
 		<td>Paul van Genuchten</td>
@@ -453,77 +453,77 @@ https://github.com/geonetwork/core-geonetwork/wiki/Use-unpack-to-support-use-of-
 		<td>In Progress</td>
 	</tr>
 	<tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Spring-MVC">Spring MVC</a></td>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/proposals/3.x/Spring-MVC">Spring MVC</a></td>
 		<td>2014-01-27</td>
 		<td>2.12</td>
 		<td>María Arias de Reyna</td>
 		<td>Motion Passed - Done</td>
 	</tr>
 	<tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Proposal:-Schema-plugin-improvement">Schema plugin improvement</a></td>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/proposals/3.x/Proposal:-Schema-plugin-improvement">Schema plugin improvement</a></td>
 		<td>2014-08-20</td>
 		<td>2.12</td>
 		<td>François Prunayre</td>
 		<td>Motion passed - Done</td>
 	</tr>
         <tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Metadata-Massive-Replace">Metadata Massive Replace</a></td>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/proposals/3.x/Metadata-Massive-Replace">Metadata Massive Replace</a></td>
 		<td>2014-04-22</td>
 		<td>2.11</td>
 		<td>Jose García/Juan Luis Rodríguez</td>
 		<td>Motion passed - Done</td>
 	</tr>
 	<tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Dublin-Core-Related-Resources">Dublin Core Related Resources</a></td>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/proposals/3.x/Dublin-Core-Related-Resources">Dublin Core Related Resources</a></td>
 		<td>2014-04-14</td>
 		<td>2.11</td>
 		<td>Jose García/Juan Luis Rodríguez</td>
 		<td>Motion passed - Done</td>
 	</tr>
 	<tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Report-Module">Report module</a></td>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/proposals/3.x/Report-Module">Report module</a></td>
 		<td>2014-04-04</td>
 		<td>2.11</td>
 		<td>Jose García</td>
 		<td>Motion passed - Done</td>
 	</tr>
 	<tr>
-		<td><a href=https://github.com/geonetwork/core-geonetwork/wiki/Custom-Privileges-Filter">Custom privileges filter</a></td>
+		<td><a href=https://github.com/geonetwork/core-geonetwork/wiki/proposals/3.x/Custom-Privileges-Filter">Custom privileges filter</a></td>
 		<td>2014-04-14</td>
 		<td>2.11</td>
 		<td>Francois Prunayre / Florent Gravin</td>
 		<td>Motion passed - Done</td>
 	</tr>
 	<tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/SchematronAdmin">Schematron Administration</a></td>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/proposals/3.x/SchematronAdmin">Schematron Administration</a></td>
 		<td>2014-03-14</td>
 		<td>2.11</td>
 		<td>Jesse Eichar</td>
 		<td>Motion Passed - Done</td>
 	</tr>
 	<tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Wro4J-Integration">Wro4J Integration / <br/>Javascript/CSS minification</a></td>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/proposals/3.x/Wro4J-Integration">Wro4J Integration / <br/>Javascript/CSS minification</a></td>
 		<td>2014-01-06</td>
 		<td>2.11</td>
 		<td>Jesse Eichar</td>
 		<td>Motion Passed - Done</td>
 	</tr>
 	<tr>
-		<td>[[Multinodes mode]]</td>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/proposals/3.x/Multinodes-mode.md">Multinodes mode</a></td>
 		<td>2014-01-15</td>
 		<td>2.11</td>
 		<td>François Prunayre/Jesse Eichar</td>
 		<td>Motion Passed - Done</td>
 	</tr>
 	<tr>
-		<td>[[Refactoring editor]]</td>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/proposals/3.x/Refactoring-editor.md">Refactoring editor</a></td>
 		<td>2014-02-25</td>
 		<td>2.11</td>
 		<td>François Prunayre</td>
 		<td>Motion passed - Done</td>
 	</tr>
 	<tr>
-		<td>[[JPA Data Layer]]</td>
+		<td>[JPA Data Layer](3.x/JPA-Data_Layer.md)</td>
 		<td>2013-10-05</td>
 		<td>2.11</td>
 		<td>Jesse Eichar</td>
@@ -574,7 +574,6 @@ https://github.com/geonetwork/core-geonetwork/wiki/Use-unpack-to-support-use-of-
 	<tr>
 		<td> <a class="wiki" href="http://trac.osgeo.org/geonetwork/wiki/LoadBalanceable">LoadBalanceable</a> </td>
 		<td>22 Mar 2012</td>
-
 		<td>2.11</td>
 		<td> <a class="ext-link" href="http://wiki.osgeo.org/wiki/User:Heikki"><span class="icon"> </span>Heikki Doeleman</a> </td>
 		<td> Proposed for vote </td>

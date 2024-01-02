@@ -1,7 +1,7 @@
 Antonio presented some observations on the community, and opened the discussion for improvement.
 
 ### Observations:
-- Increased activity on the commonutity (measured by nr of PR), but decreased merge rate
+- Increased activity on the community (measured by nr of PR), but decreased merge rate
 - Some PR are merged the same day by somebody from same company, which is considered a bad practice
 - Some PR stay open for many months (including merge conflicts), PR-owner should update or revoke (also ping relevant people by direct message if you require some feedback)
 - Stable branch receives too many new features, therefore is hard to stabilise
@@ -14,7 +14,7 @@ The current approach of putting features on patch releases has partially been bo
 - Make sure 'master' branch is stable, so some customers can directly use a snapshot version from master. 
 - Big new features/refactures should be developed in a feature branch. The feature branch is regularly updated against master and pull-requests into the feature branch get reviewed as well, so at some point merging the feature branch into master will be an administrative activity.
 - Merging fixes from previous version branches should be done with caution, and preferably with a pull request
-- fixes on the current branch, should also be backported to relevent previous version branches, as a guideline
+- fixes on the current branch, should also be backported to relevant previous version branches, as a guideline
 
 ### Other suggestions:
 - Try to minimise UI changes on patch releases, because it requires users to redo screenshots in documentation.

@@ -1,6 +1,6 @@
 * Provide standard labels to show quality of metadata
 * Framework to automatically label (via a process)
- * One option is to have geonetwork process to evaluate
+ * One option is to have GeoNetwork process to evaluate
  * Another is to submit metadata to remote service to evaluate
  * Could be a schedule if on edit the quality is cleared
 * Allow editor/reviewer to manually label
