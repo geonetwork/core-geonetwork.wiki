@@ -7,9 +7,9 @@
 # Sponsors
 
 * [BRGM](https://www.brgm.fr/)
+* [EEA](https://sdi.eea.europa.eu/catalogue)
 * [titellus](https://titellus.net/)
 * [GeoCat BV](https://www.geocat.net)
-
 
 # Agenda
 
