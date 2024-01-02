@@ -63,7 +63,7 @@ Successful open source development requires a sustainable financial story. The G
 * [OSGeo Java codesprint 2018](./events/OSGeo-Java-codesprint-2018.md)
 * [Bolsena 2018](./events/Bolsena-2018.md)
 * [Bolsena 2017](./events/Bolsena-2017.md)
-* [Solr POC codesprint](./events/Moving-to-a-search-server:-Why-&-how-%3F.md)
+* [Solr POC codesprint](events/Moving-to-a-search-server:-Why-and-how.md)
 * [Bolsena 2016](./events/Bolsena-2016.md)
 * [Bolsena 2015](./events/Bolsena-2015)
 * [GeoNetwork Bern meeting 2015](./events/Meeting2015Bern)

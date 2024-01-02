@@ -20,7 +20,7 @@
       <td>Discussion</td><td colspan="3">https://github.com/metadata101/iso19139.ca.HNAP/pull/348</td>
   </tr>
   <tr>
-      <td>Funding</td><td colspan="3">GeoCat providing initial assessment on behalf of <a=href="https://www.geocat.net/geonetwork/">GeoNetwork Enterprise product</a></td>
+      <td>Funding</td><td colspan="3">GeoCat providing initial assessment on behalf of <a href="https://www.geocat.net/geonetwork/">GeoNetwork Enterprise product</a></td>
   </tr>
 </table>
 

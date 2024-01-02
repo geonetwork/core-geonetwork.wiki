@@ -66,12 +66,12 @@ Note that filter plugins need to be able to filter results quickly so as not to 
 
 For example, we will then be able to implement a resource availability filter as follows:
 
-Method             |Action
--------------------|------
-getAcceptedFilters |return 'resourcesAvailable'
-isFilteringRequired|return true if params include 'resourcesAvailable' with a value of 'true'
-getLuceneFilter    |return an instance of org.apache.lucene.search.Filter which will filter collections using resource availability information (refer Lucene in Action 6.4 Custom filters for guidance/example implementation - lucene uuid field in GeoNetwork is '_uuid')
-getFilterValue     |return the availability of resources for the metadata record passed using resource availability information as a string
+| Method              |Action |
+|---------------------|------ |
+| getAcceptedFilters  |return 'resourcesAvailable' |
+| isFilteringRequired |return true if params include 'resourcesAvailable' with a value of 'true' |
+| getLuceneFilter     |return an instance of org.apache.lucene.search.Filter which will filter collections using resource availability information (refer Lucene in Action 6.4 Custom filters for guidance/example implementation - lucene uuid field in GeoNetwork is '_uuid') |
+|  getFilterValue     |return the availability of resources for the metadata record passed using resource availability information as a string |
 
 The implementation details of the resource availability filter are currently being fleshed out at: 
 

@@ -18,15 +18,15 @@ PSC Spending approval:
 
 ### Code Sprints
 
-* [Bolsena code-sprint](Bolsena-2019): 500 USD Operational Budget
+* [Bolsena code-sprint](../events/Bolsena-2019): 500 USD Operational Budget
 
   Community was unable to provide a budget in time to request assistance from the OSGeo code-sprint program.
 
-* [GeoNetwork Documentation code-sprint](Documentation-codesprint-November-2019): n/a
+* [GeoNetwork Documentation code-sprint](../events/Documentation-codesprint-November-2019): n/a
   
   We were unable to provide a budget in-time to request assistance from the OSGeo code-sprint program. Sprint being conducted remotely as a result.
 
-* [GeoNetwork Open Layers Migration code-sprint](Openlayers-migration-codesprint-December-2019): 500 EUR
+* [GeoNetwork Open Layers Migration code-sprint](../events/Openlayers-migration-codesprint-December-2019): 500 EUR
   
   500 EUR requested from OSGeo code-sprint program.
 

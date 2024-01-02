@@ -62,13 +62,13 @@ https://github.com/geonetwork/core-geonetwork/wiki/proposals/3.x/Use-unpack-to-s
 		<td>Paul van Genuchten, Jose Garcia</td>
 		<td>On going</td>
 	</tr>
+    <tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/proposals/3.x/Metadata-Draft">Metadata draft workflow</a></td>
 		<td>2015-12-02</td>
 		<td>3.4.0</td>
 		<td>Jose García, María Arias de Reyna</td>
 		<td>On going</td>
 	</tr>
-    </tr>
 </table>
 
 <a name="a3.4.0release"/>

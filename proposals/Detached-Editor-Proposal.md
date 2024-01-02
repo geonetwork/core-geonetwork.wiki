@@ -21,7 +21,7 @@
 
 # Overview
 
-<A description of the feature>
+A description of the feature
 
 # Technical Details:
 
@@ -31,7 +31,6 @@
 
 # Voting History
  * Vote Proposed: TBA
-  *
   *
 
 # Participants

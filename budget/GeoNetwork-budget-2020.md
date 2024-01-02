@@ -17,4 +17,4 @@ PSC Spending proposal:
 
 ### Code Sprints
 
-* [Bolsena code-sprint](Bolsena-2020): 2000 USD Code Sprint Budget to improve kitchen facilities.
+* [Bolsena code-sprint](../events/Bolsena-2020): 2000 USD Code Sprint Budget to improve kitchen facilities.

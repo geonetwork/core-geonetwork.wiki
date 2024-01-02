@@ -12,7 +12,7 @@ More info or registration for the event at info[at]geocat.net
 
 10:00 Presentations on a selection of National GeoNetwork implementations for INSPIRE
 
-11:30 Presentation and discussion of [topics of interest](Roadmap-GeoNetwork-3.0)
+11:30 Presentation and discussion of [topics of interest](../proposals/3.x/Roadmap-GeoNetwork-3.0.md)
 
 12:30 Lunch
 

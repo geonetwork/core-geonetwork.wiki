@@ -9,7 +9,7 @@ To create a proposal:
 
 Proposals are developed on the [WIKI/proposals](../) so others can get a better understanding of what a developer wants to add to GeoNetwork opensource before it is accepted in the core. When writing a proposal, you should use the [proposal-template](Proposal-template.md) as starting point. Add your proposal to the list below. When proposal is ready for vote, an [issue](../../issues) should be opened and a [pull request](../../pulls) attached when available. 
 
-Proposals require [Project Steering Committee](..%2FProject-Steering-Committee.md) approval before they can be accepted. 
+Proposals require [Project Steering Committee](../Project-Steering-Committee.md) approval before they can be accepted. 
 
 * [Future releases](#future-releases)
 * [4.0.0.alpha-1 Stable release](#a4.0.0.alpha-1release)

@@ -78,14 +78,14 @@ Each available summary type is configured in summaryType children using the foll
 
 Each facet included in the summary type is configured in item children using the following attributes:
 
-| attribute | description |
-| --------- | ----------- |
-| facet | the name of the facet to include |
-sortBy  | (optional) the ordering for the facet. Default is by count.
-sortorder (optional) | asc or desc. Default is descending.
-max  |  (optional) the number of values to be returned for the facet. Default is 10.
- depth |  (optional) the maximum depth to which sub categories should be returned.  Default is 1.  Other values only make sense for multi-level facets
-translator | (optional) code of translator to use to translate facet values into language specific labels.  See language translation below for configuring the new translator included in this proposal for classification scheme terms.
+| attribute            | description |
+|----------------------| ----------- |
+| facet                | the name of the facet to include |
+| sortBy               | (optional) the ordering for the facet. Default is by count. |
+| sortorder (optional) | asc or desc. Default is descending. |
+| max                  |  (optional) the number of values to be returned for the facet. Default is 10. |
+| depth                |  (optional) the maximum depth to which sub categories should be returned.  Default is 1.  Other values only make sense for multi-level facets |
+|  translator          | (optional) code of translator to use to translate facet values into language specific labels.  See language translation below for configuring the new translator included in this proposal for classification scheme terms. |
 
 Example:
 
@@ -166,12 +166,12 @@ Note: the above assumes region keywords are passed to the indexing engine using 
 #### Provided Classifiers
 Four classifiers are included in this proposal:
 
-class | description
---- | ---
-org.fao.geonet.search.classifier.Value | the default classifier - returns a single category path containing one category - the value passed
-org.fao.geonet.search.classifier.TermLabel | returns a list of category paths created by looking up broader terms for value passed in a classification scheme. The value passed is assumed to be the preferred label of a term in the classification scheme.
-org.fao.geonet.search.classifier.TermUri | returns a list of category paths created by looking up broader terms for value passed in a classification scheme. The value passed is assumed to be the identifier (URI) of a term in the classification scheme.
- org.fao.geonet.search.classifier.Split | returns a category path containing categories created by splitting the passed value using a regular expression.  
+| class                                      | description |
+|--------------------------------------------| ----------- |
+| org.fao.geonet.search.classifier.Value     | the default classifier - returns a single category path containing one category - the value passed |
+| org.fao.geonet.search.classifier.TermLabel | returns a list of category paths created by looking up broader terms for value passed in a classification scheme. The value passed is assumed to be the preferred label of a term in the classification scheme. |
+| org.fao.geonet.search.classifier.TermUri   | returns a list of category paths created by looking up broader terms for value passed in a classification scheme. The value passed is assumed to be the identifier (URI) of a term in the classification scheme. |
+|  org.fao.geonet.search.classifier.Split    | returns a category path containing categories created by splitting the passed value using a regular expression. | 
 
 Note: TermLabel and TermUri classifiers may return multiple category paths if there there are many possible parent paths (e.g. a term or terms in the parent hierarchy has more than one parent).
 
@@ -193,18 +193,18 @@ For example, to return labels in French for region keywords indexed above use th
 
 #### TermLabel Classifier Constructor Arguments
 
-Arguments | Type | Description
---- | --- | ---
-finder | org.fao.geonet.kernel.ThesaurusFinder | the thesausus finder to use to find the classification scheme
-conceptScheme | java.lang.String | the identifier (URI) of the classification scheme to be used for term classification
-langCode | java.lang.String | the language of preferred labels passed to the classify method
+| Arguments     | Type                                  | Description |
+|---------------|---------------------------------------| ----------- |
+| finder        | org.fao.geonet.kernel.ThesaurusFinder | the thesausus finder to use to find the classification scheme |
+| conceptScheme | java.lang.String                      | the identifier (URI) of the classification scheme to be used for term classification |
+|  langCode     | java.lang.String                      | the language of preferred labels passed to the classify method |
 
 #### TermUri Classifier Constructor Arguments
 
-Arguments | Type | Description
---- | --- | ---
-finder | org.fao.geonet.kernel.ThesaurusFinder | the thesausus finder to use to find the classification scheme
-conceptScheme | java.lang.String | the identifier (URI) of the classification scheme to be used for term classification
+| Arguments      | Type                                  | Description |
+|----------------|---------------------------------------| ----------- |
+| finder         | org.fao.geonet.kernel.ThesaurusFinder | the thesausus finder to use to find the classification scheme |
+|  conceptScheme | java.lang.String                      | the identifier (URI) of the classification scheme to be used for term classification |
 
 
 # Proposal Type:

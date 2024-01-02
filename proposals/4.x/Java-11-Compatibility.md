@@ -15,7 +15,7 @@
       <td>Source code</td><td colspan="3">n/a</td>
   </tr>
   <tr>
-      <td>Funding</td><td colspan="3">GeoCat providing initial assessment on behalf of <a=href="https://www.geocat.net/geonetwork/">GeoNetwork Enterprise product</a></td>
+      <td>Funding</td><td colspan="3">GeoCat providing initial assessment on behalf of <a href="https://www.geocat.net/geonetwork/">GeoNetwork Enterprise product</a></td>
   </tr>
 </table>
 

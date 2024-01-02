@@ -19,7 +19,7 @@
 * API discussion 
   * Old services removal
   * Standard services (eg. CSW, Atom) cf. https://github.com/geonetwork/core-geonetwork/pull/1900#discussion_r117707971
-  * [URI strategy and content negotiation](uri-strategy-&-content-negotiation)
+  * [URI strategy and content negotiation](../archive/uri-strategy-&-content-negotiation)
 * Features & dev
   * Moving to ES: Indexing WFS & indexing catalogue content (https://github.com/geonetwork/core-geonetwork/pull/1966)
   * Facets using multiple values for a facet: current implementation only allows 1 item selected per facet, not very useful in cases where a metadata can have several values for a facet item, like Topic Categories. (https://github.com/geonetwork/core-geonetwork/wiki/201411HierarchicalFacetSupport)
