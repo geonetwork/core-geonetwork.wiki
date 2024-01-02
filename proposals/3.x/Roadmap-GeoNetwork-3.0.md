@@ -1,6 +1,6 @@
 #  Topics of interest
 
-[Topics grouped](Grouped-topics-for-GeoNetwork-roadmap)
+[Topics grouped](Grouped-topics-for-GeoNetwork-roadmap.md)
 
 ## New topics from the meeting
  * CSW support DCAT
@@ -16,13 +16,13 @@
  * Social search engine
 
 ## 3.0 stable (latest Bolsena 6/14)
- * ![Funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Green%20Ball.png) [Admin UI](https://github.com/geonetwork/core-geonetwork/wiki/Refactoring-Admin-console)
+ * ![Funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Green%20Ball.png) [Admin UI](Refactoring-Admin-console.md)
  * ![Funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Green%20Ball.png) [OpenSearch / Atom](201311opensearch.md)
  * ![Funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Green%20Ball.png) [Harvesting / caching](201311harvesting.md)
  * ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) [1] Spring MVC
  * ![Funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Green%20Ball.png) MultiNodes Support
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [0.5] [CSW compliant](201311csw-inspire.md)
- * ![Funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Green%20Ball.png) [Editor UI 1.0](https://github.com/geonetwork/core-geonetwork/wiki/Refactoring-editor)
+ * ![Funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Green%20Ball.png) [Editor UI 1.0](Refactoring-editor.md)
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [0.25] Admin: Remote Notifications
  *  ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) [0.25] [Workflow (editing)](201311workflow.md): Workspace to keep drafts
  * ![Funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Green%20Ball.png) Batch Editing
