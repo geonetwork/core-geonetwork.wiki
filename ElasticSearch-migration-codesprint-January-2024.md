@@ -20,7 +20,7 @@ The main goal of this sprint is to migrate to ElasticSearch 8
 * Refactor to improve future migration (ES interactions are done with HTTP Proxy and Java API)
 * Docker configuration update
 * Test with ES v7
-  * > 7.15 ok
+  * '> 7.15 ok
   * 7.5.2 not supported
 ```
 
