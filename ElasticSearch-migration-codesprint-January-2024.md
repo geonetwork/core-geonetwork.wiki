@@ -32,3 +32,8 @@ The main goal of this sprint is to migrate to ElasticSearch 8
 2024-01-08T08:41:14,205 ERROR [geonetwork.index] - Error during index creation. Error is: Could not connect to index 'gn-records'. Error is method [PUT], host [http://localhost:9200], URI [/gn-records], status line [HTTP/1.1 406 Not Acceptable]
 {"error":"Content-Type header [application/vnd.elasticsearch+json; compatible-with=8] is not supported","status":406}. Is the index server  up and running?
 ```
+
+
+Related items to be checked:
+* Clear cache of xlink is not available. Maybe to be replaced by `Processor.clearCache();` before indexing in SiteApi. 
+
