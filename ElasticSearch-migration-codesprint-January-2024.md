@@ -20,9 +20,10 @@ The main goal of this sprint is to migrate to ElasticSearch 8
 * Refactor to improve future migration (ES interactions are done with HTTP Proxy and Java API)
   * Move ES Java code to EsSearchManager
 * Docker configuration update
-* Compatibility with version 7 / Tests
-  * '> 7.15 ok
-  * 7.5.2 not supported
+* Compatibility with version 7
+  * https://discuss.elastic.co/t/java-api-client-8-x-with-elasticsearch-7-x/318000 recommends migration
+  * Test > 7.15 ok
+  * Test 7.5.2 not supported
 ```
 
 2024-01-08T08:41:14,205 ERROR [geonetwork.index] - Could not connect to index 'gn-records'. Error is method [PUT], host [http://localhost:9200], URI [/gn-records], status line [HTTP/1.1 406 Not Acceptable]
