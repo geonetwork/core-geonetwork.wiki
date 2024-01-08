@@ -18,6 +18,7 @@ The main goal of this sprint is to migrate to ElasticSearch 8
 
 * Migrate to ES 8 Java client
 * Refactor to improve future migration (ES interactions are done with HTTP Proxy and Java API)
+  * Move ES Java code to EsSearchManager
 * Docker configuration update
 * Compatibility with version 7 / Tests
   * '> 7.15 ok
