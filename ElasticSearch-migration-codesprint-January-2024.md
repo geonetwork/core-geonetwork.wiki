@@ -17,6 +17,7 @@
 The main goal of this sprint is to migrate to ElasticSearch 8
 
 * Migrate to ES 8 Java client
+* Update elasticsearch maven plugin for integration test and improve memory usage
 * Refactor to improve future migration (ES interactions are done with HTTP Proxy and Java API)
   * Move ES Java code to EsSearchManager
 * Docker configuration update
