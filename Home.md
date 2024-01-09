@@ -18,12 +18,19 @@ Proposals are developed on this WIKI so others can get a better understanding of
 
 ## Financial Support
 
-Successful open source development requires a sustainable financial story. The GeoNetwork project teams asks for your financial support:
+Successful open source development requires a sustainable financial story:
 
-* [Direct OSGeo Sponsorship](https://www.osgeo.org/about/how-to-become-a-sponsor/) - email treasurer@osgeo.org to request an invoice and be recognized on the [OSGeo sponsors page](https://www.osgeo.org/sponsors/).
-* [Donate via PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LDTWEL3XKUVU8&source=url) - easy for one time donations, but does use a small overhead charge
-* [Donate via GitHub Sponsors](https://github.com/sponsors/OSGeo) - great for ongoing donations, provides some some sponsorship matching, a github sticker, and avoids PayPal overhead
-* Work with a [GeoNetwork Service Provider](https://www.osgeo.org/service-providers/?p=geonetwork) with a demonstrated capacity to contribute to the project.
+* [[GeoNetwork 2024 Sponsorship Opportunities]]
+
+The GeoNetwork project teams asks for your financial support:
+
+1. Open Source Geospatial Foundation manages financial contributions to the GeoNetwork-opensource project:
+
+    * [Direct OSGeo Sponsorship](https://www.osgeo.org/about/how-to-become-a-sponsor/) - email treasurer@osgeo.org to request an invoice and be recognized on the [OSGeo sponsors page](https://www.osgeo.org/sponsors/).
+    * [Donate via PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LDTWEL3XKUVU8&source=url) - easy for one time donations, but does use a small overhead charge
+    * [Donate via GitHub Sponsors](https://github.com/sponsors/OSGeo) - great for ongoing donations, provides some some sponsorship matching, a github sticker, and avoids PayPal overhead
+
+2. Work with a [GeoNetwork Service Provider](https://www.osgeo.org/service-providers/?p=geonetwork) with a demonstrated capacity to contribute to the project.
 
 ## Documentation 
 
