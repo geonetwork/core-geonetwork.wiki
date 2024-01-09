@@ -16,7 +16,7 @@
 
 The main goal of this sprint is to migrate to ElasticSearch 8
 
-* Migrate to ES 8 Java client
+* Migrate to ES 8 Java client https://github.com/geonetwork/core-geonetwork/pull/7599
 * Update elasticsearch maven plugin for integration test and improve memory usage
 * Refactor to improve future migration (ES interactions are done with HTTP Proxy and Java API)
   * Move ES Java code to EsSearchManager
@@ -33,7 +33,6 @@ The main goal of this sprint is to migrate to ElasticSearch 8
 {"error":"Content-Type header [application/vnd.elasticsearch+json; compatible-with=8] is not supported","status":406}. Is the index server  up and running?
 ```
 
-
-Related items to be checked:
-* Clear cache of xlink is not available. Maybe to be replaced by `Processor.clearCache();` before indexing in SiteApi. 
-
+Future work:
+* Use EsSearchManager in HttpProxy ?
+* Add model for the index document (Continue work made in https://github.com/geonetwork/geonetwork-microservices/tree/main/modules/library/common-index-model/src/main/java/org/fao/geonet/index/model/gn ?) 
