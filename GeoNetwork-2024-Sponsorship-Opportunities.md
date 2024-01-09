@@ -53,19 +53,18 @@ We do forsee the need for assistance to attend the 2024 AGM.
 
 We appreciate all levels of support, the following recommend donation levels provide the team an opportunity to acknowledge your support:
 
-* $1/monthly OSGeo Enthusiast: Show your love for OSGeo, this minimum donation will place the OSGeo logo on your repository.
-* $5/monthly OSGeo Enthusiast: For fans of OSGeo, badge your repository as supporting OSGeo with a small donation. Email treasurer@osgeo.org to direct this support to your favourite project (ie GeoNetwork).
+* $1/monthly OSGeo Enthusiast: Show your love for OSGeo, this minimum donation for an OSGeo badge.
+* $5/monthly OSGeo Enthusiast: For fans of OSGeo, badge your repository as supporting OSGeo with a small donation.
 * $10/monthly OSGeo Basic Supporter: Recommended for GIS Professionals, Name listed as 2024 Donations on GeoNetwork website.
+* $500/annually OSGeo Bronze Sponsorship: Recommended support level for Organisations using GeoNetwork internally to support their employees.
+* $3000/annually OSGeo Silver Sponsorship: Recommended support level for Organizations using GeoNetwork to meet their communication needs with public or regulatory requirements.
 
-* $500/annually OSGeo Bronze Sponsorship: Recommended support level for Organisations using GeoNetwork internally to support their employees. Logo listed on GeoNetwork website. Email treasurer@osgeo.org to be listed as a sponsor on the OSGeo Website.
-* $3000/annually OSGeo Silver Sponsorship: Recommended support level for Organizations using GeoNetwork to meet their communication needs with public or regulatory requirements. Logo listed on GeoNetwork website. Email treasurer@osgeo.org to be listed as a sponsor on the OSGeo Website.
-
-| Amount         | Level            | GitHub Repo       | GeoNetwork.                | OSGeo       |
-| --------------:|------------------|-------------------|----------------------------|-------------|
-| $1/monthly     | OSGeo Enthusiast | OSGeo Badge.      |                            |             |
-| $5/monthly     | OSGeo Super Enthusiast | OSGeo Badge | Name listed 2024 Donations |             |
-| $10/monthly    | Basic Supporter  | OSGeo Supporter   | Name listed 2024 Donations |             |
-| $500/annually  | Bronze Sponsor   | n/a               | Logo listed 2024 sponsors  | Logo listed on sponsors page<br/>Use of Bronze logo |
-| $3000/annually | Silver Sponsor   | n/a               | Logo listed 2024 sponsors<br>GeoNetwork blog post | Logo listed on sponsors page<br/>Logo displayed in page footer<br/>Sponsorship brog post<br/>Networking event<br/>Use of Silver logo |
+| Amount                                | GitHub  | GeoNetwork.                | OSGeo       |
+| --------------------------------------|---------|----------------------------|-------------|
+| $1/monthly<br/>OSGeo Enthusiast       | Badge   |                            |             |
+| $5/monthly<br/>OSGeo Super Enthusiast | Badge   | Name listed 2024 Donations |             |
+| $10/monthly<br/>Basic Supporter       | Badge   | Name listed 2024 Donations |             |
+| $500/annually<br/>Bronze Sponsor      | n/a     | Logo listed 2024 sponsors  | Logo listed on sponsors page<br/>Use of Bronze logo |
+| $3000/annually<br/>Silver Sponsor     | n/a     | Logo listed 2024 sponsors<br>GeoNetwork blog post | Logo listed on sponsors page<br/>Logo displayed in page footer<br/>Sponsorship brog post<br/>Networking event<br/>Use of Silver logo |
 
 For more information on OSGeo perks described above see [How to become a sponsor](https://www.osgeo.org/about/how-to-become-a-sponsor/).
