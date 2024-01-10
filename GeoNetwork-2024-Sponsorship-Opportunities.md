@@ -21,8 +21,8 @@ We appreciate all levels of support, the following recommend donation levels pro
 | --------------------------------------|---------|----------------------------|-------------|
 | $5/monthly<br/>Enthusiast   | Badge   | Name listed 2024 Donations |             |
 | $10/monthly<br/>Supporter   | Badge   | Name listed 2024 Donations |             |
-| $500/annually<br/>Bronze Sponsor      | n/a     | Logo listed 2024 sponsors  | Logo listed on sponsors page<br/>Use of Bronze logo |
-| $3000/annually<br/>Silver Sponsor     | n/a     | Logo listed 2024 sponsors<br>GeoNetwork blog post | Logo listed on sponsors page<br/>Logo displayed in page footer<br/>Sponsorship brog post<br/>Networking event<br/>Use of Silver logo |
+| $500/annually<br/>Bronze Sponsor      |         | Logo listed 2024 sponsors  | Logo listed on sponsors page<br/>Use of Bronze logo |
+| $3000/annually<br/>Silver Sponsor     |         | Logo listed 2024 sponsors<br>GeoNetwork blog post | Logo listed on sponsors page<br/>Logo displayed in page footer<br/>Sponsorship brog post<br/>Networking event<br/>Use of Silver logo |
 
 For more information on OSGeo perks described above see [How to become a sponsor](https://www.osgeo.org/about/how-to-become-a-sponsor/).
 
