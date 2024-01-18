@@ -1,6 +1,30 @@
 The GeoNetwork project recognizes the importance of a sustainable financial story to support the efforts of our developers, project-steering-committee, and meet the operational costs associated with running a successful open source project.
 
-## Sponsorship 
+## Sponsorship Opportunities
+
+Occasionally a much larger sponsorship callout will be made when the team is faced with significant roadmap challenges that are beyond the reach of a single organization. 
+
+The team has identified the following goals for 2024 roadmap planning:
+
+1. Spring Framework 5.3 to Spring Framework 6
+
+   Migration to sping-framework 6 is required by December 2024 to ensure we remain on a supported platform and have access to the latest security fixes.
+
+2. AngularJS → Angular 
+   
+   The user-interface framework used by GeoNetwork has reached end-of-life in 2021.
+
+3. DCAT
+   
+   Support for DCAT was identified in 2023 user meeting as a roadmap priority for the project.
+
+4. Saxon → Saxon HE
+   
+   GeoNetwork has continued to use an old version of Saxon XSLT with custom patches for newer Java. This activity is to use [Saxon HE](https://github.com/Saxonica/Saxon-HE) which is required for Java 17 compatibility required for spring-framework-6 above.
+
+These activities require careful experimentation and planning and are seeking broad input of interested parties, financial support, and in-kind contribution of development, testing and documentation experience.
+
+## How to sponsor
 
 Open Source Geospatial Foundation manages financial contributions to the GeoNetwork project:
 
@@ -49,30 +73,6 @@ Organizations should sponsorship GeoNetwork because they appreciate or depend on
 | $30,000/annually<br/>Diamond Sponsor  | Logo listed 2024 sponsors<br>GeoNetwork blog post | Logo listed on sponsors page<br/>Logo displayed in page footer<br/>Logo added to OSGeo booth<br/>Logo added to OSGeo marketing collateral<br/>Logo added to About OSGeo in all press releases<br/>Sponsorship blog post<br/>Networking event<br/>Use of Diamond logo |
 
 For more information on OSGeo perks described above see [How to become a sponsor](https://www.osgeo.org/about/how-to-become-a-sponsor/).
-
-## Sponsorship Opportunities
-
-Occasionally a much larger sponsorship callout will be made when the team is faced with significant roadmap challenges that are beyond the reach of a single organization. 
-
-The team has identified the following goals for 2024 roadmap planning:
-
-1. Spring Framework 5.3 to Spring Framework 6
-
-   Migration to sping-framework 6 is required by December 2024 to ensure we remain on a supported platform and have access to the latest security fixes.
-
-2. AngularJS → Angular 
-   
-   The user-interface framework used by GeoNetwork has reached end-of-life in 2021.
-
-3. DCAT
-   
-   Support for DCAT was identified in 2023 user meeting as a roadmap priority for the project.
-
-4. Saxon → Saxon HE
-   
-   GeoNetwork has continued to use an old version of Saxon XSLT with custom patches for newer Java. This activity is to use [Saxon HE](https://github.com/Saxonica/Saxon-HE) which is required for Java 17 compatibility required for spring-framework-6 above.
-
-These activities require careful experimentation and planning and are seeking broad input of interested parties, financial support, and in-kind contribution of development, testing and documentation experience.
 
 ## OSGeo 2024 Budget Request
 
