@@ -4,23 +4,23 @@ The GeoNetwork project recognizes the importance of a sustainable financial stor
 
 Occasionally a much larger sponsorship callout will be made when the team is faced with significant roadmap challenges that are beyond the reach of a single organization. 
 
-The team has identified the following goals for 2024 roadmap planning:
+The team has identified the following goals for 2024 roadmap planning.
 
-1. Spring Framework 5.3 to Spring Framework 6
+### Spring Framework 5.3 → Spring Framework 6
 
-   Migration to sping-framework 6 is required by December 2024 to ensure we remain on a supported platform and have access to the latest security fixes.
+Migration to sping-framework 6 is required by December 2024 to ensure we remain on a supported platform and have access to the latest security fixes.
 
-2. AngularJS → Angular 
+### AngularJS → Angular 
    
-   The user-interface framework used by GeoNetwork has reached end-of-life in 2021.
+The user-interface framework used by GeoNetwork has reached end-of-life in 2021.
 
-3. DCAT
+### DCAT
    
-   Support for DCAT was identified in 2023 user meeting as a roadmap priority for the project.
+Support for DCAT was identified in 2023 user meeting as a roadmap priority for the project.
 
-4. Saxon → Saxon HE
+### Saxon → Saxon HE
    
-   GeoNetwork has continued to use an old version of Saxon XSLT with custom patches for newer Java. This activity is to use [Saxon HE](https://github.com/Saxonica/Saxon-HE) which is required for Java 17 compatibility required for spring-framework-6 above.
+GeoNetwork has continued to use an old version of Saxon XSLT with custom patches for newer Java. This activity is to use [Saxon HE](https://github.com/Saxonica/Saxon-HE) which is required for Java 17 compatibility required for spring-framework-6 above.
 
 These activities require careful experimentation and planning and are seeking broad input of interested parties, financial support, and in-kind contribution of development, testing and documentation experience.
 
