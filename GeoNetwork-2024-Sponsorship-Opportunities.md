@@ -14,17 +14,19 @@ Migration to sping-framework 6 is required by December 2024 to ensure we remain 
    
 The user-interface framework used by GeoNetwork has reached end-of-life in 2021.
 
-**This is an important activity our geonetwork community is presently running on an unsupported user interface framework and we cannot ensure that compatibility and security issues are resolved at all, let alone in a timely fashion**
+**Why this is important:** This is an important activity our geonetwork community is presently running on an unsupported user interface framework and we cannot ensure that compatibility and security issues are resolved at all, let alone in a timely fashion.
 
 ### DCAT
    
 Support for DCAT was identified in 2023 user meeting as a roadmap priority for the project.
 
+**Why this is important:** There is considerable interest an opportunity in the DCAT format which open ups future opportunities for the project and our user community
+
 ### Saxon → Saxon HE
    
 GeoNetwork has continued to use an old version of Saxon XSLT with custom patches for newer Java. This activity is to use [Saxon HE](https://github.com/Saxonica/Saxon-HE) which is required for Java 17 compatibility required for spring-framework-6 above.
 
-**The Saxon XSLT engine is used for almost everything GeoNetwork does, from processing records into different output formats, staging information for display by the user interface, or expanding records into all the information required to run the record editor. Updating this important component must be done with care and will require funding, developers and testing to be successful**
+**Why this is important:** The Saxon XSLT engine is used for almost everything GeoNetwork does, from processing records into different output formats, staging information for display by the user interface, or expanding records into all the information required to run the record editor. Updating this important component must be done with care and will require funding, developers and testing to be successful.
 
 ## How to sponsor
 
