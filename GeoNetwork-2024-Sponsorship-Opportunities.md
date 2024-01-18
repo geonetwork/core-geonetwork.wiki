@@ -42,7 +42,7 @@ The team has identified the following goals for 2024 roadmap planning:
    
    Support for DCAT was identified in 2023 user meeting as a roadmap priority for the project.
 
-4. Saxon --> Saxon HE
+4. Saxon → Saxon HE
    
    GeoNetwork has continued to use an old version of Saxon XSLT with custom patches for newer Java. This activity is to use [Saxon HE](https://github.com/Saxonica/Saxon-HE) which is required for Java 17 compatibility required for spring-framework-6 above.
 
