@@ -14,6 +14,8 @@ Migration to sping-framework 6 is required by December 2024 to ensure we remain 
    
 The user-interface framework used by GeoNetwork has reached end-of-life in 2021.
 
+**This is an important activity our geonetwork community is presently running on an unsupported user interface framework and we cannot ensure that compatibility and security issues are resolved at all, let alone in a timely fashion**
+
 ### DCAT
    
 Support for DCAT was identified in 2023 user meeting as a roadmap priority for the project.
@@ -22,15 +24,41 @@ Support for DCAT was identified in 2023 user meeting as a roadmap priority for t
    
 GeoNetwork has continued to use an old version of Saxon XSLT with custom patches for newer Java. This activity is to use [Saxon HE](https://github.com/Saxonica/Saxon-HE) which is required for Java 17 compatibility required for spring-framework-6 above.
 
-These activities require careful experimentation and planning and are seeking broad input of interested parties, financial support, and in-kind contribution of development, testing and documentation experience.
+**The Saxon XSLT engine is used for almost everything GeoNetwork does, from processing records into different output formats, staging information for display by the user interface, or expanding records into all the information required to run the record editor. Updating this important component must be done with care and will require funding, developers and testing to be successful**
 
 ## How to sponsor
 
 Open Source Geospatial Foundation manages financial contributions to the GeoNetwork project:
 
 * [Direct OSGeo Sponsorship](https://www.osgeo.org/about/how-to-become-a-sponsor/) - email treasurer@osgeo.org to request an invoice and be recognized on the [OSGeo sponsors page](https://www.osgeo.org/sponsors/).
-* [Donate via PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LDTWEL3XKUVU8&source=url) - easy for one time donations, but does use a small overhead charge
-* [Donate via GitHub Sponsors](https://github.com/sponsors/OSGeo) - great for ongoing donations, provides some some sponsorship matching, a github sticker, and avoids PayPal overhead
+  
+  > To: treasurer@osgeo.org
+  >
+  > Subject: GeoNetwork sponsorship
+  >
+  > Treasurer:
+  > 
+  > We recognize the value in supporting free software, and have set aside operational budget for a Silver sponsorship.
+  >
+  > Please send us an invoice for $3000 USD. We have attached a logo for the sponsorship page.
+  > 
+  > attachement: organisation_logo.svg
+
+* [Donate via PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LDTWEL3XKUVU8&source=url) - easy for one time donations, but does use a small overhead charge. The link directly donates to the GeoNetwork project.
+* [Donate via GitHub Sponsors](https://github.com/sponsors/OSGeo) - great for ongoing donations, provides some some sponsorship matching, a github sticker, and avoids PayPal overhead. Email treasurer@osgeo.org making a note of your donation so that it may be directed to the GeoNetwork project.
+  
+  > To: treasurer@osgeo.org
+  >
+  > Subject: Sponsorship for GeoNetwork 
+  >
+  > Treasurer:
+  > 
+  > I have used GitHub Sponsors page to setup a monthly donation of $50 to the GeoNework project.
+  > Please observe the attached logo for OSGeo Bronze sponsorship.
+  > 
+  > attachement: company_logo.svg
+
+For details see [how to become a sponsor](https://www.osgeo.org/about/how-to-become-a-sponsor/) which includes example emails.
 
 ## Sponsorship Recognition and Recommendations
 
