@@ -12,21 +12,47 @@ Open Source Geospatial Foundation manages financial contributions to the GeoNetw
 
 We appreciate all levels of support, the following recommend donation levels provide the team an opportunity to acknowledge your support:
 
+### Individuals
+
+Please note that sponsorship at these levels helps the project steering committee support developers in small ways. Examples include  covering travel expenses and code-sprint attendance.
+
 * $5/monthly Enthusiast: Recommended for fans of OSGeo, badge your repository as supporting OSGeo with a small donation.
 * $10/monthly Supporter: Recommended for GIS Professionals, Name listed as 2024 Donations on GeoNetwork website.
-* $500/annually OSGeo Bronze Sponsorship: Recommended support level for Organizations using GeoNetwork internally to support their employees.
-* $3000/annually OSGeo Silver Sponsorship: Recommended support level for Organizations using GeoNetwork to meet communication needs with the public or meet regulatory requirements.
+* $50/monthly Supporter: Recommended for Consultants, Logo listed as 2024 Donations on GeoNetwork website, cross-listed to [OSGeo website](https://www.osgeo.org/sponsors/) as a bronze sponsors, bronze sponsor logo, be sure to setup your [service provider](http://osgeo.org/service-providers/) page.
 
-| Amount                                | GitHub  | GeoNetwork.                | OSGeo       |
-| --------------------------------------|---------|----------------------------|-------------|
-| $5/monthly<br/>Enthusiast   | Badge   | Name listed 2024 Donations |             |
-| $10/monthly<br/>Supporter   | Badge   | Name listed 2024 Donations |             |
-| $500/annually<br/>Bronze Sponsor      |         | Logo listed 2024 sponsors  | Logo listed on sponsors page<br/>Use of Bronze logo |
-| $3000/annually<br/>Silver Sponsor     |         | Logo listed 2024 sponsors<br>GeoNetwork blog post | Logo listed on sponsors page<br/>Logo displayed in page footer<br/>Sponsorship brog post<br/>Networking event<br/>Use of Silver logo |
+| Amount                                | GeoNetwork                 | OSGeo                  |
+| --------------------------------------|----------------------------|------------------------|
+| $5/monthly<br/>Enthusiast             | Name listed 2024 Donations | GitHub supporter badge |
+| $10/monthly<br/>Supporter             | Name listed 2024 Donations | GitHub supporter badge |
+| $50/month<br/>Bronze Sponsor          | Logo listed 2024 sponsors  | Logo listed on sponsors page<br/>Use of Bronze logo |
+
+For more information on OSGeo perks described above see [How to become a sponsor](https://www.osgeo.org/about/how-to-become-a-sponsor/).
+
+### Organisations
+
+Please note that sponsorship contributes to the operational expenses, allowing the project steering committee to address care-and-feeding activities.
+
+* $500/annually OSGeo Bronze Sponsorship: Recommended for individual consultants
+* $3000/annually OSGeo Silver Sponsorship: Recommended support level for Small Organizations using GeoNetwork internally to support their employees.
+* $10,00/annually OSGeo Gold Sponsorship: Recommended support level for Small Organizations using GeoNetwork to meet communication needs with the public or meet regulatory requirements.
+* $20,00/annually OSGeo Platinum Sponsorship: Recommended support level for Large Organizations using GeoNetwork internally to support their employees
+* $30,00/annually OSGeo Diamond Sponsorship: Recommended support level for Large Organizations using GeoNetwork to meet communication needs with the public or meet regulatory requirements.
+
+Organizations should sponsorship GeoNetwork because they appreciate or depend on its availability, sponsorship is not a replacement for commercial support!
+
+| Amount                                 | GeoNetwork.                | OSGeo                  |
+| ---------------------------------------|----------------------------|------------------------|
+| $500/annually<br/>Bronze Sponsor       | Logo listed 2024 sponsors  | Logo listed on sponsors page<br/>Use of OSGeo Bronze logo |
+| $3000/annually<br/>Silver Sponsor      | Logo listed 2024 sponsors<br>GeoNetwork blog post | Logo listed on sponsors page<br/>Logo displayed in page footer<br/>Sponsorship blog post<br/>Networking event<br/>Use of OSGeo Silver logo |
+| $10,000/annually<br/>Gold Sponsor      | Logo listed 2024 sponsors<br>GeoNetwork blog post | Logo listed on sponsors page<br/>Logo displayed in page footer<br/>Sponsorship blog post<br/>Networking event<br/>Use of OSGeo Gold logo |
+| $20,000/annually<br/>Platinum Sponsor  | Logo listed 2024 sponsors<br>GeoNetwork blog post | Logo listed on sponsors page<br/>Logo displayed in page footer<br/>Logo added to OSGeo booth<br/>Logo added to OSGeo marketing collateral<br/>Logo added to About OSGeo in all press releases<br/>Sponsorship blog post<br/>Networking event<br/>Use of Platinum logo |
+| $30,000/annually<br/>Diamond Sponsor  | Logo listed 2024 sponsors<br>GeoNetwork blog post | Logo listed on sponsors page<br/>Logo displayed in page footer<br/>Logo added to OSGeo booth<br/>Logo added to OSGeo marketing collateral<br/>Logo added to About OSGeo in all press releases<br/>Sponsorship blog post<br/>Networking event<br/>Use of Diamond logo |
 
 For more information on OSGeo perks described above see [How to become a sponsor](https://www.osgeo.org/about/how-to-become-a-sponsor/).
 
 ## Sponsorship Opportunities
+
+Occasionally a much larger sponsorship callout will be made when the team is faced with significant roadmap challenges that are beyond the reach of a single organization. 
 
 The team has identified the following goals for 2024 roadmap planning:
 
@@ -49,6 +75,8 @@ The team has identified the following goals for 2024 roadmap planning:
 These activities require careful experimentation and planning and are seeking broad input of interested parties, financial support, and in-kind contribution of development, testing and documentation experience.
 
 ## OSGeo 2024 Budget Request
+
+As a member of the Open Source Geospatial Foundation the project team receives some financial assistance. The following is the GeoNetwork budget request, usually devoted to operational or planning costs. This guidance is provided to the OSGeo Board for budget planning.
 
 Guidance for [OSGeo Budget 2024](https://wiki.osgeo.org/wiki/OSGeo_Budget_2024) planning:
 
