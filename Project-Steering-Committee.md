@@ -20,7 +20,7 @@ Members that are inactive can be replaced by the PSC. If the PSC becomes dysfunc
 ## Former members of the PSC
 
  * Patrizia Monteduro (Patrizia Monteduro * fao org) [FAO-UN](https://www.fao.org)
- * Emanuele Tajariol (e tajariol * mclink it - GeoSolutions)
+ * Emanuele Tajariol (e tajariol * gmail com) [GeoSolutions](https://www.geosolutionsgroup.com)
  * Jesse Eichar
  * Andrea Carboni (acarboni * crisalis-tech com - Independent consultant)
  * Archie Warnock (warnock * awcubed com) [A/WWW Enterprises](https://www.awcubed.com)
