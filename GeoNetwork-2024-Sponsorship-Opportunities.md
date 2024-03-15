@@ -2,7 +2,7 @@ The GeoNetwork project recognizes the importance of a sustainable financial stor
 
 ## Sponsorship Opportunities
 
-Occasionally a much larger sponsorship callout will be made when the team is faced with significant roadmap challenges(https://github.com/orgs/geonetwork/projects/2/views/1) that are beyond the reach of a single developer or organization. 
+Occasionally a much larger sponsorship callout will be made when the team is faced with significant [roadmap challenges](https://github.com/orgs/geonetwork/projects/2/views/1) that are beyond the reach of a single developer or organization. 
 
 The team has identified the following goals for 2024 [roadmap planning](https://github.com/orgs/geonetwork/projects/2/views/1).
 
