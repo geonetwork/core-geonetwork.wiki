@@ -2,9 +2,11 @@ The GeoNetwork project recognizes the importance of a sustainable financial stor
 
 ## Sponsorship Opportunities
 
-Occasionally a much larger sponsorship callout will be made when the team is faced with significant [roadmap challenges](https://github.com/orgs/geonetwork/projects/2/views/1) that are beyond the reach of a single developer or organization. 
+Occasionally a much larger sponsorship callout will be made when the team is faced with significant roadmap challenges that are beyond the reach of a single developer or organization. 
 
 The team has identified the following goals for 2024 [roadmap planning](https://github.com/orgs/geonetwork/projects/2/views/1).
+
+❗ Please take the roadmap planning above in the spirit in which it is shared. These identify activities that we believe are necessary to responsibly run GeoNetwork. There is always the risk that users see a topic discussed and assume it is funded already - that is not the case.
 
 ### Spring Framework 5.3 → Spring Framework 6
 
@@ -14,6 +16,12 @@ This is a roadmap planning item.
 
 **Why this is important:** The spring-framework is the glue which holds the GeoNetwork application together and provides a lot of the security integrations we use with other systems. It is important to remain on a supported version of the spring-framework so we can maintain compatibility with newer versions of Java and Tomcat, and have access to fixes for security vulnerabilities.
 
+Note their are already security vulnerabilities reported against this spring-framework that require this update to take place for resolution:
+* [CVE-2016-1000027 Unsafe deserialization in Spring RemoteInvocationSerializingExporter could lead to remote code execution.](https://github.com/advisories/GHSA-4wrc-f8pq-fpqp)
+
+* sponsors: no present sponsors
+* in-kind: no in-kind participants
+
 ### AngularJS → Angular 
    
 The user-interface framework used by GeoNetwork has reached end-of-life in 2021.
@@ -22,13 +30,19 @@ This is a technical debt item.
 
 **Why this is important:** This is an important activity our geonetwork community is presently running on an unsupported user interface framework and we cannot ensure that compatibility and security issues are resolved at all, let alone in a timely fashion.
 
+* sponsors: no present sponsors
+* in-kind: camptocamp has been working working on [geonetwork-ui](https://github.com/geonetwork/geonetwork-ui) providing a set of components that can be used for this activity.
+
 ### DCAT
    
 Support for DCAT was identified in 2023 user meeting as a roadmap priority for the project.
 
 This is a roadmap planning item.
 
-**Why this is important:** There is considerable interest an opportunity in the DCAT format which open ups future opportunities for the project and our user community
+**Why this is important:** There is considerable interest an opportunity in the DCAT format which open ups future opportunities for the project and our user community.
+
+* sponsors: no present sponsors
+* in-kind: no in-kind participants
 
 ### Saxon → Saxon HE
    
@@ -37,6 +51,13 @@ GeoNetwork has continued to use an old version of Saxon XSLT with custom patches
 This is a longstanding technical debt item, which now must be addressed for the roadmap spring-framework-6 item.
 
 **Why this is important:** The Saxon XSLT engine is used for almost everything GeoNetwork does, from processing records into different output formats, staging information for display by the user interface, or expanding records into all the information required to run the record editor. Updating this important component must be done with care and will require funding, developers and testing to be successful.
+
+sponsors: no present sponsors
+
+in-kind:
+
+* Francois identified Saxon HE as fit for purpose (ability to run "java functions") as part if the Bolsena Code Sprint 2023
+* No current in-kind activities towards this goal
 
 ## How to sponsor
 
