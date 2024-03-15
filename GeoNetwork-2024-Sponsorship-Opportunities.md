@@ -6,8 +6,6 @@ Occasionally a much larger sponsorship callout will be made when the team is fac
 
 The team has identified the following goals for 2024 [roadmap planning](https://github.com/orgs/geonetwork/projects/2/views/1).
 
-❗ Please take the roadmap planning above in the spirit in which it is shared. These identify activities that we believe are necessary to responsibly run GeoNetwork. There is always the risk that users see a topic discussed and assume it is funded already - that is not the case.
-
 ### Spring Framework 5.3 → Spring Framework 6
 
 Migration to sping-framework 6 is required by December 2024 to ensure we remain on a supported platform and have access to the latest security fixes.
