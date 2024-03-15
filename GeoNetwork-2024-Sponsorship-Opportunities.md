@@ -19,8 +19,9 @@ This is a roadmap planning item.
 Note their are already security vulnerabilities reported against this spring-framework that require this update to take place for resolution:
 * [CVE-2016-1000027 Unsafe deserialization in Spring RemoteInvocationSerializingExporter could lead to remote code execution.](https://github.com/advisories/GHSA-4wrc-f8pq-fpqp)
 
-* sponsors: no present sponsors
-* in-kind: no in-kind participants
+**sponsors:** no present sponsors
+
+**in-kind:** no in-kind participants
 
 ### AngularJS → Angular 
    
@@ -30,8 +31,12 @@ This is a technical debt item.
 
 **Why this is important:** This is an important activity our geonetwork community is presently running on an unsupported user interface framework and we cannot ensure that compatibility and security issues are resolved at all, let alone in a timely fashion.
 
-* sponsors: no present sponsors
-* in-kind: camptocamp has been working working on [geonetwork-ui](https://github.com/geonetwork/geonetwork-ui) providing a set of components that can be used for this activity.
+**sponsors:** no present sponsors
+
+**in-kind:**
+
+* camptocamp has been working working on [geonetwork-ui](https://github.com/geonetwork/geonetwork-ui) providing a set of components that can be used for this activity.
+* No in-kind activities at present time
 
 ### DCAT
    
@@ -41,8 +46,9 @@ This is a roadmap planning item.
 
 **Why this is important:** There is considerable interest an opportunity in the DCAT format which open ups future opportunities for the project and our user community.
 
-* sponsors: no present sponsors
-* in-kind: no in-kind participants
+**sponsors:** no present sponsors
+
+**in-kind:** no in-kind participants
 
 ### Saxon → Saxon HE
    
@@ -52,12 +58,12 @@ This is a longstanding technical debt item, which now must be addressed for the 
 
 **Why this is important:** The Saxon XSLT engine is used for almost everything GeoNetwork does, from processing records into different output formats, staging information for display by the user interface, or expanding records into all the information required to run the record editor. Updating this important component must be done with care and will require funding, developers and testing to be successful.
 
-sponsors: no present sponsors
+**sponsors:** no present sponsors
 
-in-kind:
+**in-kind:**
 
 * Francois identified Saxon HE as fit for purpose (ability to run "java functions") as part if the Bolsena Code Sprint 2023
-* No current in-kind activities towards this goal
+* No in-kind activities at present time
 
 ## How to sponsor
 
