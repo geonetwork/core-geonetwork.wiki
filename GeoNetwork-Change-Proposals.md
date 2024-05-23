@@ -8,7 +8,8 @@ Proposals require [[Project Steering Committee]] approval before they can be acc
 
 Prior to the use of the [GeoNetwork roadmap](https://github.com/orgs/geonetwork/projects/2/views/1) project board the wiki was used to mange proposals.
 
-* [Future releases](#future-releases)
+* [4.2.1 or 4.4.0 release](#future-releases)
+* [4.0.7 or 4.2.0 release](#a4.0.7_or_4.2.0release)
 * [4.0.0.alpha-1 Stable release](#a4.0.0.alpha-1release)
 * [3.10.0 Stable release](#a3.10.0release)
 * [3.4.0 Stable release](#a3.4.0release)
@@ -29,7 +30,7 @@ Prior to the use of the [GeoNetwork roadmap](https://github.com/orgs/geonetwork/
 
 <a name="future-releases"/>
 
-## Future releases
+## 4.2.1 or 4.4.0 release
 
 <table>
 	<tr>
