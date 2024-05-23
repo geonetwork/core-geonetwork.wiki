@@ -1,15 +1,12 @@
-To create a proposal:
-
-1. copy the markdown in the proposal template page: [[proposal-template]] 
-2. Add a link to this page
-3. Paste the Markdown copied in step one in your new page (You can create it by clicking on the link you created on this page in the table column Proposal)
-4. Fill out proposal.
-
 ## Proposals for new functionality
 
-Proposals are developed on the [WIKI](../) so others can get a better understanding of what a developer wants to add to GeoNetwork opensource before it is accepted in the core. When writing a proposal, you should use the [[proposal-template]] as starting point. Add your proposal to the list below. When proposal is ready for vote, an [issue](../issues) should be opened and a [pull request](../pulls) attached when available. 
+Proposals offer public review of changes GeoNetwork opensource policy or core codebase. Proposals are developed on the [GeoNetwork roadmap](https://github.com/orgs/geonetwork/projects/2/views/1) project board as a draft item. When approved by the PSC the item is turned into an issue (and a pull request attached when available).
 
 Proposals require [[Project Steering Committee]] approval before they can be accepted. 
+
+### Historical Change Proposals
+
+Prior to the use of the [GeoNetwork roadmap](https://github.com/orgs/geonetwork/projects/2/views/1) project board the wiki was used to mange proposals.
 
 * [Future releases](#future-releases)
 * [4.0.0.alpha-1 Stable release](#a4.0.0.alpha-1release)
