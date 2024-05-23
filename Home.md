@@ -14,7 +14,9 @@ Recent meeting notes can be found here:
 
 ## Proposals
 
-Proposals are developed on this WIKI so others can get a better understanding of what a developer wants to add to GeoNetwork opensource before it is accepted in the core. Have a look at the list of [[GeoNetwork Change Proposals]]
+Proposals offer public review of changes GeoNetwork opensource policy or core codebase. Proposals are developed on the [GeoNetwork roadmap](https://github.com/orgs/geonetwork/projects/2/views/1) project board as a draft item. When approved by the PSC the item is turned into an issue (and a pull request attached when available).
+
+Previous [[GeoNetwork Change Proposals]] are recorded on the wiki.
 
 ## Financial Support
 
