@@ -46,6 +46,7 @@ The GeoNetwork project teams asks for your financial support:
 
 ## Coming events 
 
+* [[GeoNetwork 5 evolution roadmap codesprint July 2024]]
 
 ## Past events 
 
