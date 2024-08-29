@@ -12,7 +12,7 @@
 
 # Sponsors
 
-* [Geocat](https://www.geocat.net/)
+* [GeoCat](https://www.geocat.net/)
 * titellus
 
 # Agenda
