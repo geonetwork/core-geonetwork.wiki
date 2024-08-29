@@ -46,10 +46,11 @@ The GeoNetwork project teams asks for your financial support:
 
 ## Coming events 
 
-* [[GeoNetwork 5 evolution roadmap codesprint July 2024]]
+* [[GeoNetwork Code Sprint September 2024]]
 
 ## Past events 
 
+* [[GeoNetwork 5 evolution roadmap codesprint July 2024]]
 * [[ElasticSearch migration codesprint January 2024]]
 * [[GeoNetwork on Spring 6 codesprint June 2023]]
 * [OGC API Records sprint 2022](https://github.com/opengeospatial/developer-events/blob/master/2022/Metadata-Code-Sprint/engineering-report/sections/results/geonetwork.adoc)
