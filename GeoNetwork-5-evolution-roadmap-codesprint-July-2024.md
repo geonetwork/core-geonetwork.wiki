@@ -8,7 +8,6 @@
 * Francois
 * Juan
 * Jody
-* Jeroen
 
 # Sponsors
 
