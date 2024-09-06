@@ -4,7 +4,7 @@
 
 # Participants
 
-* Francois Prunayre
+* Francois Prunayre (in Bennekom)
 *
 
 # Sponsors
