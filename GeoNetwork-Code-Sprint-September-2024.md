@@ -21,6 +21,7 @@
   * Next releases
 * GeoNetwork 5 
   * Proposal https://github.com/geonetwork/core-geonetwork/wiki/GeoNetwork-5-evolution-roadmap-codesprint-July-2024
+  * Future of https://github.com/geonetwork/geonetwork-microservices/ (and in particular OGC API Records)
   * Design
   * Security layer
 * Ongoing work
