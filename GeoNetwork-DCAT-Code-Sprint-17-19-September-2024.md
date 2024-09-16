@@ -20,6 +20,7 @@
 # Agenda
 
 * DCAT-AP generic plugin in metadata101
+* https://github.com/orgs/metadata101/projects/2/views/1
 
 
 # Proposal
