@@ -5,7 +5,7 @@
 # Participants
 
 * Francois Prunayre (in Bennekom)
-*
+* Olivia Guyot (remote)
 
 # Sponsors
 
@@ -28,6 +28,7 @@
   * GeoNetwork data ingestion and analysis for facilitating metadata authoring
   * GeoNetwork web components
   * DCAT-AP plugin status https://github.com/geonetwork/core-geonetwork/wiki/GeoNetwork-DCAT-Code-Sprint-17-19-September-2024
+  * New metadata editor
 * ...
 
 
