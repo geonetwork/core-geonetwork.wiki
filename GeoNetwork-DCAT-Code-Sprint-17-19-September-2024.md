@@ -8,7 +8,7 @@
 * Mathieu Chaussier
 * Joachim Nielandt
 * Francois Prunayre
-*
+* Olivia Guyot
 *
 
 # Sponsors
@@ -42,6 +42,7 @@
 - Remove current templates and create new dcat-ap generic templates
 - Thesauri
 - Installation process of the plugin
+- Evaluate compatibility with GeoNetwork-UI
 
 
 
