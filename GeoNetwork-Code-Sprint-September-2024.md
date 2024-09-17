@@ -14,7 +14,7 @@
 * [GeoCat](https://www.geocat.net/)
 * titellus
 
-# Agenda
+# Agenda / Ideas
 
 * GeoNetwork 4
   * PR review
@@ -24,11 +24,14 @@
   * Future of https://github.com/geonetwork/geonetwork-microservices/ (and in particular OGC API Records)
   * Design
   * Security layer
+  * idea: Query API (to avoid hard relationship with Elasticsearch)
 * Ongoing work
   * GeoNetwork data ingestion and analysis for facilitating metadata authoring
   * GeoNetwork web components
   * DCAT-AP plugin status https://github.com/geonetwork/core-geonetwork/wiki/GeoNetwork-DCAT-Code-Sprint-17-19-September-2024
   * New metadata editor
+  * OGCAPI Records microservice
+  * CITE Certification
 * ...
 
 
