@@ -1,6 +1,6 @@
 # When & Where?
 * 23 to 27 September
-* The sprint will be on site at the GeoCat office in Bennekom
+* The sprint will be on site at the GeoCat office in Bennekom,
 Veenderweg 13, 6721 WD Bennekom, The Netherlands
 
 # Participants
