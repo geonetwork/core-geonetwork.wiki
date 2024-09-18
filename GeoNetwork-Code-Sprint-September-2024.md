@@ -7,6 +7,7 @@ Veenderweg 13, 6721 WD Bennekom, The Netherlands
 
 * Francois Prunayre (in Bennekom)
 * Olivia Guyot (remote)
+* Géry Nicolay - Spacebel (in Bennekom)
 
 # Sponsors
 
