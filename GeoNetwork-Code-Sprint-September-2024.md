@@ -25,7 +25,8 @@ Veenderweg 13, 6721 WD Bennekom, The Netherlands
   * Proposal https://github.com/geonetwork/core-geonetwork/wiki/GeoNetwork-5-evolution-roadmap-codesprint-July-2024
   * Future of https://github.com/geonetwork/geonetwork-microservices/ (and in particular OGC API Records)
   * Design
-  * Security layer
+  * Security layer - How to forward authentication to GeoNetwork 4?
+  * Tasks and batch operations
   * idea: Query API (to avoid hard relationship with Elasticsearch)
 * Ongoing work
   * GeoNetwork data ingestion and analysis for facilitating metadata authoring
