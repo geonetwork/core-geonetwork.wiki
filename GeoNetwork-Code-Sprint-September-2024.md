@@ -27,6 +27,7 @@ Veenderweg 13, 6721 WD Bennekom, The Netherlands
   * Design
   * Security layer - How to forward authentication to GeoNetwork 4?
   * Tasks and batch operations
+  * Scaling
   * idea: Query API (to avoid hard relationship with Elasticsearch)
 * Ongoing work
   * GeoNetwork data ingestion and analysis for facilitating metadata authoring
