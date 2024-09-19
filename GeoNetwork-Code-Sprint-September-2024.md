@@ -27,7 +27,7 @@ Veenderweg 13, 6721 WD Bennekom, The Netherlands
   * Design
   * Security layer - How to forward authentication to GeoNetwork 4?
   * Tasks and batch operations
-  * Scaling
+  * Scaling - https://github.com/geonetwork/docker-geonetwork/tree/main/4.4.5#clustering-experimental - How to overcome GeoNetwork 4 limitations?
   * idea: Query API (to avoid hard relationship with Elasticsearch)
 * Ongoing work
   * GeoNetwork data ingestion and analysis for facilitating metadata authoring
