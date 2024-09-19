@@ -22,7 +22,9 @@ Veenderweg 13, 6721 WD Bennekom, The Netherlands
   * PR review
   * Next releases
 * GeoNetwork 5 
-  * Proposal https://github.com/geonetwork/core-geonetwork/wiki/GeoNetwork-5-evolution-roadmap-codesprint-July-2024
+  * Proposal 
+   * https://github.com/geonetwork/core-geonetwork/wiki/GeoNetwork-5-evolution-roadmap-codesprint-July-2024
+   * Dedicated project roadmap
   * Future of https://github.com/geonetwork/geonetwork-microservices/ (and in particular OGC API Records)
   * Design
   * Security layer - How to forward authentication to GeoNetwork 4?
