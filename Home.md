@@ -46,11 +46,12 @@ The GeoNetwork project teams asks for your financial support:
 
 ## Coming events 
 
+* [[GeoNetwork DCAT Code Sprint 21-23 October 2024]]
 * [[GeoNetwork Code Sprint September 2024]]
-* [[GeoNetwork DCAT Code Sprint 17-19 September 2024]]
 
 ## Past events 
 
+* [[GeoNetwork DCAT Code Sprint 17-19 September 2024]]
 * [[GeoNetwork 5 evolution roadmap codesprint July 2024]]
 * [[ElasticSearch migration codesprint January 2024]]
 * [[GeoNetwork on Spring 6 codesprint June 2023]]
