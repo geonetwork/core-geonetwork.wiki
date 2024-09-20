@@ -18,38 +18,48 @@ Veenderweg 13, 6721 WD Bennekom, The Netherlands
 
 # Agenda / Ideas
 
-* GeoNetwork 4
-  * PR review
-  * Next releases
-* GeoNetwork 5 
-  * Proposal 
-    * https://github.com/geonetwork/core-geonetwork/wiki/GeoNetwork-5-evolution-roadmap-codesprint-July-2024
-    * Dedicated project roadmap
-  * Future of https://github.com/geonetwork/geonetwork-microservices/ (and in particular OGC API Records)
-  * Design
-  * Security layer - How to forward authentication to GeoNetwork 4?
-  * Tasks and batch operations
-  * Scaling - https://github.com/geonetwork/docker-geonetwork/tree/main/4.4.5#clustering-experimental - How to overcome GeoNetwork 4 limitations?
-  * idea: Query API (to avoid hard relationship with Elasticsearch)
-* Ongoing work
-  * GeoNetwork data ingestion and analysis for facilitating metadata authoring
+
+### Community activity
+
+* Summary of last week DCAT-AP generic plugin https://github.com/geonetwork/core-geonetwork/wiki/GeoNetwork-DCAT-Code-Sprint-17-19-September-2024
+* Move to discourse status https://discourse.osgeo.org/
+
+
+### GeoNetwork 4
+
+* PR review https://github.com/geonetwork/core-geonetwork/pulls
+  * Elasticsearch version and branches https://github.com/geonetwork/core-geonetwork/pull/8337
+* Next releases https://github.com/geonetwork/core-geonetwork/milestones
+* Call for vote:
+  * DCAT export https://github.com/geonetwork/core-geonetwork/pull/7600
+
+
+### GeoNetwork 5 evolution roadmap
+
+* Proposal 
+  * https://github.com/geonetwork/core-geonetwork/wiki/GeoNetwork-5-evolution-roadmap-codesprint-July-2024
+  * Dedicated project roadmap 
+  * Status of what has been experimented
+  * Repository
+
+* Design
+* Security layer - How to forward authentication to GeoNetwork 4?
+* Tasks and batch operations - EEA Use case: data ingestion and analysis for facilitating metadata authoring (Jose and Francois)
+* Scaling 
+  * https://github.com/geonetwork/docker-geonetwork/tree/main/4.4.5#clustering-experimental
+  * How to overcome GeoNetwork 4 limitations?
+* Frontend
   * GeoNetwork web components
-  * DCAT-AP plugin status https://github.com/geonetwork/core-geonetwork/wiki/GeoNetwork-DCAT-Code-Sprint-17-19-September-2024
-  * New metadata editor
-  * OGCAPI Records microservice
-  * CITE Certification
+* Future of https://github.com/geonetwork/geonetwork-microservices/ (and in particular OGC API Records)
+* idea: Query API (to avoid hard relationship with Elasticsearch)
+
+### Ongoing work
+
+* New metadata editor
+* OGCAPI Records microservice
+* CITE Certification
 * ...
 
 
-# Proposal
 
-* DCAT export https://github.com/geonetwork/core-geonetwork/pull/7600
-
-
-
-# What's next?
-
-*
-
-# Related work
 
