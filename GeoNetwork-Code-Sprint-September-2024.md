@@ -8,6 +8,10 @@ Veenderweg 13, 6721 WD Bennekom, The Netherlands
 * Francois Prunayre (in Bennekom)
 * Olivia Guyot (remote)
 * Géry Nicolay - Spacebel (in Bennekom)
+* Jose Garcia (in Bennekom)
+* Juan Luis Rodriguez Ponce (in Bennekom)
+* Rosa Briones (in Bennekom)
+
 
 # Sponsors
 
@@ -19,7 +23,7 @@ Veenderweg 13, 6721 WD Bennekom, The Netherlands
 # Agenda / Ideas
 
 
-### Community activity
+### Community activities
 
 * Summary of last week DCAT-AP generic plugin https://github.com/geonetwork/core-geonetwork/wiki/GeoNetwork-DCAT-Code-Sprint-17-19-September-2024
 * Move to discourse status https://discourse.osgeo.org/
