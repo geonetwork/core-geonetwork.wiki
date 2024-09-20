@@ -53,7 +53,8 @@ Veenderweg 13, 6721 WD Bennekom, The Netherlands
   * https://github.com/geonetwork/docker-geonetwork/tree/main/4.4.5#clustering-experimental
   * How to overcome GeoNetwork 4 limitations?
 * Frontend
-  * GeoNetwork web components
+  * Design
+  * GeoNetwork web components (Gery and Francois)
 * Future of https://github.com/geonetwork/geonetwork-microservices/ (and in particular OGC API Records)
 * idea: Query API (to avoid hard relationship with Elasticsearch)
 
