@@ -59,7 +59,7 @@ Veenderweg 13, 6721 WD Bennekom, The Netherlands
 ### GN 5 technical meeting
 
 * Participants: Jose, David, Jody, Juan, Francois, Florent, Olivia, ?
-* When: ?
+* When: Wednesday 17h
 * Agenda: OGC API, Security, Spring batch & processes, Scaling ...
 
 ### Angular technical introduction
