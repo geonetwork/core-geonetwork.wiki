@@ -40,8 +40,8 @@ Veenderweg 13, 6721 WD Bennekom, The Netherlands
 
 ### Front end design meeting
 * Participants: Robert Jan, Michel, Sander, Jose, Géry, Rosa, Francois, ...
-* When: Tuesday
-
+* When: Tuesday 10h-12h
+* Agenda: New design presentation
 
 ### GN 5 technical meeting
 * Participants: Jose, David, Jody, Juan, Francois, Florent, Olivia, ...
@@ -50,15 +50,18 @@ Veenderweg 13, 6721 WD Bennekom, The Netherlands
 
 ### Angular technical introduction
 * Participants: 
-* When: today or tuesday?
+* When: today or Tuesday?
 * Agenda: Components, PrimeNG, Webcomponents, ...
 * 1hour
 
 
 ### PR review meeting
 * Participants: Jose, Francois, Michel
-* When: ?
-* Agenda: PR review https://github.com/geonetwork/core-geonetwork/pulls (Jose and Francois)
+* When: Monday 14h
+* Agenda: 
+  * PR review https://github.com/geonetwork/core-geonetwork/pulls (Jose and Francois - Next week)
+  * Important pull requests
+    *
 
 ### PSC meeting
 * When: Thursday 16h
