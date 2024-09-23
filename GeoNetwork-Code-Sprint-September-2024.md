@@ -41,6 +41,11 @@ Veenderweg 13, 6721 WD Bennekom, The Netherlands
 
 ## Next meetings
 
+### Daily standup
+
+* When: 24-27 September (9:00-9:15 CEST)
+* Meeting link: https://meet.google.com/pud-qcfx-qoe
+
 ### Front end design meeting
 
 * Participants: Robert Jan, Michel, Sander, Jose, Géry, Rosa, Francois, ?
