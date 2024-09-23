@@ -74,7 +74,10 @@ Veenderweg 13, 6721 WD Bennekom, The Netherlands
   * Elasticsearch version and branches https://github.com/geonetwork/core-geonetwork/pull/8337 (Francois)
 * Call for vote:
   * DCAT export https://github.com/geonetwork/core-geonetwork/pull/7600
-
+  * OpenDataSoft harvesting improvements https://github.com/geonetwork/core-geonetwork/pull/8362
+  * Database harvester https://github.com/geonetwork/core-geonetwork/pull/8247
+  * Multiple DOI server support https://github.com/geonetwork/core-geonetwork/pull/8098
+  * Audit user changes https://github.com/geonetwork/core-geonetwork/pull/8137
 
 ## Actions
 
