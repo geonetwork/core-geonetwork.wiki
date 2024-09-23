@@ -66,8 +66,7 @@ Veenderweg 13, 6721 WD Bennekom, The Netherlands
 * When: Monday 14h
 * Agenda: 
   * PR review https://github.com/geonetwork/core-geonetwork/pulls (Jose and Francois - Next week)
-  * Important pull requests
-    * User audits
+  * Important pull requests for PSC vote
 
 ### PSC meeting
 
