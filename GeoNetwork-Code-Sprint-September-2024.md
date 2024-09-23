@@ -26,7 +26,7 @@ Veenderweg 13, 6721 WD Bennekom, The Netherlands
 ## Monday meeting at 17h
 * Participants: All
 * When: Monday, 17h
-* Google meet 
+* Google meet: https://meet.google.com/yxu-okse-gmi
 
 ### Community activities
 
