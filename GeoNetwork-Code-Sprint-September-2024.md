@@ -23,19 +23,54 @@ Veenderweg 13, 6721 WD Bennekom, The Netherlands
 # Agenda / Ideas
 
 
+## Monday meeting at 17h
+* Participants: All
+* When: Monday, 17h
+* Google meet 
+
 ### Community activities
 
-* Summary of last week DCAT-AP generic plugin https://github.com/geonetwork/core-geonetwork/wiki/GeoNetwork-DCAT-Code-Sprint-17-19-September-2024
-* Move to discourse status https://discourse.osgeo.org/
+* Summary of last week DCAT-AP generic plugin https://github.com/geonetwork/core-geonetwork/wiki/GeoNetwork-DCAT-Code-Sprint-17-19-September-2024 (Francois - 2min)
+* Move to discourse status https://discourse.osgeo.org/ (Jody - 2min)
+* GeoNetwork 4
+  * PR review https://github.com/geonetwork/core-geonetwork/pulls (Jose and Francois)
+  * Elasticsearch version and branches https://github.com/geonetwork/core-geonetwork/pull/8337 (Francois)
+* Next releases https://github.com/geonetwork/core-geonetwork/milestones (All)
+* GeoNetwork 5 project dashboard proposal (Jody and Francois - 5min)
+* Code sprint next meetings
+
+## Next meetings
+
+### Front end design meeting
+* Participants: Robert Jan, Michel, Sander, Jose, Géry, Rosa, Francois, ...
+* When: Tuesday
 
 
-### GeoNetwork 4
+### GN 5 technical meeting
+* Participants: Jose, David, Jody, Juan, Francois, Florent, Olivia, ...
+* When: ?
+* Agenda: OGC API, Security, Spring batch & processes, ...
 
-* PR review https://github.com/geonetwork/core-geonetwork/pulls
-  * Elasticsearch version and branches https://github.com/geonetwork/core-geonetwork/pull/8337
-* Next releases https://github.com/geonetwork/core-geonetwork/milestones
+### Angular technical introduction
+* Participants: 
+* When: today or tuesday?
+* Agenda: Components, PrimeNG, Webcomponents, ...
+* 1hour
+
+
+### PR review meeting
+* Participants: Jose, Francois, Michel
+* When: ?
+* Agenda: PR review https://github.com/geonetwork/core-geonetwork/pulls (Jose and Francois)
+
+### PSC meeting
+* When: Thursday 16h
 * Call for vote:
   * DCAT export https://github.com/geonetwork/core-geonetwork/pull/7600
+
+
+## Actions
+
 
 
 ### GeoNetwork 5 evolution roadmap
@@ -64,7 +99,3 @@ Veenderweg 13, 6721 WD Bennekom, The Netherlands
 * OGCAPI Records microservice
 * CITE Certification
 * ...
-
-
-
-
