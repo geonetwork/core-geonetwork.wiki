@@ -28,44 +28,49 @@ Veenderweg 13, 6721 WD Bennekom, The Netherlands
 * When: Monday, 17h
 * Google meet: https://meet.google.com/yxu-okse-gmi
 
-### Community activities
+### Agenda
 
-* Summary of last week DCAT-AP generic plugin https://github.com/geonetwork/core-geonetwork/wiki/GeoNetwork-DCAT-Code-Sprint-17-19-September-2024 (Francois - 2min)
-* Move to discourse status https://discourse.osgeo.org/ (Jody - 2min)
-* Next releases https://github.com/geonetwork/core-geonetwork/milestones (All)
-* GeoNetwork 5 project dashboard proposal (Jody and Francois - 5min)
-* Code sprint next meetings
+* Community activities
+  * Summary of last week DCAT-AP generic plugin https://github.com/geonetwork/core-geonetwork/wiki/GeoNetwork-DCAT-Code-Sprint-17-19-September-2024 (Francois - 2min)
+  * Move to discourse status https://discourse.osgeo.org/ (Jody - 2min)
+* Next releases https://github.com/geonetwork/core-geonetwork/milestones (Jose and Francois - 2min)
+* GeoNetwork 5 project ideas & dashboard proposal (Jody and Francois - 15min)
+* Code sprint next meetings 
 
 ## Next meetings
 
 ### Front end design meeting
-* Participants: Robert Jan, Michel, Sander, Jose, Géry, Rosa, Francois, ...
+
+* Participants: Robert Jan, Michel, Sander, Jose, Géry, Rosa, Francois, ?
 * When: Tuesday 10h-12h
-* Agenda: New design presentation
+* Agenda: New design presentation, Accessibility
 
 ### GN 5 technical meeting
-* Participants: Jose, David, Jody, Juan, Francois, Florent, Olivia, ...
+
+* Participants: Jose, David, Jody, Juan, Francois, Florent, Olivia, ?
 * When: ?
-* Agenda: OGC API, Security, Spring batch & processes, ...
+* Agenda: OGC API, Security, Spring batch & processes, Scaling ...
 
 ### Angular technical introduction
-* Participants: 
+
+* Participants: ?
 * When: today or Tuesday?
 * Agenda: Components, PrimeNG, Webcomponents, ...
 * 1hour
 
-
 ### PR review meeting
+
 * Participants: Jose, Francois, Michel
 * When: Monday 14h
 * Agenda: 
   * PR review https://github.com/geonetwork/core-geonetwork/pulls (Jose and Francois - Next week)
   * Important pull requests
-    *
+    * User audits
 
 ### PSC meeting
+
 * When: Thursday 16h
-* Disucssion:
+* Discussion:
   * Elasticsearch version and branches https://github.com/geonetwork/core-geonetwork/pull/8337 (Francois)
 * Call for vote:
   * DCAT export https://github.com/geonetwork/core-geonetwork/pull/7600
