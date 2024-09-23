@@ -2,6 +2,9 @@
 * 23 to 27 September
 * The sprint will be on site at the GeoCat office in Bennekom,
 Veenderweg 13, 6721 WD Bennekom, The Netherlands
+* Discussions https://app.gitter.im/#/room/#Geonetwork-codesprint-sep-2024:gitter.im
+* Meeting room https://meet.google.com/yxu-okse-gmi
+
 
 # Participants
 
