@@ -23,9 +23,9 @@ Veenderweg 13, 6721 WD Bennekom, The Netherlands
 # Agenda / Ideas
 
 
-## Monday meeting at 17h
+## Monday meeting at 17h CEST
 * Participants: All
-* When: Monday, 17h
+* When: Monday, 17h CEST
 * Google meet: https://meet.google.com/yxu-okse-gmi
 
 ### Agenda
@@ -49,7 +49,7 @@ Veenderweg 13, 6721 WD Bennekom, The Netherlands
 ### Front end design meeting
 
 * Participants: Robert Jan, Michel, Sander, Jose, Géry, Rosa, Francois, ?
-* When: Tuesday 10h-12h
+* When: Tuesday 10h-12h CEST
 * Agenda: New design presentation, Accessibility
 
 ### GN 5 technical meeting
@@ -68,14 +68,14 @@ Veenderweg 13, 6721 WD Bennekom, The Netherlands
 ### PR review meeting
 
 * Participants: Jose, Francois, Michel
-* When: Monday 14h
+* When: Monday 14h CEST
 * Agenda: 
   * PR review https://github.com/geonetwork/core-geonetwork/pulls (Jose and Francois - Next week)
   * Important pull requests for PSC vote
 
 ### PSC meeting
 
-* When: Thursday 16h
+* When: Thursday 16h CEST
 * Discussion:
   * Elasticsearch version and branches https://github.com/geonetwork/core-geonetwork/pull/8337 (Francois)
 * Call for vote:
