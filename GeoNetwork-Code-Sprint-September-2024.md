@@ -89,6 +89,18 @@ Veenderweg 13, 6721 WD Bennekom, The Netherlands
   * Multiple DOI server support https://github.com/geonetwork/core-geonetwork/pull/8098
   * Audit user changes https://github.com/geonetwork/core-geonetwork/pull/8137
 
+
+### OGCAPI
+
+* When:  ???  Difficult to find a time - perhaps friday at 17:00 EU, otherwise an early morning 8:00 EU (midnight canada)?
+* David would like to talk about some work in OGCAPI-Records (microservice project). 
+   * Adding some more OGCAPI defined objects to JSON (i.e. `catalog.yaml`)
+   * cf https://github.com/geonetwork/geonetwork-microservices/pull/115
+   * Also, a trivial Angular front end backed by the JSON
+   * David hopes to have a demo ready tuesday (canada) evening (ie wed morning EU)
+   * David will post details on the gitter and hope to have a meeting 
+
+
 ## Actions
 
 
