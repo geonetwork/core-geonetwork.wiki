@@ -32,9 +32,6 @@ Veenderweg 13, 6721 WD Bennekom, The Netherlands
 
 * Summary of last week DCAT-AP generic plugin https://github.com/geonetwork/core-geonetwork/wiki/GeoNetwork-DCAT-Code-Sprint-17-19-September-2024 (Francois - 2min)
 * Move to discourse status https://discourse.osgeo.org/ (Jody - 2min)
-* GeoNetwork 4
-  * PR review https://github.com/geonetwork/core-geonetwork/pulls (Jose and Francois)
-  * Elasticsearch version and branches https://github.com/geonetwork/core-geonetwork/pull/8337 (Francois)
 * Next releases https://github.com/geonetwork/core-geonetwork/milestones (All)
 * GeoNetwork 5 project dashboard proposal (Jody and Francois - 5min)
 * Code sprint next meetings
@@ -65,6 +62,8 @@ Veenderweg 13, 6721 WD Bennekom, The Netherlands
 
 ### PSC meeting
 * When: Thursday 16h
+* Disucssion:
+  * Elasticsearch version and branches https://github.com/geonetwork/core-geonetwork/pull/8337 (Francois)
 * Call for vote:
   * DCAT export https://github.com/geonetwork/core-geonetwork/pull/7600
 
