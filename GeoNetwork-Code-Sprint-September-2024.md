@@ -48,12 +48,13 @@ Veenderweg 13, 6721 WD Bennekom, The Netherlands
 
 * When: 24-27 September (9:00-9:15 CEST)
 * Meeting link: https://meet.google.com/pud-qcfx-qoe
+* Minutes in the wiki
 
 ### Front end design meeting
 
 * Participants: Robert Jan, Michel, Sander, Jose, Géry, Rosa, Francois, ?
 * When: Tuesday 10h-12h CEST
-* Agenda: New design presentation, Accessibility
+* Agenda: Datahub, Usage project, New design presentation, Accessibility
 
 ### GN 5 technical meeting
 
