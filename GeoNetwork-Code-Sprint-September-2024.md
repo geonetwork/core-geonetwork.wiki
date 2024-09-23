@@ -34,7 +34,9 @@ Veenderweg 13, 6721 WD Bennekom, The Netherlands
   * Summary of last week DCAT-AP generic plugin https://github.com/geonetwork/core-geonetwork/wiki/GeoNetwork-DCAT-Code-Sprint-17-19-September-2024 (Francois - 2min)
   * Move to discourse status https://discourse.osgeo.org/ (Jody - 2min)
 * Next releases https://github.com/geonetwork/core-geonetwork/milestones (Jose and Francois - 2min)
-* GeoNetwork 5 project ideas & dashboard proposal (Jody and Francois - 15min)
+* GeoNetwork 5 (Jody and Francois - 15min)
+  * idea https://github.com/geonetwork/core-geonetwork/wiki/GeoNetwork-5-evolution-roadmap-codesprint-July-2024
+  * project dashboard proposal & repository
 * Code sprint next meetings 
 
 ## Next meetings
