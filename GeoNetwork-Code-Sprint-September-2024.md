@@ -61,8 +61,8 @@ Veenderweg 13, 6721 WD Bennekom, The Netherlands
 ### Angular technical introduction
 
 * Participants: ?
-* When: today or Tuesday?
-* Agenda: Components, PrimeNG, Webcomponents, ...
+* When: Tuesday?
+* Agenda: Components, PrimeNG, Webcomponents, ... 
 * 1hour
 
 ### PR review meeting
