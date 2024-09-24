@@ -61,7 +61,7 @@ Veenderweg 13, 6721 WD Bennekom, The Netherlands
 
 ### GeoNetwork helm charts session
 
-* Participants: Juan, Joachim, Emilien?, Jeroen, Francois
+* Participants: Juan, Joachim, Emilien?, Jeroen, Francois, Jorge
 * When: Wednesday 14h30
 * Agenda: 
   * Kubernetes deployment on Azure (Joachim)
