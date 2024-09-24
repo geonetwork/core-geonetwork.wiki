@@ -55,6 +55,7 @@ Veenderweg 13, 6721 WD Bennekom, The Netherlands
 
 * Participants: Robert Jan, Michel, Sander, Jose, Géry, Rosa, Francois, ?
 * When: Tuesday 10h-12h CEST
+* Meeting link: https://meet.google.com/pud-qcfx-qoe
 * Agenda: Datahub, Usage project, New design presentation, Accessibility
 
 ### GN 5 technical meeting
