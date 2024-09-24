@@ -58,11 +58,24 @@ Veenderweg 13, 6721 WD Bennekom, The Netherlands
 * Meeting link: https://meet.google.com/pud-qcfx-qoe
 * Agenda: Datahub, Usage project, New design presentation, Accessibility
 
+
+### GeoNetwork helm charts session
+
+* Participants: Juan, Joachim, Emilien?, Jeroen, Francois
+* When: Wednesday 14h30
+* Agenda: 
+  * Kubernetes deployment on Azure (Joachim)
+  * Kubernetes deployment at EEA with Rancher (Juan)
+  * ...
+
+
 ### GN 5 technical meeting
 
 * Participants: Jose, David, Jody, Juan, Francois, Florent, Olivia, ?
 * When: Wednesday 17h
 * Agenda: OGC API, Security, Spring batch & processes, Scaling ...
+
+
 
 ### Angular technical introduction
 
