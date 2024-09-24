@@ -107,7 +107,7 @@ Veenderweg 13, 6721 WD Bennekom, The Netherlands
 
 ### OGCAPI
 
-* When:  ???  Difficult to find a time - perhaps friday at 17:00 EU, otherwise an early morning 8:00 EU (midnight canada)?
+* When:  Thursday after PMC meeting - 17:00 EU
 * David would like to talk about some work in OGCAPI-Records (microservice project). 
    * Adding some more OGCAPI defined objects to JSON (i.e. `catalog.yaml`)
    * cf https://github.com/geonetwork/geonetwork-microservices/pull/115
