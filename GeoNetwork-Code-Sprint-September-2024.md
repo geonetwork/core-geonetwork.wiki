@@ -22,6 +22,7 @@ Veenderweg 13, 6721 WD Bennekom, The Netherlands
 * [Service Public de Wallonie - Metawal](https://metawal.wallonie.be/)
 * [GeoCat](https://www.geocat.net/)
 * titellus
+* [Camptocamp](https://camptocamp.com/)
 
 # Agenda / Ideas
 
