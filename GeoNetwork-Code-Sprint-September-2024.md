@@ -66,7 +66,7 @@ Veenderweg 13, 6721 WD Bennekom, The Netherlands
 * Agenda: 
   * Kubernetes deployment on Azure (Joachim)
   * Kubernetes deployment at EEA with Rancher (Juan)
-  * ...
+  * Kubernetes deployment at ISRIC/WUR with Harbour and ArgoCD (Jorge)
 
 
 ### GN 5 technical meeting
