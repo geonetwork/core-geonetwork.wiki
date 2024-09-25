@@ -3,7 +3,7 @@
 * The sprint will be on site at the GeoCat office in Bennekom,
 Veenderweg 13, 6721 WD Bennekom, The Netherlands
 * Discussions https://app.gitter.im/#/room/#Geonetwork-codesprint-sep-2024:gitter.im
-* Meeting room https://meet.google.com/yxu-okse-gmi
+* Meeting room https://meet.google.com/pud-qcfx-qoe
 
 
 # Participants
@@ -30,7 +30,7 @@ Veenderweg 13, 6721 WD Bennekom, The Netherlands
 ## Monday meeting at 17h CEST
 * Participants: All
 * When: Monday, 17h CEST
-* Google meet: https://meet.google.com/yxu-okse-gmi
+* Google meet: https://meet.google.com/pud-qcfx-qoe
 
 ### Agenda
 
@@ -63,6 +63,7 @@ Veenderweg 13, 6721 WD Bennekom, The Netherlands
 
 * Participants: Juan, Joachim, Emilien?, Jeroen, Francois, Jorge
 * When: Wednesday 14h30
+* Meeting link: https://meet.google.com/pud-qcfx-qoe
 * Agenda: 
   * Kubernetes deployment on Azure (Joachim)
   * Kubernetes deployment at EEA with Rancher (Juan)
@@ -73,6 +74,7 @@ Veenderweg 13, 6721 WD Bennekom, The Netherlands
 
 * Participants: Jose, David, Jody, Juan, Francois, Florent, Olivia, ?
 * When: Wednesday 17h
+* Meeting link: https://meet.google.com/pud-qcfx-qoe
 * Agenda: OGC API, Security, Spring batch & processes, Scaling ...
 
 
@@ -102,6 +104,7 @@ Veenderweg 13, 6721 WD Bennekom, The Netherlands
 ### OGCAPI
 
 * When:  Thursday after PMC meeting - 17:00 EU
+* Meeting link: https://meet.google.com/pud-qcfx-qoe
 * David would like to talk about some work in OGCAPI-Records (microservice project). 
    * Adding some more OGCAPI defined objects to JSON (i.e. `catalog.yaml`)
    * cf https://github.com/geonetwork/geonetwork-microservices/pull/115
