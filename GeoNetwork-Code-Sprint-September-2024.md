@@ -31,6 +31,7 @@ Veenderweg 13, 6721 WD Bennekom, The Netherlands
 * Participants: All
 * When: Monday, 17h CEST
 * Google meet: https://meet.google.com/pud-qcfx-qoe
+* Video: https://drive.google.com/file/d/121e5yFsmVsMh5HKtGJjicgKSvBScx8xf/view?usp=drive_link
 
 ### Agenda
 
@@ -76,7 +77,7 @@ Veenderweg 13, 6721 WD Bennekom, The Netherlands
 * When: Wednesday 17h
 * Meeting link: https://meet.google.com/pud-qcfx-qoe
 * Agenda: OGC API, Security, Spring batch & processes, Scaling ...
-
+* Video: https://drive.google.com/file/d/1VseGJ0WrvoELRqOTj7dhxy63g5Zx4_Uj/view?usp=sharing
 
 
 
