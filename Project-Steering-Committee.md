@@ -14,7 +14,6 @@ Members that are inactive can be replaced by the PSC. If the PSC becomes dysfunc
  * Simon Pigot [CSIRO](https://www.csiro.au)
  * Florent Gravin [CamptoCamp](https://camptocamp.com)
  * Jose Garcia [GeoCat](https://www.geocat.net)
- * Jo Cook [Astun Technology](https://www.astuntechnology.com)
  * Paul van Genuchten [ISRIC](https://www.isric.org)
 
 ## Former members of the PSC
