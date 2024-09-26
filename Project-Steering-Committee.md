@@ -41,9 +41,7 @@ Members that are inactive can be replaced by the PSC. If the PSC becomes dysfunc
  12. Addition and removal of members from the committee, as well as selection of a Chair should be handled as a proposal to the committee. The selection of a new Chair also requires approval of the OSGeo board. 
  13. The Chair adjudicates in cases of disputes about voting.
 
-## Updated Process
-
-## Detailed Process
+## Detailed Process: Update
 
  1. Proposals are written up and submitted on the project [roadmap](https://github.com/orgs/geonetwork/projects/2) board for discussion and voting, by any interested party, not just committee members.
 
