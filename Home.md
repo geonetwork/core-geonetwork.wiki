@@ -44,10 +44,13 @@ The GeoNetwork project teams asks for your financial support:
 * [[Add your own customized user interface]]
 * [[GN3 public implementations]]
 
+## Ongoing events
+
+* [[GeoNetwork Code Sprint September 2024]]
+
 ## Coming events 
 
 * [[GeoNetwork DCAT Code Sprint 21-23 October 2024]]
-* [[GeoNetwork Code Sprint September 2024]]
 
 ## Past events 
 
