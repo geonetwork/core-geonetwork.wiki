@@ -41,6 +41,67 @@ Members that are inactive can be replaced by the PSC. If the PSC becomes dysfunc
  12. Addition and removal of members from the committee, as well as selection of a Chair should be handled as a proposal to the committee. The selection of a new Chair also requires approval of the OSGeo board. 
  13. The Chair adjudicates in cases of disputes about voting.
 
+## Updated Process
+
+## Detailed Process
+
+ 1. Proposals are written up and submitted on the project [roadmap](https://github.com/orgs/geonetwork/projects/2) board for discussion and voting, by any interested party, not just committee members.
+
+ 2. The project board lists opportunity or challenge under consideration by project leadership. This is also used to share sponsorship opportunities for transparency with stakeholders and OSGeo.
+
+ 3. Proposals are shared for review when ready, and should include a heading to record votes:
+
+    ```markdown
+    ## Support 
+
+    PSC support:
+
+    * Emanuele Tajariol:
+    * Florent Gravin:
+    * Francois Prunayre:
+    * Jeroen Ticheler:
+    * Jose Garcia:
+    * Paul van Genuchten:
+    * Simon Pigot:
+
+    Community support:
+
+    * non-voting member feedback here
+
+    Core contributors:
+
+    * Acknowledgements of sponsor, service provider, or customer funding this activity
+    ``` 
+
+ 2. Proposed: Proposals need to be available for review for at least two business days before a final decision can be made. 
+     
+    * Respondents may vote "+1" to indicate support for the proposal and a willingness to support implementation. 
+    * Respondents may vote "-1" to veto a proposal, but must provide clear reasoning and alternate approaches to resolving the problem within the two days.
+    * A vote of -0 indicates mild disagreement, but has no effect.  A 0 indicates no opinion.  A +0 indicates mild support, but has no effect. 
+
+    Anyone may comment on proposals on the list, but only members of the Project Steering Committee's votes will be counted. 
+
+ 3. Accepted: A proposal will be accepted if it receives +2 (including the proposer) and no vetoes (-1).
+    
+ 5. Vetoed: If a proposal is vetoed, 
+    
+    * It can be revised to satisfy all parties and accepted.
+    * If it cannot be revised to satisfy all parties, then it can be resubmitted for an **override** vote in which a majority of all eligible voters indicating +1 is sufficient to pass it.
+
+      Note that this is a majority of all committee members, not just those who actively vote. 
+
+ 4. Done: Accepted proposals often turn into an issue or pull-request in GitHub, and can be marked done when complete.
+
+ 5. Withdrawn: Upon completion of discussion and voting the proposer should announce whether they are proceeding (proposal accepted) or are withdrawing their proposal.
+
+ 6. The role of the Chair:
+    
+    * The Chair gets a vote.
+    * The Chair is responsible for keeping track of who is a member of the Project Steering Committee. 
+    * The Chair adjudicates in cases of disputes about voting.
+
+ 7. Addition and removal of members from the committee, as well as selection of a Chair should be handled as a proposal to the committee. The selection of a new Chair also requires approval of the OSGeo board. 
+
 ## When is Vote Required?
 
  * Anything that could cause backward compatibility issues. 
