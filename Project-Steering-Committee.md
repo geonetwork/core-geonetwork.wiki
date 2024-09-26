@@ -1,6 +1,6 @@
 The GeoNetwork Project Steering Committee (PSC) makes decisions on GeoNetwork opensource project issues. The PSC consists of a maximum of seven experienced and active members of the community. 
 
-In brief the committee votes on proposals on the [geonetwork-dev](https://lists.sourceforge.net/mailman/listinfo/geonetwork-devel) mailinglist. Proposals are available for review for at least two days, and a single veto (-1) is sufficient to delay progress though ultimately a majority of members can pass a proposal.
+In brief the committee votes on proposals on the [roadmap](https://github.com/orgs/geonetwork/projects/2). Proposals are available for review for at least two days, and a single veto (-1) is sufficient to delay progress though ultimately a majority of members can pass a proposal.
 
  * [[GeoNetwork Change Proposals]]
  * [Committer Responsibility Guidelines](Committer-Guideline)
@@ -45,6 +45,8 @@ Members that are inactive can be replaced by the PSC. If the PSC becomes dysfunc
 
  1. Proposals are written up and submitted on the project [roadmap](https://github.com/orgs/geonetwork/projects/2) board for discussion and voting, by any interested party, not just committee members.
 
+    ![image](https://github.com/user-attachments/assets/6da90514-0acc-4b6a-bb76-7696813e1047)
+
  2. The project board lists opportunity or challenge under consideration by project leadership. This is also used to share sponsorship opportunities for transparency with stakeholders and OSGeo.
 
  3. Proposals are shared for review when ready, and should include a heading to record votes:
@@ -71,13 +73,13 @@ Members that are inactive can be replaced by the PSC. If the PSC becomes dysfunc
     * Acknowledgements of sponsor, service provider, or customer funding this activity
     ``` 
 
- 2. Proposed: Proposals need to be available for review for at least two business days before a final decision can be made. 
+ 2. Proposed: Anyone may comment on proposal, but only members of the Project Steering Committee's votes will be counted. 
      
     * Respondents may vote "+1" to indicate support for the proposal and a willingness to support implementation. 
     * Respondents may vote "-1" to veto a proposal, but must provide clear reasoning and alternate approaches to resolving the problem within the two days.
     * A vote of -0 indicates mild disagreement, but has no effect.  A 0 indicates no opinion.  A +0 indicates mild support, but has no effect. 
-
-    Anyone may comment on proposals on the list, but only members of the Project Steering Committee's votes will be counted. 
+    
+    Proposals need to be available for review for at least two business days before a final decision can be made. 
 
  3. Accepted: A proposal will be accepted if it receives +2 (including the proposer) and no vetoes (-1).
     
