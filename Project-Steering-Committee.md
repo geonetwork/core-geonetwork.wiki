@@ -56,7 +56,6 @@ Members that are inactive can be replaced by the PSC. If the PSC becomes dysfunc
 
     PSC support:
 
-    * Emanuele Tajariol:
     * Florent Gravin:
     * Francois Prunayre:
     * Jeroen Ticheler:
