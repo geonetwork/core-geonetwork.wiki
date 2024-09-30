@@ -65,23 +65,19 @@ Members that are inactive can be replaced by the PSC. If the PSC becomes dysfunc
     * A vote of -0 indicates mild disagreement, but has no effect.  A 0 indicates no opinion.  A +0 indicates mild support, but has no effect. 
     
     Proposals need to be available for review for at least two business days before a final decision can be made. 
-
- 3. `Accepted`: A proposal will be accepted if it receives +2 (including the proposer) and no vetoes (-1).
     
- 5. `Vetoed`: If a proposal is vetoed, 
+ 3. `Vetoed`: If a proposal is vetoed (with a `-1` vote): 
     
     * It can be revised to satisfy all parties and accepted.
     * If it cannot be revised to satisfy all parties, then it can be resubmitted for an **override** vote in which a majority of all eligible voters indicating +1 is sufficient to pass it.
 
       Note that this is a majority of all committee members, not just those who actively vote. 
 
- 4. Upon completion of discussion and voting the proposer should announce:
-    
-    * `Accepted`: Proposal is accepted, and they are proceeding
-    * `Withdrawn`: Or are withdrawing their proposal (for example of funding was not obtained)
+ 4. `Accepted`: A proposal will be accepted if it receives +2 (including the proposer) and no vetoes (-1).
+
+ 4. `Withdrawn`: An accepted proposal may be withdrawn (for example of funding was not obtained, or if the opportunity is no longer available).
 
  5. `Done`: Accepted proposals often turn into an issue or pull-request in GitHub, and can be marked done when complete.
-
 
  6. The role of the Chair:
     
