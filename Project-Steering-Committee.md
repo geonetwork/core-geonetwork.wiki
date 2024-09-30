@@ -102,5 +102,6 @@ Members that are inactive can be replaced by the PSC. If the PSC becomes dysfunc
 
  * The Chair is the ultimate adjudicator if things break down.
  * The absolute majority rule can be used to override an obstructionist veto, but it is intended that in normal circumstances vetoers need to be convinced to withdraw their veto. We are trying to reach consensus. 
+ * The Chair acts as [GeoNetwork project officer](https://www.osgeo.org/about/board/#project_officers) representation to Open Source Geospatial Foundation.
 
 See also the [Authors document](https://github.com/geonetwork/core-geonetwork/blob/main/docs/manual/docs/overview/authors.md#members-of-the-project-steering-committee) in the documentation
