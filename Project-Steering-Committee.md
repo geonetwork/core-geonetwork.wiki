@@ -29,9 +29,11 @@ Members that are inactive can be replaced by the PSC. If the PSC becomes dysfunc
 
  1. Proposals are written up and submitted on the project [roadmap](https://github.com/orgs/geonetwork/projects/2) board for discussion and voting, by any interested party, not just committee members.
 
-    ![image](https://github.com/user-attachments/assets/6da90514-0acc-4b6a-bb76-7696813e1047)
+    ![image](https://github.com/user-attachments/assets/05740fbb-e99d-4d7e-b57a-1e5961bd6db1)
 
- 2. The project board lists opportunity or challenge under consideration by project leadership. This is also used to share sponsorship opportunities for transparency with stakeholders and OSGeo.
+ 2. `Opportunity`: The project board lists opportunity or challenge under consideration by project leadership.
+    
+     This is also used to share sponsorship opportunities for transparency with stakeholders and OSGeo.
 
  3. Proposals are shared for review when ready, and should include a heading to record votes:
 
@@ -56,7 +58,7 @@ Members that are inactive can be replaced by the PSC. If the PSC becomes dysfunc
     * Acknowledgements of sponsor, service provider, or customer funding this activity
     ``` 
 
- 2. Proposed: Anyone may comment on proposal, but only members of the Project Steering Committee's votes will be counted. 
+ 2. `Open for voting`: Anyone may comment on proposal, but only members of the Project Steering Committee's votes will be counted. 
      
     * Respondents may vote "+1" to indicate support for the proposal and a willingness to support implementation. 
     * Respondents may vote "-1" to veto a proposal, but must provide clear reasoning and alternate approaches to resolving the problem within the two days.
@@ -64,18 +66,22 @@ Members that are inactive can be replaced by the PSC. If the PSC becomes dysfunc
     
     Proposals need to be available for review for at least two business days before a final decision can be made. 
 
- 3. Accepted: A proposal will be accepted if it receives +2 (including the proposer) and no vetoes (-1).
+ 3. `Accepted`: A proposal will be accepted if it receives +2 (including the proposer) and no vetoes (-1).
     
- 5. Vetoed: If a proposal is vetoed, 
+ 5. `Vetoed`: If a proposal is vetoed, 
     
     * It can be revised to satisfy all parties and accepted.
     * If it cannot be revised to satisfy all parties, then it can be resubmitted for an **override** vote in which a majority of all eligible voters indicating +1 is sufficient to pass it.
 
       Note that this is a majority of all committee members, not just those who actively vote. 
 
- 4. Done: Accepted proposals often turn into an issue or pull-request in GitHub, and can be marked done when complete.
+ 4. Upon completion of discussion and voting the proposer should announce:
+    
+    * `Accepted`: Proposal is accepted, and they are proceeding
+    * `Withdrawn`: Or are withdrawing their proposal (for example of funding was not obtained)
 
- 5. Withdrawn: Upon completion of discussion and voting the proposer should announce whether they are proceeding (proposal accepted) or are withdrawing their proposal.
+ 5. `Done`: Accepted proposals often turn into an issue or pull-request in GitHub, and can be marked done when complete.
+
 
  6. The role of the Chair:
     
