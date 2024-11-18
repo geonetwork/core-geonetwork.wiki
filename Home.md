@@ -46,7 +46,7 @@ The GeoNetwork project teams asks for your financial support:
 
 ## Events
 
-* [[GeoNetwork 5 codesprint 2-6 December 2024]]
+* [GeoNetwork 5 codesprint 2-6 December 2024](https://github.com/geonetwork/core-geonetwork/wiki/GeoNetwork-5-codesprint-2%E2%80%906-December-2024)
 * [GeoNetwork DCAT Code Sprint 25-27 November 2024](https://github.com/orgs/metadata101/projects/2)
 * [GeoNetwork DCAT Code Sprint 21-23 October 2024](https://github.com/orgs/metadata101/projects/2)
 * [[GeoNetwork Code Sprint September 2024]]
