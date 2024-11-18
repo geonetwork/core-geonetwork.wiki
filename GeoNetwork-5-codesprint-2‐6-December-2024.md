@@ -9,6 +9,7 @@
 * Juan
 * David
 * Olivia
+* Florent
 
 # Sponsors
 
