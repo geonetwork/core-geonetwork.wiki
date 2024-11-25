@@ -8,7 +8,19 @@ The team has identified the following goals for 2025 [roadmap planning](https://
 
 ### GeoNetwork 5
 
-#### Spring Framework Spring Framework 6
+The [Geonetwork 5](https://github.com/orgs/geonetwork/projects/4) project is a bold response to some of the update challenges involved in migrating to spring-framework-6 which requires a new operational environment to be successful.
+
+The [proposal](https://github.com/geonetwork/geonetwork/issues/15) covers setting up a new codebase with Java 21/JakartaEE/SpringBoot for GeoNetwork 5. This contains a gateway which delegates to Java 11/Jakarata/Tomcat environment running GeoNetwork 4 during the development cycle.
+
+This allows the system as whole to function as modules are ported from GeoNetwork 4 to GeoNetwork 5.
+
+1. Ideally a minimal GeoNetwork 5 app can be available for publishing providing a reduced security target for public facing service.
+2. The more fully featured GeoNetwork 5 / GeoNetwork 4 environment can be maintained during the transition for internal use.
+3. When the modules are all transferred the GeoNetwork 4 environment will no longer be required.
+
+This activity is now quite urgent and has the highest priority.
+
+**Spring Framework Spring Framework 6**
 
 Migration from sping-framework 5.3 to spring-framework 6 is required to ensure we are on a supported platform and have access to the latest security fixes. This issue was not addressed in 2024 and is now urgent.
 
@@ -25,8 +37,6 @@ GeoNetwork has continued to use an old version of Saxon XSLT with custom patches
 This is a longstanding technical debt item, which now must be addressed for the roadmap spring-framework-6 item.
 
 **Why this is important:** The Saxon XSLT engine is used for almost everything GeoNetwork does, from processing records into different output formats, staging information for display by the user interface, or expanding records into all the information required to run the record editor. Updating this important component must be done with care and will require funding, developers and testing to be successful.
-
-#### Support
 
 **sponsors:** no present sponsors
 
