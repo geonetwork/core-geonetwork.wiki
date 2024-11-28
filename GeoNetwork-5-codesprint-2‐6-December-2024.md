@@ -10,7 +10,7 @@
 * David
 * Olivia
 * Florent
-* Florian N
+* Florian N (f-necas)
 
 # Sponsors
 
