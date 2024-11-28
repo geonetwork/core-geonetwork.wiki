@@ -10,6 +10,7 @@
 * David
 * Olivia
 * Florent
+* Florian N
 
 # Sponsors
 
