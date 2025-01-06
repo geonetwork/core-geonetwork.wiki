@@ -14,6 +14,7 @@
 * Florian Necas
 * François Van Der Biest
 * Laure-Hélène Bruneton
+* Mélodia Mohad
 * Olivia Guyot
 * Ronit Jadhav
 * Tobias Kohr
