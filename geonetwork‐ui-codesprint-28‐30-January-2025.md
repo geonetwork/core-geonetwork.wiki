@@ -6,18 +6,18 @@
 
 # Participants
 
-* Alita Bernachot
-* Angelika Kinas
-* Camille Moinier
-* Christophe Bayle
-* Florent Gravin
-* Florian Necas
-* François Van Der Biest
-* Laure-Hélène Bruneton
-* Mélodia Mohad
-* Olivia Guyot
-* Ronit Jadhav
-* Tobias Kohr
+* Alita Bernachot (Camptocamp)
+* Angelika Kinas (Camptocamp)
+* Camille Moinier (Camptocamp)
+* Christophe Bayle (Camptocamp)
+* Florent Gravin (Camptocamp)
+* Florian Necas (Camptocamp)
+* François Van Der Biest (Camptocamp)
+* Laure-Hélène Bruneton (Camptocamp)
+* Mélodia Mohad (IGN)
+* Olivia Guyot (Camptocamp)
+* Ronit Jadhav (Camptocamp)
+* Tobias Kohr (Camptocamp)
 
 # Sponsors
 
