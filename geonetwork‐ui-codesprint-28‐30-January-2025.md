@@ -25,7 +25,6 @@
 * [IGN](https://www.ign.fr/)
 * [Swisstopo](https://www.swisstopo.admin.ch/)
 * [Métropole Européenne de Lille](https://data.lillemetropole.fr/accueil/)
-* [Geo2France](https://geo2france.fr/)
 * [IRD](https://www.ird.fr/)
 * [INRAE](https://www.inrae.fr/)
 
