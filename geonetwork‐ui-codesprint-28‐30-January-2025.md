@@ -26,9 +26,12 @@
 * [Swisstopo](https://www.swisstopo.admin.ch/)
 * [Métropole Européenne de Lille](https://data.lillemetropole.fr/accueil/)
 * [Geo2France](https://geo2france.fr/)
+* [IRD](https://www.ird.fr/)
+* [INRAE](https://www.inrae.fr/)
 
 # Agenda
 
+* Onboard new comers
 * Triage issues
 * Work on short-term and medium-term roadmap
 * Wrap up 2.4.0 release (if not done yet)
