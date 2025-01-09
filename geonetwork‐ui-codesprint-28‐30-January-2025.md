@@ -18,6 +18,7 @@
 * Olivia Guyot (Camptocamp)
 * Ronit Jadhav (Camptocamp)
 * Tobias Kohr (Camptocamp)
+* Olivier Curdy (Swisstopo) - remote
 
 # Sponsors
 
