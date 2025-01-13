@@ -19,6 +19,7 @@
 * Ronit Jadhav (Camptocamp)
 * Tobias Kohr (Camptocamp)
 * Olivier Curdy (Swisstopo) - remote
+* Matthieu Etourneau (Neogeo)
 
 # Sponsors
 
