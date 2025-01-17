@@ -41,3 +41,4 @@
 * [Migration to Angular v19](https://github.com/geonetwork/geonetwork-ui/pull/1070)
 * Support for "Reuse" and "Service" metadata records in the Datahub
 * Show feature attributes on dataset records
+* Running Datahub against [GeoNetwork 5](https://github.com/geonetwork/geonetwork)
