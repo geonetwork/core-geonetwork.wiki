@@ -18,6 +18,7 @@
 * Olivia Guyot (Camptocamp)
 * Ronit Jadhav (Camptocamp)
 * Tobias Kohr (Camptocamp)
+* Pierre Grambert (Camptocamp)
 * Olivier Curdy (Swisstopo) - remote
 * Matthieu Etourneau (Neogeo)
 
