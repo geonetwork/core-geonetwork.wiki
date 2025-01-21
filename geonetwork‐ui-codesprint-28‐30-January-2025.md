@@ -37,6 +37,7 @@
 * Triage issues
 * Work on short-term and medium-term roadmap
 * Wrap up 2.4.0 release (if not done yet)
+* Finalize Metadata-Editor usability issues
 * Embed the Datahub in GeoNetwork ([Proposal](https://github.com/geonetwork/core-geonetwork/issues/8021))
 * [Documentation](https://geonetwork.github.io/geonetwork-ui/main/docs/)
 * [Migration to Angular v19](https://github.com/geonetwork/geonetwork-ui/pull/1070)
