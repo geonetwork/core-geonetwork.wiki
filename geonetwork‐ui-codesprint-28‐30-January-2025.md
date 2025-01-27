@@ -47,7 +47,6 @@
 
 * 9.00: Participants arrival
 * 9.15: Morning stand-up
-* 10.00: demo of the last sprint done by Camptocamp
 * ...
 * 17.00: demo of progress so far, discussions (1h)
 
@@ -55,7 +54,6 @@
 
 * 9.00: Participants arrival
 * 9.15: Morning stand-up
-* 10.00: demo of the last sprint done by Camptocamp
 * ...
 * 17.00: sprint wrap-up!
 
