@@ -31,6 +31,32 @@
 * [IRD](https://www.ird.fr/)
 * [INRAE](https://www.inrae.fr/)
 
+# Schedule
+
+## Tuesday 28.01.2025
+
+* 9.00: Participants arrival
+* 9.15: Roundtable, introductions, discuss plans for the sprint
+* 10.00: demo of the last sprint done by Camptocamp
+* ...
+* 18.00: daily recap meeting (15mn)
+
+## Wednesday 29.01.2025
+
+* 9.00: Participants arrival
+* 9.15: Morning stand-up
+* 10.00: demo of the last sprint done by Camptocamp
+* ...
+* 17.00: demo of progress so far, discussions (1h)
+
+## Thursday 30.01.2025
+
+* 9.00: Participants arrival
+* 9.15: Morning stand-up
+* 10.00: demo of the last sprint done by Camptocamp
+* ...
+* 17.00: sprint wrap-up!
+
 # Agenda
 
 * Onboard new comers
