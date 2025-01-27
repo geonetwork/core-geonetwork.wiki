@@ -47,6 +47,7 @@
 
 * 9.00: Participants arrival
 * 9.15: Morning stand-up
+* 10.00: Community Meeting: discuss The GeoNetwork-UI community organization and processes
 * ...
 * 17.00: demo of progress so far, discussions (1h)
 
