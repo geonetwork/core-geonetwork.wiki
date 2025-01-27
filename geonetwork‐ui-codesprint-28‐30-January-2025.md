@@ -33,7 +33,7 @@
 
 # Schedule
 
-> Note: all meetings can also be attended on https://meet.google.com/pnw-hpmz-ctb
+> Note: all meetings can also be attended on [the online conference room](https://meet.google.com/pnw-hpmz-ctb)
 
 ## Tuesday 28.01.2025
 
