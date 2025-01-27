@@ -33,6 +33,8 @@
 
 # Schedule
 
+> Note: all meetings can also be attended on https://meet.google.com/pnw-hpmz-ctb
+
 ## Tuesday 28.01.2025
 
 * 9.00: Participants arrival
