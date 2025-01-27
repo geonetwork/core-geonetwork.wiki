@@ -39,7 +39,7 @@
 
 * 9.00: Participants arrival
 * 9.15: Roundtable, introductions, discuss plans for the sprint
-* 10.00: demo of the last sprint done by Camptocamp
+* 10.00: demo of the last sprint done by Camptocamp (1h)
 * ...
 * 18.00: daily recap meeting (15mn)
 
