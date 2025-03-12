@@ -10,7 +10,6 @@ Members that are inactive can be replaced by the PSC. If the PSC becomes dysfunc
 ## Members of the Project Steering Committee
 
  * Jeroen Ticheler (jeroen ticheler * geocat net) [GeoCat](https://www.geocat.net) - Chair
- * Francois Prunayre [Titellus](https://titellus.net)
  * Simon Pigot [CSIRO](https://www.csiro.au)
  * Florent Gravin [CamptoCamp](https://camptocamp.com)
  * Jose Garcia [GeoCat](https://www.geocat.net)
@@ -21,6 +20,7 @@ Members that are inactive can be replaced by the PSC. If the PSC becomes dysfunc
  * Jo Cook
  * Patrizia Monteduro (Patrizia Monteduro * fao org) [FAO-UN](https://www.fao.org)
  * Emanuele Tajariol (e tajariol * gmail com) [GeoSolutions](https://www.geosolutionsgroup.com)
+ * Francois Prunayre
  * Jesse Eichar
  * Andrea Carboni (acarboni * crisalis-tech com - Independent consultant)
  * Archie Warnock (warnock * awcubed com) [A/WWW Enterprises](https://www.awcubed.com)
