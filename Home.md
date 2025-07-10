@@ -4,17 +4,18 @@ GeoNetwork is a catalog application to manage spatially referenced resources. It
 
 GeoNetwork is Free and Open Source Software (FOSS) under the umbrella of the Open Source Geospatial Foundation ([OSGeo](https://www.osgeo.org/projects/geonetwork/)). The project is open to everybody to contribute and collaborate. You can start a [discussion](https://github.com/geonetwork/core-geonetwork/discussions), raise an [issue](https://github.com/geonetwork/core-geonetwork/issues) or use one of our other [communication channels](https://geonetwork-opensource.org/community.html) to talk to us.
 
-## Project Steering Committee and PSC Meeting Reports
+## Meeting Reports
 
 The [[Project Steering Committee]] makes decisions on, and manages the GeoNetwork opensource project.
 
 Recent meeting notes can be found here:
 
+- [GeoNetwork 5 Meetings](https://github.com/geonetwork/geonetwork/wiki/Meetings) 
 - [2023](2023-PSC-Meeting-Reports)
 
 ## Proposals
 
-Proposals offer public review of changes GeoNetwork opensource policy or core codebase. Proposals are developed on the [GeoNetwork roadmap](https://github.com/orgs/geonetwork/projects/2/views/1) project board as a draft item. When approved by the PSC the item is turned into an issue (and a pull request attached when available).
+Proposals offer public review of changes GeoNetwork opensource policy or core codebase. Proposals are developed on the [GeoNetwork roadmap](https://github.com/orgs/geonetwork/projects/2/views/1) project board as a draft item. When approved by the item is turned into an issue (and a pull request attached when available).
 
 Previous [[GeoNetwork Change Proposals]] are recorded on the wiki.
 
@@ -46,6 +47,7 @@ The GeoNetwork project teams asks for your financial support:
 * [[GN3 public implementations]]
 
 ## Events
+
 * [geonetwork-ui codesprint 28-30 January 2025](https://github.com/geonetwork/core-geonetwork/wiki/geonetwork%E2%80%90ui-codesprint-28%E2%80%9030-January-2025)
 * [GeoNetwork 5 codesprint 2-6 December 2024](https://github.com/geonetwork/core-geonetwork/wiki/GeoNetwork-5-codesprint-2%E2%80%906-December-2024)
 * [GeoNetwork DCAT Code Sprint 25-27 November 2024](https://github.com/orgs/metadata101/projects/2)
