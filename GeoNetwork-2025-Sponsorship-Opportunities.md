@@ -40,12 +40,25 @@ This is a longstanding technical debt item, which now must be addressed for the 
 
 **sponsors:** no present sponsors
 
-**in-kind:** no in-kind participants
+**in-kind:**
 
-* [GeoCat](http://geocat.net) has committed to GeoNetwork 5 response outlined below
+* [GeoCat](http://geocat.net) has committed to GeoNetwork 5 challenge, arranging a series of milestones.
   
-  ![](https://geonetwork-opensource.org/_static/geocat-logo.png)
+  * Milestone 1: Read-Only Catalog Services
+  * Milestone 2: Configuration & Security
+  * Milestone 3: Automated Catalog Population
+  * Milestone 4: Public Search
+  * Milestone 5: Record Management
+  * Milestone 6: Record Editing 
+  
+  This activity is not fully funded by any means, the idea is to start on this high priority activity now
+  (with distinct fundraising / in-kind targets for each milestone).
 
+  For more information see [GeoNetwork 5 Crowdfunding](https://www.geocat.net/blog/news-1/geonetwork-5-crowdfunding-12)
+outlining how to support this activity. 
+    
+  ![](https://geonetwork-opensource.org/_static/geocat-logo.png)
+  
 ### Migrate from AngularJS → Angular 
    
 The user-interface framework used by GeoNetwork has reached end-of-life in 2021.
@@ -63,14 +76,6 @@ This is a technical debt item.
   
   ![](https://geonetwork-opensource.org/_static/camptocamp.svg)
 
-**sponsors:** no present sponsors
-
-**in-kind:** no in-kind participants
-
-* [GeoCat](http://geocat.net) has attended ogcapi-records sprint on this topic
-  
-  ![](https://geonetwork-opensource.org/_static/geocat-logo.png)
-
 ### DCAT
    
 Support for DCAT was identified in 2023 user meeting as a roadmap priority for the project.
@@ -87,13 +92,23 @@ This is a roadmap planning item.
   
   ![](https://geonetwork-opensource.org/_static/geocat-logo.png)
 
-### OGCAPI Features
+### OGCAPI Records
    
 The transition to OGCAPI Services is presently underway, with the OGCAPI Records standard taking shape gradually as it works through the standardization process.
 
 This is a roadmap planning item.
 
 **Why this is important:** There is considerable interest in moving on from XML based standards and adopting modern OpenAPI and JSON standards.
+
+**sponsors:** no present sponsors
+
+**in-kind:** no in-kind participants
+
+* [GeoCat](http://geocat.net) has attended ogcapi-records sprint on this topic
+  
+  This work has been combined with the GeoNetwork 5 milestones above.
+  
+  ![](https://geonetwork-opensource.org/_static/geocat-logo.png)
 
 ## How to sponsor
 
