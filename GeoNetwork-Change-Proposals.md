@@ -1866,6 +1866,7 @@ https://github.com/geonetwork/core-geonetwork/wiki/Use-unpack-to-support-use-of-
 </table>
 
 <a name="Nonactiveproposals"/>
+
 ## Non active proposals
 
 <table>
