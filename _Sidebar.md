@@ -4,7 +4,7 @@
 
 [[How to contribute]]
 
-- [[GeoNetwork 2024 Sponsorship Opportunities]]
+- [[GeoNetwork 2025 Sponsorship Opportunities]]
 
 - [[Git merge/branching good practices]]
 
