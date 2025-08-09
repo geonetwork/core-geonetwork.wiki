@@ -1,6 +1,6 @@
 [Welcome to the GeoNetwork project!](.)
 
-[[Project Steering Committee]]
+[[Leadership Team]]
 
 [[How to contribute]]
 
@@ -17,3 +17,9 @@
 [GeoNetwork website (external)](http://geonetwork-opensource.org/)
 
 [[GN3 public implementations]]
+
+----
+
+[GeoNetwork 5 Wiki ](https://github.com/geonetwork/geonetwork/wiki)
+
+[GeoNetwork-UI Wiki ](https://github.com/geonetwork/geonetwork-ui/wiki)
