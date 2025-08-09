@@ -1,8 +1,8 @@
 The GeoNetwork project roadmap is managed using a proposal process, with the GeoNetwork [leadership team](https://docs.geonetwork-opensource.org/latest/overview/authors/#leadership-team) voting on proposals made by members of our community. This process has moved from mailing list to a [project board](https://github.com/orgs/geonetwork/projects/2).
 
-* [Leadership Team](https://docs.geonetwork-opensource.org/latest/overview/authors/#leadership-team)
+* [Leadership Team](https://docs.geonetwork-opensource.org/latest/overview/authors/#leadership-team) (GeoNetwork Documentation)
 * [roadmap](https://github.com/orgs/geonetwork/projects/2)
-* [[GeoNetwork Change Proposals]]
+* [[GeoNetwork Change Proposals]] (Archived)
 * [Committer Responsibility Guidelines](Committer-Guideline)
 
 ## Proposals Process
