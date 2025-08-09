@@ -18,9 +18,17 @@ The GeoNetwork project roadmap is managed using a proposal process, with the Geo
  3. Proposals are shared for review when ready, and should include a heading to record votes:
 
     ```markdown
-    ## Support 
+    ... Proposal...
 
-    Voting:
+    ## Why this important
+    
+    ... Proposal context ...
+
+    ## Proposal Support 
+    
+    Indication of resources (financial and in-kind resources) required.
+
+    ## Voting
 
     * 
 
