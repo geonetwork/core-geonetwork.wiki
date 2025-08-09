@@ -6,7 +6,7 @@ GeoNetwork is Free and Open Source Software (FOSS) under the umbrella of the Ope
 
 ## Meeting Reports
 
-The [[Project Steering Committee]] makes decisions on, and manages the GeoNetwork opensource project.
+The [[Leadership Team]] makes decisions on, and manages the GeoNetwork project.
 
 Recent meeting notes can be found here:
 
