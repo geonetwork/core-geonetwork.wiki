@@ -1,8 +1,8 @@
 ## Proposals for new functionality
 
-Proposals offer public review of changes GeoNetwork opensource policy or core codebase. Proposals are developed on the [GeoNetwork roadmap](https://github.com/orgs/geonetwork/projects/2/views/1) project board as a draft item. When approved by the PSC the item is turned into an issue (and a pull request attached when available).
+Proposals offer public review of changes GeoNetwork opensource policy or core codebase. Proposals are developed on the [GeoNetwork roadmap](https://github.com/orgs/geonetwork/projects/2/views/1) project board as a draft item. When approved the item is turned into an issue (and a pull request attached when available).
 
-Proposals require [[Project Steering Committee]] approval before they can be accepted. 
+Proposals require [[Leadership Team]] approval before they can be accepted. 
 
 ### Historical Change Proposals
 
