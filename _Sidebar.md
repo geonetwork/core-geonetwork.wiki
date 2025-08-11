@@ -2,6 +2,8 @@
 
 [[Leadership Team]]
 
+[[Meetings]]
+
 [[How to contribute]]
 
 - [[GeoNetwork 2025 Sponsorship Opportunities]]
