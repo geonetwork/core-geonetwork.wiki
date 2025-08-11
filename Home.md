@@ -11,6 +11,7 @@ The [[Leadership Team]] makes decisions on, and manages the GeoNetwork project.
 Recent meeting notes can be found here:
 
 - [GeoNetwork 5 Meetings](https://github.com/geonetwork/geonetwork/wiki/Meetings) 
+- [GeoNetwork 4 Meetings](https://github.com/geonetwork/core-geonetwork/wiki/Meetings)
 - [2023](2023-PSC-Meeting-Reports)
 
 ## Proposals
