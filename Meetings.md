@@ -6,6 +6,6 @@ Date: [22/10/2025 at 17.00 CEST](https://www.timeanddate.com/worldclock/meetingd
 
 # Past meetings
 
-[24/09/2025](https://github.com/geonetwork/core-geonetwork/wiki/Meeting-24%E2%80%9009%E2%80%902025)
+[24/09/2025](https://github.com/geonetwork/core-geonetwork/wiki/Meeting-24-09-2025)
 
 [27/08/2025](https://github.com/geonetwork/core-geonetwork/wiki/Meeting-27-08-2025)
