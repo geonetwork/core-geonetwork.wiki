@@ -29,6 +29,49 @@ Reference:
 * [GeoNetwork 4.10.x Spring Framework 6 Update](https://docs.google.com/document/d/1223ZWQkgzgzIpYWINxJiSt9QgT9PPqsSKIZisiqKcuY/edit?usp=sharing) (live document)
 * [Geonetwork-on-Spring-6-codesprint-June-2023](https://github.com/geonetwork/core-geonetwork/wiki/Geonetwork-on-Spring-6-codesprint-June-2023) (previous attempt)
 
+| module | compile | test | qa |
+| :---- | :---- | :---- | :---- |
+| GeoNetwork opensource | SUCCESS |  |  |
+| GeoNetwork common utils | SUCCESS |  |  |
+| Caching xslt module | SUCCESS |  |  |
+| ArcSDE module (dummy-api) | SUCCESS |  |  |
+| GeoNetwork domain | SUCCESS |  |  |
+| Oaipmh modules | SUCCESS |  |  |
+| GeoNetwork Events | SUCCESS |  |  |
+| GeoNetwork schema plugins | SUCCESS |  |  |
+| GeoNetwork schema plugins core | SUCCESS |  |  |
+| GeoNetwork schema plugin for ISO19139/119 standards | SUCCESS |  |  |
+| GeoNetwork schema plugin for ISO19115-3:2018 standard | SUCCESS |  |  |
+| Index module | SUCCESS |  |  |
+| GeoNetwork core | **FAILURE** |  |  |
+| GeoNetwork Listeners |  |  |  |
+| GeoNetwork schema plugin for Dublin Core records CSW | SUCCESS |  |  |
+| GeoNetwork schema plugin for Dublin Core standard | SUCCESS |  |  |
+| GeoNetwork schema plugin for ISO19110 standard | SUCCESS |  |  |
+| GeoNetwork CSW server |  |  |  |
+| GeoNetwork harvesters |  |  |  |
+| GeoNetwork health monitor |  |  |  |
+| GeoNetwork Digital Object Identifier (DOI) client |  |  |  |
+| GeoNetwork translation providers |  |  |  |
+| GeoNetwork auditable objects |  |  |  |
+| GeoNetwork services |  |  |  |
+| Geonetwork Web Resources 4 Java |  |  |  |
+| GeoNetwork INSPIRE Atom |  |  |  |
+| GeoNetwork index using Elasticsearch | SUCCESS |  |  |
+| GeoNetwork dashboard app based on Kibana | SUCCESS |  |  |
+| GeoNetwork user interface module | SUCCESS |  |  |
+| gn-messaging | **FAILURE** |  |  |
+| gn-workers | SUCCESS |  |  |
+| WFS features harvester |  |  |  |
+| gn-camel-periodic-producer |  |  |  |
+| GeoNetwork Web module |  |  |  |
+| GeoNetwork Release module |  |  |  |
+| gn-es-test |  |  |  |
+| GeoNetwork datastorage providers | SUCCESS |  |  |
+| GeoNetwork Plugins | SUCCESS |  |  |
+| GeoNetwork Slave |  |  |  |
+| Tests for schema plugins |  |  |  |
+
 ## OpenRewrite Findings
 
 During the first part of the week David and Jody took an attempt at this so the meeting would be productive:
