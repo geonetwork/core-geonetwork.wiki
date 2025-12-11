@@ -1,5 +1,3 @@
-# GN4 Spring 6 Breakout Meeting Notes
-
 Attending:
 
 * Jody Garnett (GeoCat)  
