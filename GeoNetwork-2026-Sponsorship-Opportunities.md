@@ -1,7 +1,5 @@
 The GeoNetwork project recognizes the importance of a sustainable financial story to support the efforts of our developers, project-steering-committee, and meet the operational costs associated with running a successful open source project.
 
-## Sponsorship Opportunities
-
 Occasionally a much larger sponsorship callout will be made when the team is faced with significant roadmap challenges that are beyond the reach of a single developer or organization. 
 
 The team has identified the following goals:
@@ -9,15 +7,7 @@ The team has identified the following goals:
 * [Geonetwork 5](https://github.com/orgs/geonetwork/projects/4) 
 * [GeoNetwork 4 Roadmap](https://github.com/orgs/geonetwork/projects/2/views/1)
 
-A common theme is updating the application from Spring Framework 5 which has reached end-of-life. With the Cyber Resiliency Act coming into effect over the course of 2026 and 2027 we can no longer expect to publish releases without addressing security vulnerabilities first, including updating components with known security vulnerabilities.
-
-## Saxon → Saxon HE
-
-GeoNetwork has continued to use an old version of Saxon XSLT with custom patches for newer Java. This activity is to use [Saxon HE](https://github.com/Saxonica/Saxon-HE) which is required for Java 17 compatibility required for spring-framework-6 above.
-
-This is a longstanding technical debt item, which now must be addressed for the roadmap spring-framework-6 item.
-
-**Why this is important:** The Saxon XSLT engine is used for almost everything GeoNetwork does, from processing records into different output formats, staging information for display by the user interface, or expanding records into all the information required to run the record editor. Updating this important component must be done with care and will require funding, developers and testing to be successful.
+> A common theme is updating the application from Spring Framework 5 which has reached end-of-life. With the **Cyber Resiliency Act** coming into effect over the course of 2026 and 2027 we can no longer expect to publish releases without addressing security vulnerabilities first, including updating components with known security vulnerabilities.
 
 ## GeoNetwork 5
 
@@ -111,6 +101,14 @@ This is a roadmap planning item.
   This work has been combined with the GeoNetwork 5 milestones above and is the topic of Milestone 1.
   
   ![](https://geonetwork-opensource.org/_static/geocat-logo.png)
+
+## Saxon → Saxon HE
+
+GeoNetwork has continued to use an old version of Saxon XSLT with custom patches for newer Java. This activity is to use [Saxon HE](https://github.com/Saxonica/Saxon-HE). This is a longstanding technical debt item.
+
+**Why this is important:** The Saxon XSLT engine is used for almost everything GeoNetwork does, from processing records into different output formats, staging information for display by the user interface, or expanding records into all the information required to run the record editor. Updating this important component must be done with care and will require funding, developers and testing to be successful.
+
+
 
 # How to sponsor
 
