@@ -11,23 +11,7 @@ The team has identified the following goals:
 
 A common theme is updating the application from Spring Framework 5 which has reached end-of-life. With the Cyber Resiliency Act coming into effect over the course of 2026 and 2027 we can no longer expect to publish releases without addressing security vulnerabilities first, including updating components with known security vulnerabilities.
 
-### GeoNetwork 5
-
-The [Geonetwork 5](https://github.com/orgs/geonetwork/projects/4) migrates the application from Spring Framework to SpringBoot. The project is arranged into five milestones, each with their own funding target.
-
-These activities are available for financial or in-kind support.
-
-**Spring Framework Spring Framework 6**
-
-Migration from sping-framework 5.3 to spring-framework 6 is required to ensure we are on a supported platform and have access to the latest security fixes. This issue was not addressed in 2024 and is now urgent.
-
-**Why this is important:** The spring-framework is the glue which holds the GeoNetwork application together and provides a lot of the security integrations we use with other systems. It is important to remain on a supported version of the spring-framework so we can maintain compatibility with newer versions of Java and Tomcat, and have access to fixes for security vulnerabilities.
-
-Their are already mounting security vulnerabilities reported against this spring-framework that require this update to take place for resolution:
-* [CVE-2016-1000027 Unsafe deserialization in Spring RemoteInvocationSerializingExporter could lead to remote code execution.](https://github.com/advisories/GHSA-4wrc-f8pq-fpqp)
-* [CVE-2024-38816](https://spring.io/security/cve-2024-38816) Path traversal vulnerability in functional web frameworks
-
-**Saxon → Saxon HE**
+## Saxon → Saxon HE
 
 GeoNetwork has continued to use an old version of Saxon XSLT with custom patches for newer Java. This activity is to use [Saxon HE](https://github.com/Saxonica/Saxon-HE) which is required for Java 17 compatibility required for spring-framework-6 above.
 
@@ -35,18 +19,23 @@ This is a longstanding technical debt item, which now must be addressed for the 
 
 **Why this is important:** The Saxon XSLT engine is used for almost everything GeoNetwork does, from processing records into different output formats, staging information for display by the user interface, or expanding records into all the information required to run the record editor. Updating this important component must be done with care and will require funding, developers and testing to be successful.
 
+## GeoNetwork 5
+
+The GeoNetwork 5 project is tackling our top five core-geonetwork roadmap items.
+The update to spring-framework-6 is handled with a new spring-boot application.
+
+* Milestone 1: Read-Only Catalog Services  
+* Milestone 2: Configuration & Security
+* Milestone 3: Automated Catalog Population
+* Milestone 4: Public Search
+* Milestone 5: Record Management
+* Milestone 6: Record Editing 
+  
 **sponsors:** no present sponsors
 
 **in-kind:**
 
 * [GeoCat](http://geocat.net) has committed to GeoNetwork 5 challenge, arranging a series of milestones.
-  
-  * Milestone 1: Read-Only Catalog Services
-  * Milestone 2: Configuration & Security
-  * Milestone 3: Automated Catalog Population
-  * Milestone 4: Public Search
-  * Milestone 5: Record Management
-  * Milestone 6: Record Editing 
   
   This activity is not fully funded by any means, the idea is to start on this high priority activity now
   (with distinct fundraising / in-kind targets for each milestone).
@@ -55,8 +44,24 @@ This is a longstanding technical debt item, which now must be addressed for the 
 outlining how to support this activity. 
     
   ![](https://geonetwork-opensource.org/_static/geocat-logo.png)
+
+## GeoNetwork 4 OpenRewrite Update
+
+To grant the GeoNework 5 activity more time there is a proposal to update GeoNetwork 4 in place using "Open Rewrite" following the positive experience of the GeoServer 3 project.
+
+An initial assessment has been performed, community interest and support is required to proceed to planning.
+
+* https://github.com/geonetwork/core-geonetwork/issues/9125
+
+**sponsors:** no present sponsors
+
+**in-kind:**
+
+* [GeoCat](http://geocat.net) has performed an initial assessment of this activity
   
-### Migrate from AngularJS → Angular 
+  ![](https://geonetwork-opensource.org/_static/geocat-logo.png)
+
+## Migrate from AngularJS → Angular 
    
 The user-interface framework used by GeoNetwork has reached end-of-life in 2021.
 
@@ -73,7 +78,7 @@ This is a technical debt item.
   
   ![](https://geonetwork-opensource.org/_static/camptocamp.svg)
 
-### DCAT
+## DCAT
    
 Support for DCAT was identified in 2023 user meeting as a roadmap priority for the project.
 
@@ -89,7 +94,7 @@ This is a roadmap planning item.
   
   ![](https://geonetwork-opensource.org/_static/geocat-logo.png)
 
-### OGCAPI Records
+## OGCAPI Records
    
 The transition to OGCAPI Services is presently underway, with the OGCAPI Records standard taking shape gradually as it works through the standardization process.
 
@@ -99,15 +104,15 @@ This is a roadmap planning item.
 
 **sponsors:** no present sponsors
 
-**in-kind:** no in-kind participants
+**in-kind:** 
 
 * [GeoCat](http://geocat.net) has attended ogcapi-records sprint on this topic
   
-  This work has been combined with the GeoNetwork 5 milestones above.
+  This work has been combined with the GeoNetwork 5 milestones above and is the topic of Milestone 1.
   
   ![](https://geonetwork-opensource.org/_static/geocat-logo.png)
 
-## How to sponsor
+# How to sponsor
 
 Open Source Geospatial Foundation manages financial contributions to the GeoNetwork project:
 
