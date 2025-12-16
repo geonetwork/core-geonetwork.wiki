@@ -24,7 +24,6 @@ Breakout meeting from GN5 meeting, can we leverage the positive GS3 experience u
 
 Reference:
 
-* [GeoNetwork 4.10.x Spring Framework 6 Update](https://docs.google.com/document/d/1223ZWQkgzgzIpYWINxJiSt9QgT9PPqsSKIZisiqKcuY/edit?usp=sharing) (live document)
 * [Geonetwork-on-Spring-6-codesprint-June-2023](https://github.com/geonetwork/core-geonetwork/wiki/Geonetwork-on-Spring-6-codesprint-June-2023) (previous attempt)
 
 | module | compile | test | qa |
