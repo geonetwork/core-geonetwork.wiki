@@ -194,7 +194,8 @@ Guidance for [OSGeo Budget 2026](https://wiki.osgeo.org/wiki/OSGeo_Budget_2026) 
 
 | request | activity |
 | -------:| -------- |
-| $2000   | Security procedure: Respond to CRA communication expectations taking effect in September |
+| $1000   | User meeting |
+| $1000   | Security procedure: Respond to CRA communication expectations taking effect in September |
 
 In previous years we made budget request to revise security procedures around vulnerability reporting. In September of 2026 the EU Cyber Resilience Act comes into effect placing communication responsibilities on organizations using GeoNetwork. It is unclear how much of a burden this will be on the community and the budget request is made to provide some space to respond, review and revise as this regulation comes into effect.
 
