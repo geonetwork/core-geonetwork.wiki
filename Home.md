@@ -24,7 +24,7 @@ Previous [[GeoNetwork Change Proposals]] are recorded on the wiki.
 
 Successful open source development requires a sustainable financial story:
 
-* [[GeoNetwork 2025 Sponsorship Opportunities]]
+* [[GeoNetwork 2026 Sponsorship Opportunities]]
 * [[GeoNetwork 2025 Sponsorship Opportunities]]
 * [[GeoNetwork 2024 Sponsorship Opportunities]]
 
