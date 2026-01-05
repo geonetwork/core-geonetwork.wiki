@@ -8,6 +8,10 @@ Date: [22/10/2025 at 17.00 CEST](https://www.timeanddate.com/worldclock/meetingd
 
 [[GN4 Spring 6 breakout meeting]]
 
-[24/09/2025](https://github.com/geonetwork/core-geonetwork/wiki/Meeting-24-09-2025)
+[[Meeting-19-11-2025]]
 
-[27/08/2025](https://github.com/geonetwork/core-geonetwork/wiki/Meeting-27-08-2025)
+[[Meeting-22-10-2025]]
+
+[[Meeting-24-09-2025]]
+
+[[Meeting-27-08-2025]]
