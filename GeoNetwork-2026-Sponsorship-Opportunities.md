@@ -190,7 +190,7 @@ For more information on OSGeo perks described above see [How to become a sponsor
 
 As a member of the Open Source Geospatial Foundation the project team receives some financial assistance. The following is the GeoNetwork budget request, usually devoted to operational or planning costs. This guidance is provided to the OSGeo Board for budget planning.
 
-Guidance for [OSGeo Budget 2025](https://wiki.osgeo.org/wiki/OSGeo_Budget_2025) planning:
+Guidance for [OSGeo Budget 2026](https://wiki.osgeo.org/wiki/OSGeo_Budget_2026) planning:
 
 | request | activity |
 | -------:| -------- |
