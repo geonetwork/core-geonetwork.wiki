@@ -186,29 +186,28 @@ Organizations should sponsorship GeoNetwork because they appreciate or depend on
 
 For more information on OSGeo perks described above see [How to become a sponsor](https://www.osgeo.org/about/how-to-become-a-sponsor/).
 
-## OSGeo 2025 Budget Request
+## OSGeo 2026 Budget Request
 
 As a member of the Open Source Geospatial Foundation the project team receives some financial assistance. The following is the GeoNetwork budget request, usually devoted to operational or planning costs. This guidance is provided to the OSGeo Board for budget planning.
 
-Guidance for [OSGeo Budget 2024](https://wiki.osgeo.org/wiki/OSGeo_Budget_2024) planning:
+Guidance for [OSGeo Budget 2025](https://wiki.osgeo.org/wiki/OSGeo_Budget_2025) planning:
 
 | request | activity |
 | -------:| -------- |
-| $1000   | Process and procedure update to improve PSC transparency |
-| $1000   | Security procedure review and support |
+| $2000   | Security procedure: Respond to CRA communication expectations taking effect in September |
 
-The above request is made in support of the project goals for 2025. Each of these tasks requires upfront planning before a coordinated response and budget can be established.
-
-We also wish to maintain some capacity to respond to security issues as they are reported and work on improving our process over the course of 2025.
+In previous years we made budget request to revise security procedures around vulnerability reporting. In September of 2026 the EU Cyber Resilience Act comes into effect placing communication responsibilities on organizations using GeoNetwork. It is unclear how much of a burden this will be on the community and the budget request is made to provide some space to respond, review and revise as this regulation comes into effect.
 
 ### Code sprints
 
 The following code-sprints are of interest to our community:
 
-* Bolsena Code Sprint
+* GN5 Code Sprint 
 * OGC Code Sprints on standards development
 * OSGeo Code sprint
 
+With the amount of work ahead for the project, we expect to make a code-sprint request during 2026.
+
 ### OSGeo AGM Attendance
 
-We do forsee the need for assistance to attend the 2025 AGM. 
+We do not expect to need for assistance to attend the 2026 AGM. Especially as the 2025 AGM did not require a reporting element. 
